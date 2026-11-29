@@ -6,7 +6,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <title>Nifty Research Lab | Market Research Dashboard</title>
+    <title>Nifty Research Lab | Advanced Market Research Dashboard</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
     <style>
         * {
@@ -169,23 +169,32 @@
         .tabs {
             display: flex;
             align-items: center;
-            gap: 2px;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-            scroll-behavior: smooth;
+            gap: 8px;
+            overflow: visible;
             padding-bottom: 2px;
             border-bottom: 1px solid var(--border);
         }
 
-        .tabs::-webkit-scrollbar {
+        .primary-tabs {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            min-width: 0;
+            flex: 1 1 auto;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+            scroll-behavior: smooth;
+        }
+
+        .primary-tabs::-webkit-scrollbar {
             height: 2px;
         }
 
-        .tabs::-webkit-scrollbar-track {
+        .primary-tabs::-webkit-scrollbar-track {
             background: transparent;
         }
 
-        .tabs::-webkit-scrollbar-thumb {
+        .primary-tabs::-webkit-scrollbar-thumb {
             background: var(--border);
             border-radius: 1px;
         }
@@ -625,6 +634,253 @@
             margin: 12px 0;
         }
 
+        .header-buttons {
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .mode-button[aria-pressed="true"] {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        .hero-insights {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(125px, 1fr));
+            gap: 10px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 12px;
+            margin: 24px 0 10px;
+        }
+
+        .section-heading h2 {
+            font-size: 15px;
+            line-height: 1.3;
+        }
+
+        .section-heading p,
+        .metric-asof,
+        .control-help {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .summary-grid.advanced-snapshot {
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+        }
+
+        .summary-item .metric-asof {
+            margin-top: 3px;
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        .source-health summary {
+            min-height: 44px;
+            cursor: pointer;
+            font-weight: 700;
+        }
+
+        .health-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .health-row {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--bg);
+        }
+
+        .health-row small {
+            display: block;
+            color: var(--muted);
+        }
+
+        .health-status {
+            flex: 0 0 auto;
+            font-size: 11px;
+            font-weight: 750;
+        }
+
+        .control-bar,
+        .chart-toolbar,
+        .filter-toolbar,
+        .comparison-selectors {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .chart-toolbar {
+            margin-bottom: 8px;
+        }
+
+        .advanced-chart {
+            height: auto;
+        }
+
+        .chart-canvas-wrap {
+            position: relative;
+            height: 230px;
+        }
+
+        .segmented {
+            display: inline-flex;
+            gap: 3px;
+            padding: 3px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            background: var(--bg);
+        }
+
+        .segmented button {
+            min-height: 36px;
+            padding: 6px 11px;
+            border: 0;
+            background: transparent;
+        }
+
+        .segmented button[aria-pressed="true"] {
+            color: #ffffff;
+            background: var(--accent);
+        }
+
+        .overlay-controls {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px 16px;
+            margin: 8px 0;
+            padding: 10px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+
+        .overlay-controls legend {
+            padding: 0 5px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .overlay-controls label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+        }
+
+        .chart-text-summary {
+            margin-top: 6px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .track-stats,
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin: 10px 0 14px;
+        }
+
+        .track-stat {
+            padding: 10px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--bg);
+        }
+
+        .track-stat span {
+            display: block;
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .track-stat strong {
+            display: block;
+            margin-top: 2px;
+            font-size: 16px;
+        }
+
+        .comparison-selectors > div,
+        .filter-toolbar > div {
+            flex: 1 1 210px;
+        }
+
+        .comparison-selectors label,
+        .filter-toolbar label {
+            display: block;
+            margin-bottom: 4px;
+            color: var(--muted);
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .comparison-selectors select,
+        .filter-toolbar input,
+        .filter-toolbar select,
+        .search-input {
+            width: 100%;
+            min-height: 44px;
+            padding: 8px 10px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--surface);
+            color: var(--text);
+            font: inherit;
+        }
+
+        .comparison-table-wrap {
+            overflow-x: auto;
+        }
+
+        .comparison-table-wrap table {
+            min-width: 620px;
+        }
+
+        .empty-state {
+            padding: 24px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .action-status {
+            min-height: 20px;
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        body[data-view-mode="beginner"] .advanced-only {
+            display: none !important;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
         .toggle-dark-mode {
             width: 44px;
             height: 44px;
@@ -650,11 +906,21 @@
 
         @media (max-width: 700px) {
             .header-top {
-                align-items: flex-start;
+                display: grid;
+                grid-template-columns: 1fr;
+                align-items: start;
             }
 
             .header-buttons {
-                align-items: center;
+                width: 100%;
+                flex-wrap: nowrap;
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 4px;
+            }
+
+            .header-buttons button {
+                flex: 0 0 auto;
             }
 
             #resetBtn {
@@ -662,7 +928,7 @@
             }
 
             .header-meta {
-                max-width: 48vw;
+                max-width: 82vw;
                 overflow: hidden;
                 text-overflow: ellipsis;
             }
@@ -673,13 +939,21 @@
                 padding: 18px;
             }
 
+            .hero-insights,
+            .health-grid,
+            .track-stats,
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+
             .signal-badge {
                 min-width: 0;
                 text-align: left;
             }
 
-            .summary-grid {
-                grid-template-columns: 1fr;
+            .summary-grid,
+            .summary-grid.advanced-snapshot {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
             .text-block {
@@ -693,10 +967,28 @@
             .tab-content {
                 padding-top: 18px;
             }
+
+            .chart-container {
+                height: 280px;
+            }
+
+            .chart-container.advanced-chart {
+                height: auto;
+            }
+
+            .chart-canvas-wrap {
+                height: 220px;
+            }
+
+            .glossary-row {
+                grid-template-columns: 1fr;
+            }
         }
 
         @media (max-width: 380px) {
-            .kpi-grid {
+            .kpi-grid,
+            .summary-grid,
+            .summary-grid.advanced-snapshot {
                 grid-template-columns: 1fr;
             }
 
@@ -729,20 +1021,25 @@
                     </div>
                 </div>
             </div>
-            <div class="header-buttons">
-                <button id="updateBtn" title="Fetch the latest available data">⟳ Update <span class="sr-only">market data</span></button>
-                <button id="resetBtn" title="Clear saved dashboard data">Clear saved data</button>
-                <button class="toggle-dark-mode" id="darkModeBtn" title="Toggle dark mode" aria-label="Enable dark mode">🌙</button>
+            <div class="header-buttons" aria-label="Dashboard actions">
+                <button id="viewModeBtn" class="mode-button" type="button" aria-pressed="true" title="Switch between beginner and advanced views">Advanced view</button>
+                <button id="updateBtn" type="button" title="Reload the latest published data">⟳ <span id="updateBtnLabel">Update</span><span class="sr-only"> published market data</span></button>
+                <button id="exportBtn" type="button" title="Download the normalized research history as CSV">⇩ Export</button>
+                <button id="shareBtn" type="button" title="Share a plain-text research summary">↗ Share</button>
+                <button id="resetBtn" type="button" title="Clear saved dashboard data">Clear saved data</button>
+                <button class="toggle-dark-mode" id="darkModeBtn" type="button" title="Toggle dark mode" aria-label="Enable dark mode">🌙</button>
             </div>
         </div>
-        <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections">
+        <nav class="tabs" id="tabs" aria-label="Dashboard sections">
+            <div class="primary-tabs" role="tablist" aria-label="Primary dashboard sections">
             <button class="tab active" id="tab-button-live" role="tab" aria-selected="true" aria-controls="tab-live" data-tab="live">Overview</button>
             <button class="tab" id="tab-button-tomorrow" role="tab" aria-selected="false" aria-controls="tab-tomorrow" data-tab="tomorrow">Outlook</button>
-            <button class="tab" id="tab-button-trends" role="tab" aria-selected="false" aria-controls="tab-trends" data-tab="trends">Trends</button>
+            <button class="tab advanced-only" id="tab-button-trends" role="tab" aria-selected="false" aria-controls="tab-trends" data-tab="trends">Trends</button>
             <button class="tab" id="tab-button-news" role="tab" aria-selected="false" aria-controls="tab-news" data-tab="news">News</button>
             <button class="tab" id="tab-button-learn" role="tab" aria-selected="false" aria-controls="tab-learn" data-tab="learn">Learn</button>
+            </div>
             <label class="sr-only" for="moreTabs">More dashboard sections</label>
-            <select class="more-tabs" id="moreTabs" aria-label="More dashboard sections">
+            <select class="more-tabs advanced-only" id="moreTabs" aria-label="More advanced dashboard sections">
                 <option value="">More</option>
                 <option value="day">Historical day</option>
                 <option value="signals">Signals</option>
@@ -757,24 +1054,51 @@
         <div id="liveContent">
             <section class="overview-hero" aria-labelledby="overviewTitle">
                 <div>
-                    <div class="eyebrow">Today at a glance</div>
+                    <div class="eyebrow">Advanced V2 · Today at a glance</div>
                     <h1 id="overviewTitle">Latest market overview</h1>
                     <p class="overview-summary" id="overviewSummary">Loading the latest completed market session and research signal…</p>
                 </div>
-                <div class="signal-badge" id="overviewSignalBadge">
-                    <div class="signal-badge-label">Research signal</div>
-                    <div class="signal-badge-value" id="overviewSignal">—</div>
-                    <div class="signal-badge-meta">Experimental · not advice</div>
+                <div class="hero-insights">
+                    <div class="signal-badge" id="overviewSignalBadge">
+                        <div class="signal-badge-label">Research signal</div>
+                        <div class="signal-badge-value" id="overviewSignal">—</div>
+                        <div class="signal-badge-meta">Experimental · not advice</div>
+                    </div>
+                    <div class="signal-badge advanced-only">
+                        <div class="signal-badge-label">Price regime</div>
+                        <div class="signal-badge-value" id="overviewRegime">—</div>
+                        <div class="signal-badge-meta" id="overviewRegimeMeta">Close and EMA ordering</div>
+                    </div>
+                    <div class="signal-badge advanced-only">
+                        <div class="signal-badge-label">Implied volatility</div>
+                        <div class="signal-badge-value" id="overviewVolatility">—</div>
+                        <div class="signal-badge-meta" id="overviewVolatilityMeta">Trailing VIX percentile</div>
+                    </div>
                 </div>
             </section>
 
-            <div class="summary-grid" aria-label="Key research levels">
-                <div class="summary-item"><span>Support</span><strong id="overviewSupport">—</strong></div>
-                <div class="summary-item"><span>Resistance</span><strong id="overviewResistance">—</strong></div>
-                <div class="summary-item"><span>Expected 1-day range</span><strong id="overviewRange">—</strong></div>
+            <div class="section-heading">
+                <div>
+                    <h2>Market and options snapshot</h2>
+                    <p id="snapshotDates">Loading source dates…</p>
+                </div>
+            </div>
+            <div class="summary-grid advanced-snapshot" aria-label="Market and options research snapshot">
+                <div class="summary-item"><span>Support</span><strong id="overviewSupport">—</strong><small class="metric-asof" id="supportAsOf">Options date</small></div>
+                <div class="summary-item"><span>Resistance</span><strong id="overviewResistance">—</strong><small class="metric-asof" id="resistanceAsOf">Options date</small></div>
+                <div class="summary-item advanced-only"><span>PCR near</span><strong id="overviewPCR">—</strong><small class="metric-asof" id="pcrAsOf">Options date</small></div>
+                <div class="summary-item advanced-only"><span>Max pain</span><strong id="overviewMaxPain">—</strong><small class="metric-asof" id="maxPainAsOf">Options date</small></div>
+                <div class="summary-item"><span>India VIX</span><strong id="overviewVix">—</strong><small class="metric-asof" id="vixAsOf">Market date</small></div>
+                <div class="summary-item"><span>Expected 1-day range</span><strong id="overviewRange">—</strong><small class="metric-asof" id="rangeAsOf">Market date</small></div>
             </div>
 
             <div class="text-block info" id="dataStatus" role="status">Loading the latest completed market session…</div>
+            <details class="text-block source-health advanced-only" id="sourceHealth">
+                <summary>Data sources, freshness, and limitations</summary>
+                <div class="health-grid" id="sourceHealthGrid"></div>
+                <p class="control-help" id="sourceHealthNote"></p>
+            </details>
+            <div class="action-status" id="actionStatus" role="status" aria-live="polite"></div>
             <div class="kpi-grid">
                 <div class="kpi-card">
                     <div class="kpi-label">Nifty 50</div>
@@ -809,9 +1133,26 @@
                 </div>
             </div>
 
-            <div class="chart-container">
-                <div class="chart-title">Nifty 50 (5-day)</div>
-                <canvas id="miniChart"></canvas>
+            <div class="chart-container advanced-chart">
+                <div class="chart-toolbar">
+                    <div>
+                        <div class="chart-title" id="miniChartTitle">Nifty 50 trend</div>
+                        <div class="control-help" id="miniChartRangeDescription">Five trading sessions</div>
+                    </div>
+                    <div class="segmented" role="group" aria-label="Chart period">
+                        <button type="button" class="chart-range-btn" data-range="5" aria-pressed="true">5D</button>
+                        <button type="button" class="chart-range-btn" data-range="22" aria-pressed="false">1M</button>
+                        <button type="button" class="chart-range-btn" data-range="66" aria-pressed="false">3M</button>
+                    </div>
+                </div>
+                <fieldset class="overlay-controls advanced-only">
+                    <legend>Price overlays</legend>
+                    <label><input type="checkbox" data-overlay="ema20" checked> EMA 20</label>
+                    <label><input type="checkbox" data-overlay="ema50"> EMA 50</label>
+                    <label><input type="checkbox" data-overlay="bollinger"> Bollinger bands</label>
+                </fieldset>
+                <div class="chart-canvas-wrap"><canvas id="miniChart" role="img" aria-label="Nifty 50 closing-price chart with optional technical overlays"></canvas></div>
+                <div class="chart-text-summary" id="miniChartSummary"></div>
             </div>
 
             <div class="text-block info">
@@ -821,8 +1162,16 @@
             </div>
 
             <div class="text-block">
-                <div class="breadcrumb">Track record (last 20 days)</div>
+                <div class="breadcrumb">Prospective signal track record</div>
+                <div class="track-stats" aria-label="Prospective signal statistics">
+                    <div class="track-stat"><span>Directional accuracy</span><strong id="trackAccuracy">Not available</strong></div>
+                    <div class="track-stat"><span>Eligible sample</span><strong id="trackSample">n=0</strong></div>
+                    <div class="track-stat"><span>Pending calls</span><strong id="trackPending">0</strong></div>
+                </div>
+                <p class="control-help" id="trackMethod">Only resolved directional calls count toward accuracy. Neutral and pending calls are excluded.</p>
+                <div class="comparison-table-wrap" tabindex="0" role="region" aria-label="Prospective signal history">
                 <table>
+                    <caption class="sr-only">Prospective research signal history</caption>
                     <thead>
                         <tr>
                             <th>Date</th>
@@ -835,6 +1184,7 @@
                         <tr><td colspan="4" class="loading">Loading...</td></tr>
                     </tbody>
                 </table>
+                </div>
             </div>
 
             <div class="text-block">
@@ -892,10 +1242,17 @@
 
     <!-- TAB: DAY -->
     <div class="tab-content" id="tab-day" role="tabpanel" aria-label="Historical day" tabindex="0">
-        <div class="kpi-grid">
-            <div style="grid-column: 1 / -1;">
-                <label style="font-size: 12px; font-weight: bold; display: block; margin-bottom: 8px;">Pick a date:</label>
-                <input type="date" id="dayPicker" style="width: 100%; padding: 8px; border: 1px solid var(--border); border-radius: 4px; background: var(--card); color: var(--text);">
+        <div class="text-block">
+            <div class="breadcrumb">Compare historical options sessions</div>
+            <div class="comparison-selectors">
+                <div>
+                    <label for="dayPicker">Primary date</label>
+                    <select id="dayPicker"></select>
+                </div>
+                <div class="advanced-only">
+                    <label for="comparePicker">Comparison date</label>
+                    <select id="comparePicker"></select>
+                </div>
             </div>
         </div>
 
@@ -927,8 +1284,19 @@
                 </div>
             </div>
 
+            <div class="text-block advanced-only">
+                <div class="breadcrumb">Side-by-side comparison</div>
+                <div class="comparison-table-wrap" tabindex="0" role="region" aria-label="Historical options-date comparison">
+                    <table>
+                        <caption class="sr-only">Comparison between selected historical research dates</caption>
+                        <thead><tr><th>Metric</th><th id="compareDateA">Date A</th><th id="compareDateB">Date B</th><th>Δ Date A − Date B</th></tr></thead>
+                        <tbody id="comparisonTable"><tr><td colspan="4" class="loading">Select two dates</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+
             <div class="chart-container">
-                <div class="chart-title">Open Interest by Strike (Nearest Expiry)</div>
+                <div class="chart-title">Open Interest by Strike (Primary date)</div>
                 <canvas id="oiChart"></canvas>
             </div>
 
@@ -1007,20 +1375,33 @@
     <div class="tab-content" id="tab-indicators" role="tabpanel" aria-label="Technical indicators" tabindex="0">
         <div class="text-block info">
             <div class="breadcrumb">What we're looking at</div>
-            Bollinger Bands show when price gets extreme (20-day average ±2 standard deviations). Supertrend (10, 3) uses closing prices to show trend strength. MACD (12, 26, 9) is momentum. EMA (20, 50) are moving averages. RSI (14) is overbought/oversold. Each is tested to see if it predicts tomorrow's direction.
+            Bollinger Bands show when price gets extreme (20-day average ±2 standard deviations). Supertrend (10, 3) uses closing prices to show trend strength. MACD (12, 26, 9) is momentum. EMA (20, 50) are moving averages. RSI (14) is overbought/oversold. Each reading is descriptive and is not treated as verified predictive accuracy.
         </div>
 
-        <div class="chart-container">
+        <div class="text-block control-bar">
+            <div>
+                <label for="indicatorView"><strong>Indicator view</strong></label>
+                <div class="control-help">Choose one study or display all available studies.</div>
+            </div>
+            <select id="indicatorView" aria-label="Choose technical indicator view">
+                <option value="all">All indicators</option>
+                <option value="bands">Bollinger bands</option>
+                <option value="rsi">RSI</option>
+                <option value="macd">MACD</option>
+            </select>
+        </div>
+
+        <div class="chart-container indicator-panel" data-indicator="bands">
             <div class="chart-title">Price with Bollinger Bands (20/2) and Supertrend (10/3)</div>
             <canvas id="bbChart"></canvas>
         </div>
 
-        <div class="chart-container">
+        <div class="chart-container indicator-panel" data-indicator="rsi">
             <div class="chart-title">RSI (14)</div>
             <canvas id="rsiChart"></canvas>
         </div>
 
-        <div class="chart-container">
+        <div class="chart-container indicator-panel" data-indicator="macd">
             <div class="chart-title">MACD (12, 26, 9)</div>
             <canvas id="macdChart"></canvas>
         </div>
@@ -1031,7 +1412,7 @@
                     <tr>
                         <th>Indicator</th>
                         <th>Signal</th>
-                        <th>Accuracy</th>
+                        <th>Evidence</th>
                         <th>Passes?</th>
                     </tr>
                 </thead>
@@ -1088,6 +1469,17 @@
     <!-- TAB: NEWS -->
     <div class="tab-content" id="tab-news" role="tabpanel" aria-labelledby="tab-button-news" tabindex="0">
         <div id="newsContent">
+            <div class="text-block filter-toolbar">
+                <div>
+                    <label for="newsSearch">Search headlines</label>
+                    <input id="newsSearch" type="search" placeholder="Search title, source, or category" autocomplete="off">
+                </div>
+                <div>
+                    <label for="newsCategory">Category</label>
+                    <select id="newsCategory"><option value="all">All categories</option></select>
+                </div>
+                <div class="action-status" id="newsResultCount" role="status" aria-live="polite"></div>
+            </div>
             <div id="newsItems">Loading news...</div>
         </div>
     </div>
@@ -1103,11 +1495,14 @@
 
         <div class="text-block">
             <div class="breadcrumb">30-Second Summary</div>
-            We track where traders are building their positions (open interest), what options positioning tells us (put-call ratio), and whether simple price patterns help us guess tomorrow's direction. All numbers are updated daily during market hours. This is research, not trading advice.
+            We track where traders are building positions (open interest), what options positioning shows (put-call ratio), and whether simple price patterns have held historically. Market prices and options research are published separately, so every section shows its own source date. This is research, not trading advice.
         </div>
 
         <div class="text-block">
             <div class="breadcrumb">Glossary</div>
+            <label for="glossarySearch" class="sr-only">Search glossary</label>
+            <input class="search-input" id="glossarySearch" type="search" placeholder="Search terms and explanations" autocomplete="off">
+            <div class="action-status" id="glossaryResultCount" role="status" aria-live="polite"></div>
             <div class="glossary-item">
                 <div class="glossary-term">Open Interest (OI)</div>
                 <div class="glossary-row">
@@ -1120,9 +1515,9 @@
             <div class="glossary-item">
                 <div class="glossary-term">Put-Call Ratio (PCR)</div>
                 <div class="glossary-row">
-                    <div><strong>In plain words:</strong> How many put options (bet on down) vs call options (bet on up) traders hold.</div>
-                    <div><strong>In this dashboard:</strong> PCR > 1 = more puts; PCR < 1 = more calls.</div>
-                    <div><strong>Say it like this:</strong> "PCR is 1.2" = traders own 20% more puts than calls.</div>
+                    <div><strong>In plain words:</strong> The ratio of open put contracts to open call contracts.</div>
+                    <div><strong>In this dashboard:</strong> PCR &gt; 1 means more put OI than call OI. Positioning alone does not reveal whether traders bought or sold those contracts.</div>
+                    <div><strong>Say it like this:</strong> "PCR is 1.2" = put open interest is 20% larger than call open interest.</div>
                 </div>
             </div>
 
@@ -1147,9 +1542,9 @@
             <div class="glossary-item">
                 <div class="glossary-term">India VIX</div>
                 <div class="glossary-row">
-                    <div><strong>In plain words:</strong> Market fear. Higher = traders think tomorrow is riskier.</div>
-                    <div><strong>In this dashboard:</strong> Used to forecast range (±1σ, ±2σ).</div>
-                    <div><strong>Say it like this:</strong> "VIX is 18" = market is calm; VIX is 25 = market is nervous.</div>
+                    <div><strong>In plain words:</strong> The options market's estimate of near-term Nifty volatility. It does not predict direction.</div>
+                    <div><strong>In this dashboard:</strong> Used to estimate one-session ranges under a simplified annualized-volatility formula.</div>
+                    <div><strong>Say it like this:</strong> "VIX is elevated versus its recent history" = options imply a wider range of possible moves.</div>
                 </div>
             </div>
 
@@ -1192,9 +1587,9 @@
             <div class="glossary-item">
                 <div class="glossary-term">p-value</div>
                 <div class="glossary-row">
-                    <div><strong>In plain words:</strong> Probability that a pattern works by luck, not skill.</div>
-                    <div><strong>In this dashboard:</strong> Lower is better. Below 0.05 = worth watching.</div>
-                    <div><strong>Say it like this:</strong> "p-value is 0.03" = only 3% chance this works by luck.</div>
+                    <div><strong>In plain words:</strong> How surprising the observed result would be if there were no real relationship.</div>
+                    <div><strong>In this dashboard:</strong> Lower values are stronger evidence against the no-relationship assumption, but they do not prove a signal works.</div>
+                    <div><strong>Say it like this:</strong> "p-value is 0.03" = results this extreme occurred in about 3% of the shuffled no-relationship samples.</div>
                 </div>
             </div>
         </div>
@@ -1287,25 +1682,39 @@
         ];
 
         let liveData = {
-            nifty: { price: 24013.1, delta: -0.641 },
-            sensex: { price: 73400, delta: -0.5 },
-            bankNifty: { price: 51200, delta: -0.3 },
-            vix: { price: 12.97, delta: -0.05 },
+            schemaVersion: 2,
+            nifty: { price: 24013.1, delta: -0.641, session_date: '2026-06-19', source: 'Embedded fallback', stale: true },
+            sensex: { price: 73400, delta: -0.5, session_date: '2026-06-19', source: 'Embedded fallback', stale: true },
+            bankNifty: { price: 51200, delta: -0.3, session_date: '2026-06-19', source: 'Embedded fallback', stale: true },
+            vix: { price: 12.97, delta: -0.05, session_date: '2026-06-19', source: 'Embedded fallback', stale: true },
             vixRange: null,
             trendLean: null,
             updatedAt: null,
-            latestSessionDate: null,
-            marketState: null,
-            status: null,
+            latestSessionDate: '2026-06-19',
+            marketState: 'fallback',
+            status: 'fallback',
+            logErrors: ['Live data has not loaded; embedded fallback values are shown.'],
+            logMessage: 'Embedded fallback values are shown until published data loads.',
             calls: [],
             news: []
         };
 
         // ============ UI STATE ============
+        const UI_STATE_KEY = 'niftyDashboardV2';
         let currentTab = 'live';
         let darkMode = false;
         let charts = {};
         let signalAnalysisCache = null;
+        let uiState = {
+            viewMode: 'advanced',
+            chartRange: 5,
+            overlays: { ema20: true, ema50: false, bollinger: false },
+            indicatorView: 'all',
+            newsQuery: '',
+            newsCategory: 'all',
+            glossaryQuery: '',
+            compareDate: null
+        };
 
         // ============ HELPERS ============
         function escapeHtml(text) {
@@ -1376,15 +1785,60 @@
             }
         }
 
-        function loadCachedLiveData() {
-            const cached = tryLocalStorage('niftyLiveData');
+        function saveUIState() {
+            tryLocalStorage(UI_STATE_KEY, JSON.stringify(uiState));
+        }
+
+        function loadUIState() {
+            const cached = tryLocalStorage(UI_STATE_KEY);
             if (!cached) return;
             try {
                 const value = JSON.parse(cached);
-                if (value && typeof value === 'object') liveData = { ...liveData, ...value };
+                if (!value || typeof value !== 'object') throw new Error('preferences are not an object');
+                const validRanges = [5, 22, 66];
+                const validIndicators = ['all', 'bands', 'rsi', 'macd'];
+                uiState.viewMode = value.viewMode === 'beginner' ? 'beginner' : 'advanced';
+                uiState.chartRange = validRanges.includes(Number(value.chartRange)) ? Number(value.chartRange) : 5;
+                uiState.indicatorView = validIndicators.includes(value.indicatorView) ? value.indicatorView : 'all';
+                uiState.newsQuery = typeof value.newsQuery === 'string' ? value.newsQuery.slice(0, 200) : '';
+                uiState.newsCategory = typeof value.newsCategory === 'string' ? value.newsCategory.slice(0, 80) : 'all';
+                uiState.glossaryQuery = typeof value.glossaryQuery === 'string' ? value.glossaryQuery.slice(0, 200) : '';
+                uiState.compareDate = typeof value.compareDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value.compareDate)
+                    ? value.compareDate
+                    : null;
+                for (const key of Object.keys(uiState.overlays)) {
+                    if (typeof value.overlays?.[key] === 'boolean') uiState.overlays[key] = value.overlays[key];
+                }
+            } catch (error) {
+                console.warn('Saved dashboard preferences are invalid:', error);
+                removeLocalStorage(UI_STATE_KEY);
+            }
+        }
+
+        function loadCachedLiveData() {
+            const cached = tryLocalStorage('niftyLiveDataV2');
+            if (!cached) return;
+            try {
+                const value = JSON.parse(cached);
+                if (!value || value.schemaVersion !== 2) throw new Error('unsupported cache schema');
+                const validIndex = source => source && Number.isFinite(Number(source.price)) && Number(source.price) > 0;
+                if (validIndex(value.nifty)) liveData.nifty = value.nifty;
+                if (validIndex(value.sensex)) liveData.sensex = value.sensex;
+                if (validIndex(value.bankNifty)) liveData.bankNifty = value.bankNifty;
+                if (validIndex(value.vix)) liveData.vix = value.vix;
+                liveData.vixRange = value.vixRange && typeof value.vixRange === 'object' ? value.vixRange : liveData.vixRange;
+                liveData.trendLean = value.trendLean && typeof value.trendLean === 'object' ? value.trendLean : liveData.trendLean;
+                liveData.updatedAt = typeof value.updatedAt === 'string' ? value.updatedAt : liveData.updatedAt;
+                liveData.latestSessionDate = typeof value.latestSessionDate === 'string' ? value.latestSessionDate : liveData.latestSessionDate;
+                liveData.marketState = typeof value.marketState === 'string' ? value.marketState : liveData.marketState;
+                liveData.status = typeof value.status === 'string' ? value.status : liveData.status;
+                liveData.logErrors = Array.isArray(value.logErrors) ? value.logErrors.filter(item => typeof item === 'string').slice(0, 20) : [];
+                liveData.logMessage = typeof value.logMessage === 'string' ? value.logMessage : null;
+                liveData.calls = Array.isArray(value.calls) ? value.calls : [];
+                liveData.news = Array.isArray(value.news) ? value.news : [];
             } catch (error) {
                 console.warn('Cached live data is invalid:', error);
-                removeLocalStorage('niftyLiveData');
+                removeLocalStorage('niftyLiveDataV2');
             }
         }
 
@@ -1393,13 +1847,42 @@
         }
 
         function parseCsv(text) {
-            const lines = text.trim().split(/\r?\n/);
-            if (lines.length < 2) return [];
-            const headers = lines[0].split(',');
-            return lines.slice(1).map(line => {
-                const values = line.split(',');
-                return Object.fromEntries(headers.map((header, index) => [header, values[index] ?? '']));
-            });
+            const rows = [];
+            let row = [];
+            let field = '';
+            let quoted = false;
+            for (let index = 0; index < text.length; index++) {
+                const character = text[index];
+                if (quoted) {
+                    if (character === '"' && text[index + 1] === '"') {
+                        field += '"';
+                        index++;
+                    } else if (character === '"') {
+                        quoted = false;
+                    } else {
+                        field += character;
+                    }
+                } else if (character === '"' && field === '') {
+                    quoted = true;
+                } else if (character === ',') {
+                    row.push(field);
+                    field = '';
+                } else if (character === '\n' || character === '\r') {
+                    if (character === '\r' && text[index + 1] === '\n') index++;
+                    row.push(field);
+                    if (row.some(value => value !== '')) rows.push(row);
+                    row = [];
+                    field = '';
+                } else {
+                    field += character;
+                }
+            }
+            row.push(field);
+            if (row.some(value => value !== '')) rows.push(row);
+            if (rows.length < 2) return [];
+            const headers = rows[0];
+            headers[0] = String(headers[0] || '').replace(/^\uFEFF/, '');
+            return rows.slice(1).map(values => Object.fromEntries(headers.map((header, index) => [header, values[index] ?? ''])));
         }
 
         function numberOrNull(value) {
@@ -1458,9 +1941,12 @@
         function getPriceHistory() {
             const liveSeries = liveData.nifty?.series;
             if (Array.isArray(liveSeries) && liveSeries.length >= 20) {
-                return liveSeries
+                const normalized = liveSeries
                     .map(item => ({ Date: item.date, Spot: Number(item.close) }))
                     .filter(item => item.Date && Number.isFinite(item.Spot));
+                return liveData.marketState === 'market-hours' && normalized.length > 1
+                    ? normalized.slice(0, -1)
+                    : normalized;
             }
             return dailyData.map(item => ({ Date: item.Date, Spot: Number(item.Spot) }));
         }
@@ -1558,6 +2044,177 @@
             };
         }
 
+        function calculateMarketRegime() {
+            const history = getPriceHistory();
+            if (history.length < 50) return { label: 'Insufficient data', detail: `Need 50 sessions; ${history.length} available` };
+            const closes = history.map(item => item.Spot);
+            const spot = closes.at(-1);
+            const ema20 = emaSeries(closes, 20).at(-1);
+            const ema50 = emaSeries(closes, 50).at(-1);
+            if (spot > ema20 && ema20 > ema50) {
+                return { label: 'Uptrend', detail: 'Close > EMA20 > EMA50', tone: 'up' };
+            }
+            if (spot < ema20 && ema20 < ema50) {
+                return { label: 'Downtrend', detail: 'Close < EMA20 < EMA50', tone: 'down' };
+            }
+            return { label: 'Transition', detail: 'Close and EMA ordering is mixed', tone: 'neutral' };
+        }
+
+        function calculateVolatilityProfile() {
+            const series = Array.isArray(liveData.vix?.series) ? liveData.vix.series : [];
+            const values = series.map(item => Number(item.close)).filter(Number.isFinite);
+            const current = Number(liveData.vix?.price);
+            if (!Number.isFinite(current) || values.length < 10) {
+                return { label: 'Unavailable', percentile: null, sample: values.length };
+            }
+            const rank = values.filter(value => value <= current).length / values.length;
+            const label = rank < 0.25 ? 'Low' : rank > 0.75 ? 'High' : 'Typical';
+            return { label, percentile: Math.round(rank * 100), sample: values.length };
+        }
+
+        function calculateCallStats() {
+            const calls = Array.isArray(liveData.calls) ? liveData.calls : [];
+            const eligible = calls.filter(call => call.resolved === true && ['up', 'down'].includes(call.lean) && typeof call.correct === 'boolean');
+            const correct = eligible.filter(call => call.correct).length;
+            const pending = calls.filter(call => !call.resolved).length;
+            const neutral = calls.filter(call => call.resolved && call.lean === 'neutral').length;
+            return {
+                eligible: eligible.length,
+                correct,
+                pending,
+                neutral,
+                accuracy: eligible.length ? correct / eligible.length : null
+            };
+        }
+
+        function bollingerSeries(values, period = 20) {
+            const middle = Array(values.length).fill(null);
+            const upper = Array(values.length).fill(null);
+            const lower = Array(values.length).fill(null);
+            for (let index = period - 1; index < values.length; index++) {
+                const window = values.slice(index - period + 1, index + 1);
+                const mean = window.reduce((sum, value) => sum + value, 0) / period;
+                const variance = window.reduce((sum, value) => sum + (value - mean) ** 2, 0) / period;
+                const deviation = Math.sqrt(variance);
+                middle[index] = mean;
+                upper[index] = mean + 2 * deviation;
+                lower[index] = mean - 2 * deviation;
+            }
+            return { middle, upper, lower };
+        }
+
+        function renderSourceHealth() {
+            const grid = document.getElementById('sourceHealthGrid');
+            if (!grid) return;
+            grid.innerHTML = '';
+            const latestDate = liveData.latestSessionDate;
+            const sources = [
+                ['Nifty 50', liveData.nifty],
+                ['Sensex', liveData.sensex],
+                ['Bank Nifty', liveData.bankNifty],
+                ['India VIX', liveData.vix]
+            ];
+            sources.forEach(([name, source]) => {
+                const sessionDate = source?.session_date || 'Unavailable';
+                const stale = source?.stale === true || source?.retained_after_fetch_error === true;
+                const aligned = latestDate && sessionDate === latestDate;
+                const row = document.createElement('div');
+                row.className = 'health-row';
+                const details = document.createElement('div');
+                const title = document.createElement('strong');
+                title.textContent = name;
+                const metadata = document.createElement('small');
+                metadata.textContent = `${source?.source || 'Bundled fallback'} · ${sessionDate}`;
+                details.append(title, metadata);
+                const status = document.createElement('span');
+                status.className = `health-status ${stale || !aligned ? 'down' : 'up'}`;
+                status.textContent = stale ? 'Last good value' : aligned ? 'Aligned' : 'Different date';
+                row.append(details, status);
+                grid.appendChild(row);
+            });
+            const lastOptionsDate = dailyData.at(-1)?.Date;
+            const optionsRow = document.createElement('div');
+            optionsRow.className = 'health-row';
+            const optionsDetails = document.createElement('div');
+            const optionsTitle = document.createElement('strong');
+            optionsTitle.textContent = 'Options research';
+            const optionsMeta = document.createElement('small');
+            optionsMeta.textContent = `Bundled options summary · ${lastOptionsDate || 'Unavailable'}`;
+            optionsDetails.append(optionsTitle, optionsMeta);
+            const optionsStatus = document.createElement('span');
+            optionsStatus.className = `health-status ${lastOptionsDate === latestDate ? 'up' : 'down'}`;
+            optionsStatus.textContent = lastOptionsDate === latestDate ? 'Aligned' : 'Older snapshot';
+            optionsRow.append(optionsDetails, optionsStatus);
+            grid.appendChild(optionsRow);
+            const errors = Array.isArray(liveData.logErrors) ? liveData.logErrors : [];
+            document.getElementById('sourceHealthNote').textContent =
+                `${liveData.logMessage || 'Source status is based on the latest published JSON.'} Options files update separately from market closes.${errors.length ? ` Source notes: ${errors.join('; ')}` : ''}`;
+        }
+
+        function csvCell(value) {
+            if (value === null || value === undefined) return '';
+            let text = String(value);
+            if (typeof value === 'string' && /^[\s\x00-\x1F]*[=+\-@]/.test(text)) text = `'${text}`;
+            return `"${text.replaceAll('"', '""')}"`;
+        }
+
+        function exportResearchCsv() {
+            const columns = ['Date', 'Spot', 'PCR_Near', 'PCR_All', 'MaxPain_Near', 'Support_Strike', 'Resistance_Strike', 'VIX', 'Days_To_Expiry', 'Net_OI_Chg_Near', 'NextDay_Move_pct'];
+            const rows = [columns.map(csvCell).join(',')];
+            dailyData.forEach(row => rows.push(columns.map(column => csvCell(row[column])).join(',')));
+            const blob = new Blob([rows.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `nifty-research-${dailyData.at(-1)?.Date || 'export'}.csv`;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            URL.revokeObjectURL(url);
+            document.getElementById('actionStatus').textContent = `Exported ${dailyData.length} research rows with source dates.`;
+        }
+
+        function buildShareSummary() {
+            const marketDate = liveData.latestSessionDate || liveData.nifty?.session_date || 'unavailable';
+            const marketLabel = liveData.marketState === 'market-hours' ? 'Latest published price (intraday/provisional)' : 'Completed-session price';
+            const options = dailyData.at(-1) || {};
+            const regime = calculateMarketRegime();
+            const volatility = calculateVolatilityProfile();
+            const stats = calculateCallStats();
+            const accuracy = stats.accuracy === null ? 'not available (n=0)' : `${formatPercent(stats.accuracy, 1)} (n=${stats.eligible})`;
+            return [
+                'Nifty Research Lab — Advanced V2',
+                `${marketLabel} (${marketDate}): Nifty ${formatNumber(liveData.nifty?.price)}`,
+                `Price regime: ${regime.label} (${regime.detail})`,
+                `India VIX: ${formatNumber(liveData.vix?.price, 2)} · ${volatility.label}${volatility.percentile === null ? '' : ` (${volatility.percentile}th percentile, n=${volatility.sample})`}`,
+                `Options snapshot (${options.Date || 'unavailable'}): support ${formatNumber(options.Support_Strike, 0)}, resistance ${formatNumber(options.Resistance_Strike, 0)}, PCR ${formatNumber(options.PCR_Near, 3)}, max pain ${formatNumber(options.MaxPain_Near, 0)}`,
+                `Prospective directional accuracy: ${accuracy}`,
+                'Educational research only; not investment advice.'
+            ].join('\n');
+        }
+
+        async function shareResearchSummary() {
+            const text = buildShareSummary();
+            const url = location.href.split('?')[0];
+            if (navigator.share) {
+                try {
+                    await navigator.share({ title: 'Nifty Research Lab', text, url });
+                    document.getElementById('actionStatus').textContent = 'Research summary shared.';
+                    return;
+                } catch (error) {
+                    if (error?.name === 'AbortError') return;
+                }
+            }
+            const clipboardText = `${text}\n${url}`;
+            try {
+                await navigator.clipboard.writeText(clipboardText);
+                document.getElementById('actionStatus').textContent = 'Research summary copied to the clipboard.';
+            } catch (error) {
+                window.prompt('Copy this research summary:', clipboardText);
+                document.getElementById('actionStatus').textContent = 'Use the copy dialog to share the summary.';
+            }
+        }
+
         function calculateBollingerBands() {
             const history = getPriceHistory();
             if (history.length < 20) return null;
@@ -1607,14 +2264,28 @@
             indicators: renderIndicatorsTab,
             check: renderCheckTab,
             news: renderNewsTab,
-            learn: () => {}
+            learn: filterGlossary
         };
 
         const primaryTabs = [...document.querySelectorAll('.tab')];
         const moreTabs = document.getElementById('moreTabs');
+        const advancedTabNames = new Set(['day', 'trends', 'signals', 'indicators', 'check']);
+
+        function applyViewMode(mode, { persist = true } = {}) {
+            uiState.viewMode = mode === 'beginner' ? 'beginner' : 'advanced';
+            document.body.dataset.viewMode = uiState.viewMode;
+            const button = document.getElementById('viewModeBtn');
+            const isAdvanced = uiState.viewMode === 'advanced';
+            button.textContent = isAdvanced ? 'Advanced view' : 'Beginner view';
+            button.setAttribute('aria-pressed', String(isAdvanced));
+            button.title = isAdvanced ? 'Switch to the simplified beginner view' : 'Switch to the full advanced view';
+            if (!isAdvanced && advancedTabNames.has(currentTab)) activateTab('live', { focusTab: true });
+            if (persist) saveUIState();
+        }
 
         function activateTab(tabName, { focusTab = false } = {}) {
             if (!tabRenderers[tabName]) return;
+            if (uiState.viewMode === 'beginner' && advancedTabNames.has(tabName)) tabName = 'live';
 
             primaryTabs.forEach(tab => {
                 const isActive = tab.dataset.tab === tabName;
@@ -1652,23 +2323,76 @@
             });
         }
 
-        primaryTabs.forEach((tab, index) => {
+        primaryTabs.forEach(tab => {
             tab.addEventListener('click', () => activateTab(tab.dataset.tab));
             tab.addEventListener('keydown', event => {
+                const availableTabs = primaryTabs.filter(candidate => uiState.viewMode === 'advanced' || !candidate.classList.contains('advanced-only'));
+                const index = availableTabs.indexOf(tab);
                 let targetIndex = null;
-                if (event.key === 'ArrowRight') targetIndex = (index + 1) % primaryTabs.length;
-                if (event.key === 'ArrowLeft') targetIndex = (index - 1 + primaryTabs.length) % primaryTabs.length;
+                if (event.key === 'ArrowRight') targetIndex = (index + 1) % availableTabs.length;
+                if (event.key === 'ArrowLeft') targetIndex = (index - 1 + availableTabs.length) % availableTabs.length;
                 if (event.key === 'Home') targetIndex = 0;
-                if (event.key === 'End') targetIndex = primaryTabs.length - 1;
+                if (event.key === 'End') targetIndex = availableTabs.length - 1;
                 if (targetIndex === null) return;
                 event.preventDefault();
-                activateTab(primaryTabs[targetIndex].dataset.tab, { focusTab: true });
+                activateTab(availableTabs[targetIndex].dataset.tab, { focusTab: true });
             });
         });
 
         moreTabs.addEventListener('change', event => {
-            if (event.target.value) activateTab(event.target.value);
+            if (!event.target.value) return;
+            const target = event.target.value;
+            activateTab(target);
+            requestAnimationFrame(() => document.getElementById(`tab-${target}`)?.focus());
         });
+
+        document.getElementById('viewModeBtn').addEventListener('click', () => {
+            applyViewMode(uiState.viewMode === 'advanced' ? 'beginner' : 'advanced');
+            tabRenderers[currentTab]();
+        });
+
+        document.querySelectorAll('.chart-range-btn').forEach(button => {
+            button.addEventListener('click', () => {
+                uiState.chartRange = Number(button.dataset.range);
+                saveUIState();
+                renderMiniChart();
+            });
+        });
+
+        document.querySelectorAll('[data-overlay]').forEach(input => {
+            input.addEventListener('change', () => {
+                uiState.overlays[input.dataset.overlay] = input.checked;
+                saveUIState();
+                renderMiniChart();
+            });
+        });
+
+        document.getElementById('indicatorView').addEventListener('change', event => {
+            uiState.indicatorView = event.target.value;
+            saveUIState();
+            applyIndicatorView();
+        });
+
+        document.getElementById('newsSearch').addEventListener('input', event => {
+            uiState.newsQuery = event.target.value;
+            saveUIState();
+            renderNewsTab();
+        });
+
+        document.getElementById('newsCategory').addEventListener('change', event => {
+            uiState.newsCategory = event.target.value;
+            saveUIState();
+            renderNewsTab();
+        });
+
+        document.getElementById('glossarySearch').addEventListener('input', event => {
+            uiState.glossaryQuery = event.target.value;
+            saveUIState();
+            filterGlossary();
+        });
+
+        document.getElementById('exportBtn').addEventListener('click', exportResearchCsv);
+        document.getElementById('shareBtn').addEventListener('click', shareResearchSummary);
 
         // ============ RENDER LIVE TAB ============
         function renderLiveTab() {
@@ -1677,19 +2401,21 @@
             const sensex = liveData.sensex;
             const bankNifty = liveData.bankNifty;
             const vix = liveData.vix || { price: last.VIX, delta: 0 };
+            const isIntraday = liveData.marketState === 'market-hours';
+            const hasDataWarning = ['partial', 'offline', 'fallback'].includes(liveData.status)
+                || [nifty, sensex, bankNifty, vix].some(source => source?.stale === true || source?.retained_after_fetch_error === true);
             const statusParts = [
-                `Prices as of ${liveData.latestSessionDate || nifty.session_date || last.Date}`,
+                `${isIntraday ? 'Latest published prices' : 'Completed-session prices'} as of ${liveData.latestSessionDate || nifty.session_date || 'date unavailable'}`,
                 `options research through ${last.Date}`
             ];
             if (liveData.marketState) statusParts.push(liveData.marketState.replaceAll('-', ' '));
-            if (liveData.status === 'partial' || vix.stale) statusParts.push('some sources are using the last good value');
+            if (hasDataWarning) statusParts.push('some sources are offline, fallback, or using the last good value');
             const dataStatus = document.getElementById('dataStatus');
             dataStatus.textContent = statusParts.join(' · ') + '. Educational, not investment advice.';
-            dataStatus.className = `text-block ${liveData.status === 'partial' || vix.stale ? 'warning' : 'info'}`;
+            dataStatus.className = `text-block ${hasDataWarning ? 'warning' : 'info'}`;
 
             const marketState = String(liveData.marketState || 'latest session').replaceAll('-', ' ');
-            const hasDataWarning = liveData.status === 'partial' || vix.stale;
-            const isMarketOpen = marketState.includes('open');
+            const isMarketOpen = marketState.includes('market-hours') || marketState.includes('open');
             const statusDot = document.getElementById('marketStatusDot');
             statusDot.className = `status-dot ${hasDataWarning ? 'warning' : isMarketOpen ? 'open' : 'closed'}`;
             const updatedLabel = formatUpdatedTime(liveData.updatedAt);
@@ -1715,12 +2441,27 @@
             const range2Sigma = range1Sigma * 2;
             document.getElementById('vixRange1').textContent = `±${formatNumber(range1Sigma, 0)}`;
             document.getElementById('vixRange2').textContent = `±${formatNumber(range2Sigma, 0)}`;
+            const marketDate = liveData.latestSessionDate || nifty.session_date || last.Date;
+            const optionsDate = last.Date;
+            const optionsDateLabel = `Options ${formatSessionDate(optionsDate)}`;
+            const marketDateLabel = `${isIntraday ? 'Latest price' : 'Market close'} ${formatSessionDate(marketDate)}`;
             document.getElementById('overviewSupport').textContent = formatNumber(last.Support_Strike, 0);
             document.getElementById('overviewResistance').textContent = formatNumber(last.Resistance_Strike, 0);
+            document.getElementById('overviewPCR').textContent = formatNumber(last.PCR_Near, 3);
+            document.getElementById('overviewMaxPain').textContent = formatNumber(last.MaxPain_Near, 0);
+            document.getElementById('overviewVix').textContent = formatNumber(vix.price, 2);
             document.getElementById('overviewRange').textContent = `${formatNumber(nifty.price - range1Sigma, 0)}–${formatNumber(nifty.price + range1Sigma, 0)}`;
+            document.getElementById('supportAsOf').textContent = optionsDateLabel;
+            document.getElementById('resistanceAsOf').textContent = optionsDateLabel;
+            document.getElementById('pcrAsOf').textContent = optionsDateLabel;
+            document.getElementById('maxPainAsOf').textContent = optionsDateLabel;
+            document.getElementById('vixAsOf').textContent = marketDateLabel;
+            document.getElementById('rangeAsOf').textContent = marketDateLabel;
+            document.getElementById('snapshotDates').textContent =
+                `${isIntraday ? 'Latest published price' : 'Market close'} ${formatSessionDate(marketDate)} · options positioning ${formatSessionDate(optionsDate)}${marketDate !== optionsDate ? ' · dates differ' : ''}`;
 
             const fallbackLean = calculateTrendLean();
-            const liveLean = liveData.trendLean;
+            const liveLean = isIntraday ? null : liveData.trendLean;
             const lean = liveLean?.lean || fallbackLean.lean;
             const reasons = Array.isArray(liveLean?.reasons)
                 ? liveLean.reasons.join(' · ')
@@ -1734,11 +2475,32 @@
             document.getElementById('overviewSignal').textContent = signalLabels[lean] || 'Neutral';
             document.getElementById('overviewSignal').className = `signal-badge-value ${lean}`;
             document.getElementById('overviewSummary').textContent =
-                `Nifty 50 is ${formatNumber(nifty.price)}. The experimental research signal is ${(signalLabels[lean] || 'neutral').toLowerCase()}, with an estimated one-session VIX range of ±${formatNumber(range1Sigma, 0)} points. Research levels use data through ${formatSessionDate(last.Date)}.`;
+                `Nifty 50 is ${formatNumber(nifty.price)}. The experimental research signal is ${(signalLabels[lean] || 'neutral').toLowerCase()}, with an estimated one-session VIX range of ±${formatNumber(range1Sigma, 0)} points. Options levels are dated ${formatSessionDate(optionsDate)}.`;
+
+            const regime = calculateMarketRegime();
+            const volatility = calculateVolatilityProfile();
+            const regimeElement = document.getElementById('overviewRegime');
+            regimeElement.textContent = regime.label;
+            regimeElement.className = `signal-badge-value ${regime.tone || ''}`;
+            document.getElementById('overviewRegimeMeta').textContent = `${isIntraday ? 'Completed sessions · ' : ''}${regime.detail}`;
+            document.getElementById('overviewVolatility').textContent = volatility.label;
+            document.getElementById('overviewVolatilityMeta').textContent = volatility.percentile === null
+                ? `Need more VIX history · n=${volatility.sample}`
+                : `${volatility.percentile}th percentile · n=${volatility.sample}`;
+            renderSourceHealth();
 
             const trackRecord = document.getElementById('trackRecord');
             trackRecord.innerHTML = '';
             const calls = Array.isArray(liveData.calls) ? liveData.calls.slice(-20).reverse() : [];
+            const callStats = calculateCallStats();
+            document.getElementById('trackAccuracy').textContent = callStats.accuracy === null
+                ? 'Not available'
+                : formatPercent(callStats.accuracy, 1);
+            document.getElementById('trackSample').textContent = `n=${callStats.eligible}`;
+            document.getElementById('trackPending').textContent = String(callStats.pending);
+            document.getElementById('trackMethod').textContent = callStats.eligible
+                ? `${callStats.correct} of ${callStats.eligible} resolved directional calls were correct. ${callStats.neutral} resolved neutral calls are excluded.`
+                : 'Accuracy starts after a directional call has a resolved next-session outcome. Pending and neutral calls are excluded.';
             if (calls.length === 0) {
                 trackRecord.innerHTML = '<tr><td colspan="4">The evening log starts after the first successful post-close update.</td></tr>';
             } else {
@@ -1770,36 +2532,79 @@
             const ctx = document.getElementById('miniChart');
             if (!ctx) return;
 
-            const last5 = getPriceHistory().slice(-5);
-            const labels = last5.map(item => item.Date);
-            const data = last5.map(item => item.Spot);
+            const history = getPriceHistory();
+            const range = [5, 22, 66].includes(Number(uiState.chartRange)) ? Number(uiState.chartRange) : 5;
+            const visible = history.slice(-range);
+            const startIndex = history.length - visible.length;
+            const labels = visible.map(item => item.Date);
+            const prices = history.map(item => item.Spot);
+            const ema20 = emaSeries(prices, 20).slice(startIndex);
+            const ema50 = emaSeries(prices, 50).slice(startIndex);
+            const bands = bollingerSeries(prices);
+            const rangeDescriptions = { 5: 'Five trading sessions', 22: 'Approximately one trading month (22 sessions)', 66: 'Approximately three trading months (66 sessions)' };
+
+            document.getElementById('miniChartRangeDescription').textContent = `${rangeDescriptions[range]} · ${visible.length} completed sessions`;
+            document.querySelectorAll('.chart-range-btn').forEach(button => {
+                button.setAttribute('aria-pressed', String(Number(button.dataset.range) === range));
+            });
+            document.querySelectorAll('[data-overlay]').forEach(input => {
+                input.checked = Boolean(uiState.overlays[input.dataset.overlay]);
+            });
+
+            const datasets = [{
+                label: 'Nifty 50 close',
+                data: visible.map(item => item.Spot),
+                fill: false,
+                borderColor: cssColor('--chart-line'),
+                backgroundColor: 'rgba(36, 87, 214, 0.08)',
+                borderWidth: 2.5,
+                pointRadius: visible.length <= 22 ? 2 : 0,
+                tension: 0.25
+            }];
+            if (uiState.viewMode === 'advanced' && uiState.overlays.ema20) datasets.push({
+                label: 'EMA 20', data: ema20, borderColor: '#087a47', borderWidth: 1.7, pointRadius: 0, tension: 0.25
+            });
+            if (uiState.viewMode === 'advanced' && uiState.overlays.ema50) datasets.push({
+                label: 'EMA 50', data: ema50, borderColor: '#bd2444', borderWidth: 1.7, pointRadius: 0, tension: 0.25
+            });
+            if (uiState.viewMode === 'advanced' && uiState.overlays.bollinger) {
+                datasets.push(
+                    { label: 'Bollinger upper', data: bands.upper.slice(startIndex), borderColor: 'rgba(189,36,68,0.55)', borderDash: [5, 4], borderWidth: 1, pointRadius: 0 },
+                    { label: 'Bollinger lower', data: bands.lower.slice(startIndex), borderColor: 'rgba(8,122,71,0.55)', borderDash: [5, 4], borderWidth: 1, pointRadius: 0 }
+                );
+            }
 
             if (charts.mini) charts.mini.destroy();
-            
             charts.mini = createChart('miniChart', {
                 type: 'line',
-                data: {
-                    labels,
-                    datasets: [{
-                        label: 'Nifty 50',
-                        data,
-                        fill: false,
-                        borderColor: '#0d7a3d',
-                        borderWidth: 2,
-                        pointRadius: 3,
-                        pointBackgroundColor: '#0d7a3d',
-                        tension: 0.4
-                    }]
-                },
+                data: { labels, datasets },
                 options: {
                     responsive: true,
                     maintainAspectRatio: false,
-                    plugins: { legend: { display: false } },
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: { display: uiState.viewMode === 'advanced' && datasets.length > 1, position: 'bottom' },
+                        tooltip: {
+                            callbacks: {
+                                title: items => items.length ? formatSessionDate(items[0].label) : '',
+                                label: item => `${item.dataset.label}: ${formatNumber(item.parsed.y, 2)}`
+                            }
+                        }
+                    },
                     scales: {
-                        y: { display: false }
+                        x: { ticks: { maxTicksLimit: range === 66 ? 8 : 6 } },
+                        y: { ticks: { callback: value => Number(value).toLocaleString('en-IN') } }
                     }
                 }
             });
+
+            if (visible.length > 1) {
+                const first = visible[0].Spot;
+                const last = visible.at(-1).Spot;
+                const change = (last / first - 1) * 100;
+                document.getElementById('miniChartSummary').textContent =
+                    `${formatSessionDate(visible[0].Date)} to ${formatSessionDate(visible.at(-1).Date)}: Nifty moved ${change >= 0 ? 'up' : 'down'} ${formatNumber(Math.abs(change), 2)}%.`;
+            }
         }
 
         function renderHeadlines() {
@@ -1820,12 +2625,69 @@
         // ============ RENDER DAY TAB ============
         function renderDayTab() {
             const datePicker = document.getElementById('dayPicker');
-            const latestDate = dailyData[dailyData.length - 1].Date;
-            datePicker.min = dailyData[0].Date;
-            datePicker.max = latestDate;
-            if (!datePicker.value) datePicker.value = latestDate;
-            datePicker.onchange = (event) => renderSelectedDay(event.target.value);
+            const comparePicker = document.getElementById('comparePicker');
+            const dates = dailyData.map(row => row.Date).reverse();
+            const latestDate = dates[0];
+            const previousPrimary = datePicker.value;
+            const previousComparison = comparePicker.value || uiState.compareDate;
+
+            [datePicker, comparePicker].forEach(select => {
+                select.innerHTML = '';
+                dates.forEach(date => select.add(new Option(formatSessionDate(date), date)));
+            });
+            datePicker.value = dates.includes(previousPrimary) ? previousPrimary : latestDate;
+            comparePicker.value = dates.includes(previousComparison) ? previousComparison : dates[Math.min(20, dates.length - 1)];
+            uiState.compareDate = comparePicker.value;
+
+            datePicker.onchange = event => {
+                renderSelectedDay(event.target.value);
+                renderDayComparison(event.target.value, comparePicker.value);
+            };
+            comparePicker.onchange = event => {
+                uiState.compareDate = event.target.value;
+                saveUIState();
+                renderDayComparison(datePicker.value, event.target.value);
+            };
             renderSelectedDay(datePicker.value);
+            renderDayComparison(datePicker.value, comparePicker.value);
+        }
+
+        function renderDayComparison(dateA, dateB) {
+            const rowA = dailyData.find(row => row.Date === dateA);
+            const rowB = dailyData.find(row => row.Date === dateB);
+            const tbody = document.getElementById('comparisonTable');
+            document.getElementById('compareDateA').textContent = formatSessionDate(dateA);
+            document.getElementById('compareDateB').textContent = formatSessionDate(dateB);
+            tbody.innerHTML = '';
+            if (!rowA || !rowB) {
+                tbody.innerHTML = '<tr><td colspan="4">Both selected dates must have options-summary data.</td></tr>';
+                return;
+            }
+            const metrics = [
+                ['Spot', 'Spot', 2],
+                ['India VIX', 'VIX', 2],
+                ['PCR near', 'PCR_Near', 3],
+                ['PCR all', 'PCR_All', 3],
+                ['Max pain', 'MaxPain_Near', 0],
+                ['Support', 'Support_Strike', 0],
+                ['Resistance', 'Resistance_Strike', 0],
+                ['Net OI change', 'Net_OI_Chg_Near', 0],
+                ['Days to expiry', 'Days_To_Expiry', 0]
+            ];
+            metrics.forEach(([label, key, decimals]) => {
+                const valueA = Number(rowA[key]);
+                const valueB = Number(rowB[key]);
+                const change = Number.isFinite(valueA) && Number.isFinite(valueB) ? valueA - valueB : null;
+                const row = document.createElement('tr');
+                [label, formatNumber(valueA, decimals), formatNumber(valueB, decimals), change === null ? '—' : `${change > 0 ? '+' : ''}${formatNumber(change, decimals)}`]
+                    .forEach((value, index) => {
+                        const cell = document.createElement(index === 0 ? 'th' : 'td');
+                        cell.textContent = value;
+                        if (index === 0) cell.scope = 'row';
+                        row.appendChild(cell);
+                    });
+                tbody.appendChild(row);
+            });
         }
 
         function renderSelectedDay(selectedDate) {
@@ -1869,7 +2731,7 @@
                 canvas.hidden = true;
                 const message = document.createElement('p');
                 message.className = 'chart-error';
-                message.textContent = 'No strike OI rows are embedded for this date. Choose 19 Jun 2026 to view the sample strike chart.';
+                message.textContent = `No strike-level OI rows are available for ${formatSessionDate(selectedDate)}. Summary metrics above remain available.`;
                 message.style.cssText = 'color:var(--muted);font-size:12px;padding:16px 0;text-align:center';
                 container.appendChild(message);
                 return;
@@ -1940,7 +2802,7 @@
             renderRangeBarChart({ Spot: spot }, range1, range2);
 
             const fallbackLean = calculateTrendLean();
-            const lean = liveData.trendLean?.lean || fallbackLean.lean;
+            const lean = liveData.marketState === 'market-hours' ? fallbackLean.lean : (liveData.trendLean?.lean || fallbackLean.lean);
             const leanEl = document.getElementById('tomorrowLean');
             leanEl.textContent = lean.toUpperCase();
             leanEl.className = `lean ${lean}`;
@@ -2084,24 +2946,33 @@
             tbody.innerHTML = '';
             const bands = calculateBollingerBands();
             const indicators = [
-                { name: 'Bollinger Upper Touch', signal: bands ? bands.upper > last.Spot : null, accuracy: 0.48 },
-                { name: 'RSI > 70', signal: getPriceHistory().length >= 15 ? calculateRSI() > 70 : null, accuracy: 0.46 },
-                { name: 'MACD Positive', signal: getPriceHistory().length >= 35 ? calculateMACD() > 0 : null, accuracy: null },
-                { name: 'EMA 20 > 50', signal: getPriceHistory().length >= 50 ? calculateEMA(20) > calculateEMA(50) : null, accuracy: null },
-                { name: 'Supertrend Up', signal: getPriceHistory().length >= 11 ? calculateSupertrend() === 'up' : null, accuracy: 0.49 }
+                { name: 'Price above upper Bollinger band', signal: bands ? last.Spot > bands.upper : null, evidence: 'Current reading only' },
+                { name: 'RSI above 70', signal: getPriceHistory().length >= 15 ? calculateRSI() > 70 : null, evidence: 'Current reading only' },
+                { name: 'MACD histogram positive', signal: getPriceHistory().length >= 35 ? calculateMACD() > 0 : null, evidence: 'Current reading only' },
+                { name: 'EMA 20 above EMA 50', signal: getPriceHistory().length >= 50 ? calculateEMA(20) > calculateEMA(50) : null, evidence: 'Current reading only' },
+                { name: 'Close-based Supertrend up', signal: getPriceHistory().length >= 11 ? calculateSupertrend() === 'up' : null, evidence: 'Approximation' }
             ];
 
-            indicators.forEach(ind => {
-                const signalText = ind.signal === null ? 'Not enough data' : ind.signal ? 'Yes' : 'No';
-                const accuracyText = ind.accuracy === null ? '—' : formatPercent(ind.accuracy);
+            indicators.forEach(indicator => {
+                const signalText = indicator.signal === null ? 'Not enough data' : indicator.signal ? 'Yes' : 'No';
                 const row = document.createElement('tr');
                 row.innerHTML = `
-                    <td><strong>${escapeHtml(ind.name)}</strong></td>
+                    <td><strong>${escapeHtml(indicator.name)}</strong></td>
                     <td>${signalText}</td>
-                    <td>${accuracyText}</td>
-                    <td style="color:var(--down);">✗ Not confirmed</td>
+                    <td>${escapeHtml(indicator.evidence)}</td>
+                    <td style="color:var(--down);">✗ Not backtested</td>
                 `;
                 tbody.appendChild(row);
+            });
+            applyIndicatorView();
+        }
+
+        function applyIndicatorView() {
+            const selector = document.getElementById('indicatorView');
+            if (!selector) return;
+            selector.value = uiState.indicatorView;
+            document.querySelectorAll('.indicator-panel').forEach(panel => {
+                panel.hidden = uiState.indicatorView !== 'all' && panel.dataset.indicator !== uiState.indicatorView;
             });
         }
 
@@ -2445,42 +3316,63 @@
         // ============ RENDER NEWS TAB ============
         function renderNewsTab() {
             const newsContainer = document.getElementById('newsItems');
-            if (liveData.news.length === 0) {
-                newsContainer.innerHTML = `
-                    <div class="text-block">
-                        <strong>Dated News Snapshot (Educational Reference)</strong><br><br>
-                        Latest live news would load here from an RSS feed. For this demonstration, we show a snapshot of common market categories.
-                    </div>
-                    <div class="news-item">
-                        <div class="news-category">Market</div>
-                        <div class="news-title">Nifty Options Positioning: What's the Lean?</div>
-                        <div class="news-date">From live RSS feed (updated hourly during market hours)</div>
-                    </div>
-                    <div class="news-item">
-                        <div class="news-category">Strategy</div>
-                        <div class="news-title">Understanding Open Interest Concentration</div>
-                        <div class="news-date">Educational resource</div>
-                    </div>
-                    <div class="news-item">
-                        <div class="news-category">Risk</div>
-                        <div class="news-title">When Markets Gap: Managing Overnight Risk</div>
-                        <div class="news-date">Educational resource</div>
-                    </div>
-                `;
+            const searchInput = document.getElementById('newsSearch');
+            const categorySelect = document.getElementById('newsCategory');
+            searchInput.value = uiState.newsQuery;
+
+            const news = Array.isArray(liveData.news) ? liveData.news : [];
+            const categories = [...new Set(news.map(item => String(item.category || 'Other')).filter(Boolean))].sort();
+            const previousCategory = uiState.newsCategory;
+            categorySelect.innerHTML = '<option value="all">All categories</option>';
+            categories.forEach(category => categorySelect.add(new Option(category, category)));
+            uiState.newsCategory = previousCategory === 'all' || categories.includes(previousCategory) ? previousCategory : 'all';
+            categorySelect.value = uiState.newsCategory;
+
+            const query = uiState.newsQuery.trim().toLowerCase();
+            const filtered = news.filter(item => {
+                const category = String(item.category || 'Other');
+                const matchesCategory = uiState.newsCategory === 'all' || category === uiState.newsCategory;
+                const searchable = `${item.title || ''} ${item.source || ''} ${category}`.toLowerCase();
+                return matchesCategory && (!query || searchable.includes(query));
+            });
+
+            document.getElementById('newsResultCount').textContent = `${filtered.length} of ${news.length} headlines`;
+            if (news.length === 0) {
+                newsContainer.innerHTML = '<div class="text-block empty-state"><strong>No published headlines are available.</strong><br>The dashboard retains market analytics when RSS feeds are unavailable.</div>';
+                return;
+            }
+            if (filtered.length === 0) {
+                newsContainer.innerHTML = '<div class="text-block empty-state">No headlines match the current filters.</div>';
                 return;
             }
 
-            newsContainer.innerHTML = liveData.news.map(n => {
-                const link = /^https?:\/\//.test(String(n.link || '')) ? String(n.link) : '';
+            newsContainer.innerHTML = filtered.map(item => {
+                const link = /^https?:\/\//.test(String(item.link || '')) ? String(item.link) : '';
+                const category = item.category || 'Other';
                 return `
-                    <div class="news-item">
-                        <div class="news-category">${escapeHtml(n.category)}</div>
-                        <div class="news-title">${escapeHtml(n.title)}</div>
-                        <div class="news-date">${escapeHtml(n.source || '')}${n.source ? ' · ' : ''}${escapeHtml(String(n.date || '').slice(0, 10))}</div>
-                        ${link ? `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" style="color:var(--text)">Open source</a>` : ''}
-                    </div>
+                    <article class="news-item">
+                        <div class="news-category">${escapeHtml(category)}</div>
+                        <div class="news-title">${escapeHtml(item.title)}</div>
+                        <div class="news-date">${escapeHtml(item.source || '')}${item.source ? ' · ' : ''}${escapeHtml(String(item.date || '').slice(0, 10))}</div>
+                        ${link ? `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Open source</a>` : ''}
+                    </article>
                 `;
             }).join('');
+        }
+
+        function filterGlossary() {
+            const input = document.getElementById('glossarySearch');
+            if (!input) return;
+            input.value = uiState.glossaryQuery;
+            const query = uiState.glossaryQuery.trim().toLowerCase();
+            const items = [...document.querySelectorAll('#tab-learn .glossary-item')];
+            let visible = 0;
+            items.forEach(item => {
+                const matches = !query || item.textContent.toLowerCase().includes(query);
+                item.hidden = !matches;
+                if (matches) visible++;
+            });
+            document.getElementById('glossaryResultCount').textContent = `${visible} of ${items.length} terms`;
         }
 
         // ============ AUTO-FETCH LIVE DATA ============
@@ -2505,29 +3397,44 @@
                 liveData.trendLean = data.trend_lean || null;
                 liveData.updatedAt = data.generated_at_ist || data.timestamp || data.log?.last_update || null;
                 liveData.latestSessionDate = data.latest_session_date || liveData.nifty?.session_date || null;
+                liveData.schemaVersion = Number(data.schema_version || 2);
                 liveData.marketState = data.market_state || null;
                 liveData.status = data.log?.status || null;
+                liveData.logErrors = Array.isArray(data.log?.errors) ? data.log.errors : [];
+                liveData.logMessage = data.log?.message || null;
                 liveData.calls = Array.isArray(data.calls) ? data.calls : liveData.calls;
                 liveData.news = Array.isArray(data.news) ? data.news : liveData.news;
-                tryLocalStorage('niftyLiveData', JSON.stringify(liveData));
+                tryLocalStorage('niftyLiveDataV2', JSON.stringify(liveData));
 
                 tabRenderers[currentTab]();
                 return true;
             } catch (error) {
                 console.error('Could not fetch live data; keeping the last good values:', error);
+                liveData.status = 'offline';
+                liveData.logMessage = 'The live-data file could not be reloaded; the last validated values remain visible.';
+                liveData.logErrors = [`Live-data request failed: ${error.message || 'network error'}`];
+                try {
+                    tabRenderers[currentTab]();
+                } catch (renderError) {
+                    console.error('Could not render offline state:', renderError);
+                }
                 return false;
             }
         }
 
         document.getElementById('updateBtn').addEventListener('click', async () => {
-            const btn = document.getElementById('updateBtn');
-            const originalText = btn.textContent;
-            btn.textContent = '⟳ Fetching...';
-            btn.disabled = true;
+            const button = document.getElementById('updateBtn');
+            const label = document.getElementById('updateBtnLabel');
+            label.textContent = 'Refreshing…';
+            button.disabled = true;
+            document.getElementById('actionStatus').textContent = 'Reloading the latest files published by GitHub Pages.';
 
             const [liveUpdated, researchUpdated] = await Promise.all([fetchLiveData(), loadResearchData()]);
-            btn.textContent = liveUpdated || researchUpdated ? '✓ Updated' : '✗ Kept last data';
-            setTimeout(() => { btn.textContent = originalText; btn.disabled = false; }, 2000);
+            label.textContent = liveUpdated || researchUpdated ? 'Updated' : 'Last saved data';
+            document.getElementById('actionStatus').textContent = liveUpdated || researchUpdated
+                ? 'The latest published dashboard files were loaded.'
+                : 'The network request failed; the last validated values remain visible.';
+            setTimeout(() => { label.textContent = 'Update'; button.disabled = false; }, 2000);
         });
 
         // ============ RESET ============
@@ -2536,6 +3443,8 @@
                 removeLocalStorage('dashboardState');
                 removeLocalStorage('lastUpdate');
                 removeLocalStorage('niftyLiveData');
+                removeLocalStorage('niftyLiveDataV2');
+                removeLocalStorage(UI_STATE_KEY);
                 location.reload();
             }
         });
@@ -2575,8 +3484,14 @@
         });
 
         // ============ INIT ============
+        loadUIState();
         loadCachedLiveData();
+        applyViewMode(uiState.viewMode, { persist: false });
+        document.getElementById('indicatorView').value = uiState.indicatorView;
+        document.getElementById('newsSearch').value = uiState.newsQuery;
+        document.getElementById('glossarySearch').value = uiState.glossaryQuery;
         activateTab('live');
+        filterGlossary();
         loadResearchData();
         fetchLiveData();
         setInterval(fetchLiveData, 60000);
