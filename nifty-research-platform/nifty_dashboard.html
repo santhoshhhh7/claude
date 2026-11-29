@@ -6,7 +6,7 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
     <meta http-equiv="Pragma" content="no-cache" />
     <meta http-equiv="Expires" content="0" />
-    <title>Nifty Options Research Dashboard</title>
+    <title>Nifty Research Lab | Market Research Dashboard</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
     <style>
         * {
@@ -16,26 +16,38 @@
         }
 
         :root {
-            --bg: #ffffff;
-            --text: #1a1a1a;
-            --border: #e0e0e0;
-            --card: #f5f5f5;
-            --muted: #666;
-            --up: #0d7a3d;
-            --down: #c41e3a;
-            --neutral: #666;
+            --bg: #f6f8fb;
+            --surface: #ffffff;
+            --text: #172033;
+            --border: #dce2ea;
+            --card: #ffffff;
+            --muted: #607089;
+            --accent: #2457d6;
+            --accent-soft: #eaf0ff;
+            --up: #087a47;
+            --down: #bd2444;
+            --neutral: #607089;
+            --chart-line: #172033;
+            --shadow: 0 8px 24px rgba(23, 32, 51, 0.07);
+            --content-max: 1180px;
             --safe: max(12px, env(safe-area-inset-left));
         }
 
         body.dark-mode {
-            --bg: #1a1a1a;
-            --text: #e0e0e0;
-            --border: #333;
-            --card: #252525;
-            --muted: #999;
+            --bg: #0f1521;
+            --surface: #171f2e;
+            --text: #edf2f8;
+            --border: #303b4e;
+            --card: #171f2e;
+            --muted: #aab5c6;
+            --accent: #82a7ff;
+            --accent-soft: #1d2d50;
+            --chart-line: #edf2f8;
+            --shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
         }
 
         body {
+            min-height: 100vh;
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
             background: var(--bg);
             color: var(--text);
@@ -48,10 +60,16 @@
             position: sticky;
             top: 0;
             z-index: 100;
-            background: var(--bg);
+            background: color-mix(in srgb, var(--surface) 94%, transparent);
             border-bottom: 1px solid var(--border);
             padding: 12px var(--safe) 0;
-            safe-area-inset-left: var(--safe);
+            backdrop-filter: blur(14px);
+        }
+
+        .header-top,
+        .tabs {
+            width: min(100%, var(--content-max));
+            margin-inline: auto;
         }
 
         .header-top {
@@ -59,50 +77,103 @@
             justify-content: space-between;
             align-items: center;
             padding-bottom: 12px;
-            gap: 8px;
+            gap: 12px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+        }
+
+        .brand-mark {
+            display: grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            flex: 0 0 38px;
+            border-radius: 10px;
+            color: #ffffff;
+            background: linear-gradient(135deg, #2457d6, #6c8df0);
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
         }
 
         .header-title {
-            font-weight: bold;
+            font-weight: 750;
             font-size: 16px;
-            flex: 1;
+            line-height: 1.2;
         }
+
+        .header-meta {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 4px;
+            color: var(--muted);
+            font-size: 11px;
+            white-space: nowrap;
+        }
+
+        .status-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 999px;
+            background: var(--neutral);
+        }
+
+        .status-dot.open { background: var(--up); }
+        .status-dot.closed { background: var(--accent); }
+        .status-dot.warning { background: #c77700; }
 
         .header-buttons {
             display: flex;
             gap: 6px;
         }
 
-        button {
-            padding: 6px 12px;
+        button,
+        select {
+            min-height: 44px;
+            padding: 8px 12px;
             border: 1px solid var(--border);
             background: var(--card);
             color: var(--text);
-            border-radius: 4px;
+            border-radius: 8px;
             cursor: pointer;
+            font: inherit;
             font-size: 12px;
-            font-weight: 500;
-            transition: all 0.2s;
-            white-space: nowrap;
+            font-weight: 600;
+            transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
         }
 
-        button:hover {
-            background: var(--border);
+        button:hover,
+        select:hover {
+            border-color: var(--accent);
+            background: var(--accent-soft);
         }
 
         button:active {
             transform: scale(0.98);
         }
 
+        button:focus-visible,
+        select:focus-visible,
+        input:focus-visible,
+        a:focus-visible {
+            outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+            outline-offset: 2px;
+        }
+
         .tabs {
             display: flex;
-            gap: 0;
+            align-items: center;
+            gap: 2px;
             overflow-x: auto;
             -webkit-overflow-scrolling: touch;
             scroll-behavior: smooth;
-            padding: 0 var(--safe);
             padding-bottom: 2px;
-            margin-bottom: 0;
             border-bottom: 1px solid var(--border);
         }
 
@@ -120,33 +191,44 @@
         }
 
         .tab {
-            padding: 12px 16px;
+            min-height: 44px;
+            padding: 10px 14px;
             border: none;
+            border-radius: 8px 8px 0 0;
             background: transparent;
-            color: var(--text);
+            color: var(--muted);
             cursor: pointer;
             font-size: 13px;
-            font-weight: 500;
+            font-weight: 650;
             white-space: nowrap;
-            border-bottom: 2px solid transparent;
-            transition: all 0.2s;
+            border-bottom: 3px solid transparent;
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
             flex-shrink: 0;
         }
 
         .tab:hover {
-            background: var(--card);
+            background: var(--accent-soft);
+            color: var(--text);
         }
 
         .tab.active {
-            border-bottom-color: var(--text);
+            border-bottom-color: var(--accent);
+            color: var(--accent);
             background: transparent;
+        }
+
+        .more-tabs {
+            min-height: 44px;
+            margin-left: auto;
+            flex: 0 0 auto;
         }
 
         .tab-content {
             display: none;
-            padding: calc(16px + max(12px, env(safe-area-inset-left)));
+            width: min(100%, var(--content-max));
+            margin-inline: auto;
+            padding: 24px calc(16px + max(12px, env(safe-area-inset-left))) 40px;
             padding-right: calc(16px + max(12px, env(safe-area-inset-right)));
-            padding-bottom: 32px;
             animation: fadeIn 0.2s ease-in;
         }
 
@@ -157,6 +239,98 @@
         @keyframes fadeIn {
             from { opacity: 0; }
             to { opacity: 1; }
+        }
+
+        .overview-hero {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 24px;
+            align-items: center;
+            margin-bottom: 16px;
+            padding: 22px;
+            border: 1px solid color-mix(in srgb, var(--accent) 20%, var(--border));
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--card), var(--accent-soft));
+            box-shadow: var(--shadow);
+        }
+
+        .eyebrow {
+            margin-bottom: 5px;
+            color: var(--accent);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+        }
+
+        .overview-hero h1 {
+            font-size: clamp(22px, 4vw, 32px);
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+        }
+
+        .overview-summary {
+            max-width: 720px;
+            margin-top: 8px;
+            color: var(--muted);
+        }
+
+        .signal-badge {
+            min-width: 142px;
+            padding: 14px 18px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+            text-align: center;
+        }
+
+        .signal-badge-label {
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .signal-badge-value {
+            margin-top: 2px;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .signal-badge-meta {
+            margin-top: 2px;
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin: 12px 0 20px;
+        }
+
+        .summary-item {
+            padding: 12px 14px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: var(--surface);
+        }
+
+        .summary-item span {
+            display: block;
+            color: var(--muted);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+        }
+
+        .summary-item strong {
+            display: block;
+            margin-top: 2px;
+            font-size: 15px;
         }
 
         .kpi-grid {
@@ -174,10 +348,11 @@
 
         .kpi-card {
             background: var(--card);
-            padding: 12px;
-            border-radius: 6px;
+            padding: 14px;
+            border-radius: 10px;
             border: 1px solid var(--border);
-            text-align: center;
+            text-align: left;
+            box-shadow: 0 3px 12px rgba(23, 32, 51, 0.035);
         }
 
         .kpi-label {
@@ -202,6 +377,9 @@
             color: var(--down);
         }
 
+        .up { color: var(--up); }
+        .down { color: var(--down); }
+
         .kpi-delta {
             font-size: 12px;
             color: var(--muted);
@@ -210,12 +388,13 @@
 
         .chart-container {
             position: relative;
-            height: 200px;
+            height: 240px;
             margin: 20px 0;
             background: var(--card);
             border: 1px solid var(--border);
-            border-radius: 6px;
-            padding: 12px;
+            border-radius: 10px;
+            padding: 14px;
+            box-shadow: 0 3px 12px rgba(23, 32, 51, 0.035);
         }
 
         .chart-title {
@@ -229,11 +408,12 @@
 
         .text-block {
             background: var(--card);
-            padding: 12px;
-            border-radius: 6px;
+            padding: 14px;
+            border-radius: 10px;
             border: 1px solid var(--border);
             margin: 16px 0;
             line-height: 1.6;
+            box-shadow: 0 3px 12px rgba(23, 32, 51, 0.035);
         }
 
         .text-block.warning {
@@ -351,11 +531,21 @@
         }
 
         .qa-question {
-            font-weight: bold;
-            cursor: pointer;
+            display: block;
+            width: 100%;
+            min-height: 44px;
             padding: 8px;
-            user-select: none;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
             color: var(--text);
+            font-weight: bold;
+            text-align: left;
+            user-select: none;
+        }
+
+        .qa-question:hover {
+            background: var(--accent-soft);
         }
 
         .qa-question::before {
@@ -436,14 +626,73 @@
         }
 
         .toggle-dark-mode {
-            width: 36px;
-            height: 36px;
+            width: 44px;
+            height: 44px;
             padding: 0;
             border-radius: 50%;
             font-size: 16px;
             display: flex;
             align-items: center;
             justify-content: center;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        @media (max-width: 700px) {
+            .header-top {
+                align-items: flex-start;
+            }
+
+            .header-buttons {
+                align-items: center;
+            }
+
+            #resetBtn {
+                display: none;
+            }
+
+            .header-meta {
+                max-width: 48vw;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .overview-hero {
+                grid-template-columns: 1fr;
+                gap: 14px;
+                padding: 18px;
+            }
+
+            .signal-badge {
+                min-width: 0;
+                text-align: left;
+            }
+
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .text-block {
+                overflow-x: auto;
+            }
+
+            table {
+                min-width: 560px;
+            }
+
+            .tab-content {
+                padding-top: 18px;
+            }
         }
 
         @media (max-width: 380px) {
@@ -470,30 +719,62 @@
 <body>
     <header>
         <div class="header-top">
-            <div class="header-title">📊 Nifty Research</div>
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">NR</div>
+                <div>
+                    <div class="header-title">Nifty Research Lab</div>
+                    <div class="header-meta" aria-live="polite">
+                        <span class="status-dot" id="marketStatusDot"></span>
+                        <span id="marketStatusText">Loading market status…</span>
+                    </div>
+                </div>
+            </div>
             <div class="header-buttons">
-                <button id="updateBtn" title="Reload live data">⟳ Update data</button>
-                <button id="resetBtn" title="Clear cache">Reset</button>
-                <button class="toggle-dark-mode" id="darkModeBtn" title="Toggle dark mode">🌙</button>
+                <button id="updateBtn" title="Fetch the latest available data">⟳ Update <span class="sr-only">market data</span></button>
+                <button id="resetBtn" title="Clear saved dashboard data">Clear saved data</button>
+                <button class="toggle-dark-mode" id="darkModeBtn" title="Toggle dark mode" aria-label="Enable dark mode">🌙</button>
             </div>
         </div>
-        <div class="tabs" id="tabs">
-            <button class="tab active" data-tab="live">Live</button>
-            <button class="tab" data-tab="tomorrow">Tomorrow</button>
-            <button class="tab" data-tab="day">Day</button>
-            <button class="tab" data-tab="trends">Trends</button>
-            <button class="tab" data-tab="signals">Signals</button>
-            <button class="tab" data-tab="indicators">Indicators</button>
-            <button class="tab" data-tab="check">Check</button>
-            <button class="tab" data-tab="news">News</button>
-            <button class="tab" data-tab="learn">Learn</button>
-        </div>
+        <nav class="tabs" id="tabs" role="tablist" aria-label="Dashboard sections">
+            <button class="tab active" id="tab-button-live" role="tab" aria-selected="true" aria-controls="tab-live" data-tab="live">Overview</button>
+            <button class="tab" id="tab-button-tomorrow" role="tab" aria-selected="false" aria-controls="tab-tomorrow" data-tab="tomorrow">Outlook</button>
+            <button class="tab" id="tab-button-trends" role="tab" aria-selected="false" aria-controls="tab-trends" data-tab="trends">Trends</button>
+            <button class="tab" id="tab-button-news" role="tab" aria-selected="false" aria-controls="tab-news" data-tab="news">News</button>
+            <button class="tab" id="tab-button-learn" role="tab" aria-selected="false" aria-controls="tab-learn" data-tab="learn">Learn</button>
+            <label class="sr-only" for="moreTabs">More dashboard sections</label>
+            <select class="more-tabs" id="moreTabs" aria-label="More dashboard sections">
+                <option value="">More</option>
+                <option value="day">Historical day</option>
+                <option value="signals">Signals</option>
+                <option value="indicators">Indicators</option>
+                <option value="check">Quality checks</option>
+            </select>
+        </nav>
     </header>
 
     <!-- TAB: LIVE -->
-    <div class="tab-content active" id="tab-live">
+    <div class="tab-content active" id="tab-live" role="tabpanel" aria-labelledby="tab-button-live" tabindex="0">
         <div id="liveContent">
-            <div class="text-block info" id="dataStatus">Loading the latest completed market session…</div>
+            <section class="overview-hero" aria-labelledby="overviewTitle">
+                <div>
+                    <div class="eyebrow">Today at a glance</div>
+                    <h1 id="overviewTitle">Latest market overview</h1>
+                    <p class="overview-summary" id="overviewSummary">Loading the latest completed market session and research signal…</p>
+                </div>
+                <div class="signal-badge" id="overviewSignalBadge">
+                    <div class="signal-badge-label">Research signal</div>
+                    <div class="signal-badge-value" id="overviewSignal">—</div>
+                    <div class="signal-badge-meta">Experimental · not advice</div>
+                </div>
+            </section>
+
+            <div class="summary-grid" aria-label="Key research levels">
+                <div class="summary-item"><span>Support</span><strong id="overviewSupport">—</strong></div>
+                <div class="summary-item"><span>Resistance</span><strong id="overviewResistance">—</strong></div>
+                <div class="summary-item"><span>Expected 1-day range</span><strong id="overviewRange">—</strong></div>
+            </div>
+
+            <div class="text-block info" id="dataStatus" role="status">Loading the latest completed market session…</div>
             <div class="kpi-grid">
                 <div class="kpi-card">
                     <div class="kpi-label">Nifty 50</div>
@@ -564,7 +845,7 @@
     </div>
 
     <!-- TAB: TOMORROW -->
-    <div class="tab-content" id="tab-tomorrow">
+    <div class="tab-content" id="tab-tomorrow" role="tabpanel" aria-labelledby="tab-button-tomorrow" tabindex="0">
         <div id="tomorrowContent">
             <div class="kpi-grid">
                 <div class="kpi-card">
@@ -610,7 +891,7 @@
     </div>
 
     <!-- TAB: DAY -->
-    <div class="tab-content" id="tab-day">
+    <div class="tab-content" id="tab-day" role="tabpanel" aria-label="Historical day" tabindex="0">
         <div class="kpi-grid">
             <div style="grid-column: 1 / -1;">
                 <label style="font-size: 12px; font-weight: bold; display: block; margin-bottom: 8px;">Pick a date:</label>
@@ -659,7 +940,7 @@
     </div>
 
     <!-- TAB: TRENDS -->
-    <div class="tab-content" id="tab-trends">
+    <div class="tab-content" id="tab-trends" role="tabpanel" aria-labelledby="tab-button-trends" tabindex="0">
         <div class="text-block info">
             <div class="breadcrumb">What we're looking at</div>
             Trends use 20-day and 50-day moving averages. When the 20-day average is above 50-day, it means the market has been moving up recently. The 5-day return shows how much Nifty has moved in the last week. RSI measures momentum between 0 and 100.
@@ -695,7 +976,7 @@
     </div>
 
     <!-- TAB: SIGNALS -->
-    <div class="tab-content" id="tab-signals">
+    <div class="tab-content" id="tab-signals" role="tabpanel" aria-label="Research signals" tabindex="0">
         <div class="text-block info">
             <div class="breadcrumb">What we're testing</div>
             We look at five simple rules: PCR (put-to-call ratio), market halves (is Nifty in the bottom, middle, or top third?), no-expiry days, same-day moves, and VIX zones. For each one, we ask: "If we saw this yesterday, would Nifty go up tomorrow?" We test on 3,000 random shuffles to see if the answer beats luck.
@@ -723,7 +1004,7 @@
     </div>
 
     <!-- TAB: INDICATORS -->
-    <div class="tab-content" id="tab-indicators">
+    <div class="tab-content" id="tab-indicators" role="tabpanel" aria-label="Technical indicators" tabindex="0">
         <div class="text-block info">
             <div class="breadcrumb">What we're looking at</div>
             Bollinger Bands show when price gets extreme (20-day average ±2 standard deviations). Supertrend (10, 3) uses closing prices to show trend strength. MACD (12, 26, 9) is momentum. EMA (20, 50) are moving averages. RSI (14) is overbought/oversold. Each is tested to see if it predicts tomorrow's direction.
@@ -762,7 +1043,7 @@
     </div>
 
     <!-- TAB: CHECK -->
-    <div class="tab-content" id="tab-check">
+    <div class="tab-content" id="tab-check" role="tabpanel" aria-label="Research quality checks" tabindex="0">
         <div class="text-block info">
             <div class="breadcrumb">Our quality checks</div>
             We use three levels of rigor to avoid fooling ourselves: (1) Holm correction for multiple tests, (2) last 20 days excluded (they're noisy), (3) learn on first 60% of data, test on last 40% against a baseline of "always guess up." All must pass, with 2-standard-error margins. Numbers filled from live calculations.
@@ -805,19 +1086,19 @@
     </div>
 
     <!-- TAB: NEWS -->
-    <div class="tab-content" id="tab-news">
+    <div class="tab-content" id="tab-news" role="tabpanel" aria-labelledby="tab-button-news" tabindex="0">
         <div id="newsContent">
             <div id="newsItems">Loading news...</div>
         </div>
     </div>
 
     <!-- TAB: LEARN -->
-    <div class="tab-content" id="tab-learn">
+    <div class="tab-content" id="tab-learn" role="tabpanel" aria-labelledby="tab-button-learn" tabindex="0">
         <div class="text-block info">
-            <strong>About this dashboard</strong><br>
-            This dashboard is a learning tool for Indian retail investors. It shows open interest patterns, options positioning, and trend analysis—not predictions. All data is educational; never invest based on a dashboard. The code and ideas are credited to Claude (Anthropic).
+            <strong>About Nifty Research Lab</strong><br>
+            Nifty Research Lab is an independent learning tool for Indian retail investors. It explains open-interest patterns, options positioning, volatility, and trend analysis. It does not provide trading recommendations, and users should verify market data with an official source before making financial decisions.
             <br><br>
-            Reference: Claude Dashboard for Nifty Options Analysis (Anthropic, 2026). Web-based tool for educational analysis of NSE F&O data.
+            <strong>Technical credits:</strong> The dashboard was developed with AI assistance, including Anthropic Claude. Product decisions, publishing, and use of the research remain the owner's responsibility.
         </div>
 
         <div class="text-block">
@@ -921,49 +1202,49 @@
         <div class="text-block">
             <div class="breadcrumb">Interview Questions</div>
             <div class="qa-item" data-qa="1">
-                <div class="qa-question">Why do we care about open interest?</div>
+                <button type="button" class="qa-question" aria-expanded="false">Why do we care about open interest?</button>
                 <div class="qa-answer">
                     Open interest tells you where traders have skin in the game. High OI at a strike means many traders hold positions there. If Nifty hits that strike at expiry, they all win or lose at once. That can create support or resistance. <span id="qa1-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="2">
-                <div class="qa-question">What does put-call ratio tell us?</div>
+                <button type="button" class="qa-question" aria-expanded="false">What does put-call ratio tell us?</button>
                 <div class="qa-answer">
                     PCR shows whether traders are more bullish (fewer puts) or bearish (more puts). But it's not predictive by itself—traders can be wrong too. We test it against real outcomes. <span id="qa2-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="3">
-                <div class="qa-question">How is max pain calculated?</div>
+                <button type="button" class="qa-question" aria-expanded="false">How is max pain calculated?</button>
                 <div class="qa-answer">
                     For each possible expiry price, we calculate total profit/loss on all open calls and puts. Max pain is the price where total loss is greatest. It's a theoretical construct—markets don't always move there, but it's worth watching. <span id="qa3-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="4">
-                <div class="qa-question">Why test on only the last 40% of data?</div>
+                <button type="button" class="qa-question" aria-expanded="false">Why test on only the last 40% of data?</button>
                 <div class="qa-answer">
                     If you train and test on the same data, you'll fool yourself—the pattern will work great on old data but fail on new data (overfitting). We use the first 60% to discover a pattern, then check if it works on new 40% data. <span id="qa4-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="5">
-                <div class="qa-question">What are you using Holm correction for?</div>
+                <button type="button" class="qa-question" aria-expanded="false">What are you using Holm correction for?</button>
                 <div class="qa-answer">
                     We test many signals. If you test 10 things against random noise, one will look good by luck (this is the multiple-comparisons problem). Holm correction raises the p-value threshold for each test, so we're less likely to fool ourselves. <span id="qa5-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="6">
-                <div class="qa-question">Why are the last 20 days removed?</div>
+                <button type="button" class="qa-question" aria-expanded="false">Why are the last 20 days removed?</button>
                 <div class="qa-answer">
                     Recent data is noisy—we don't have all the information yet about what truly happened (actual prices, follow-through). By removing the last 20 days, we avoid overfitting to incomplete observations. <span id="qa6-data">-</span>
                 </div>
             </div>
 
             <div class="qa-item" data-qa="7">
-                <div class="qa-question">How is support and resistance calculated?</div>
+                <button type="button" class="qa-question" aria-expanded="false">How is support and resistance calculated?</button>
                 <div class="qa-answer">
                     Support is the strike with the highest put OI (puts protect against downside). Resistance is the strike with the highest call OI (calls bet on upside). These are levels where traders have concentrated their bets. <span id="qa7-data">-</span>
                 </div>
@@ -1046,6 +1327,31 @@
         function formatPercent(num, decimals = 2) {
             if (num === null || num === undefined) return '-';
             return (parseFloat(num) * 100).toFixed(decimals) + '%';
+        }
+
+        function formatSessionDate(value) {
+            if (!value) return 'date unavailable';
+            const date = new Date(`${String(value).slice(0, 10)}T00:00:00`);
+            if (Number.isNaN(date.getTime())) return String(value);
+            return new Intl.DateTimeFormat('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }).format(date);
+        }
+
+        function formatUpdatedTime(value) {
+            if (!value) return '';
+            const date = new Date(value);
+            if (Number.isNaN(date.getTime())) return '';
+            return new Intl.DateTimeFormat('en-IN', {
+                day: 'numeric',
+                month: 'short',
+                hour: 'numeric',
+                minute: '2-digit',
+                timeZone: 'Asia/Kolkata',
+                timeZoneName: 'short'
+            }).format(date);
+        }
+
+        function cssColor(variable) {
+            return getComputedStyle(document.body).getPropertyValue(variable).trim();
         }
 
         function tryLocalStorage(key, value = null) {
@@ -1178,6 +1484,8 @@
             }
 
             canvas.hidden = false;
+            Chart.defaults.color = cssColor('--muted');
+            Chart.defaults.borderColor = cssColor('--border');
             return new Chart(canvas, config);
         }
 
@@ -1302,38 +1610,64 @@
             learn: () => {}
         };
 
-        document.querySelectorAll('.tab').forEach(tab => {
-            tab.addEventListener('click', (e) => {
-                document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
-                document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+        const primaryTabs = [...document.querySelectorAll('.tab')];
+        const moreTabs = document.getElementById('moreTabs');
 
-                e.currentTarget.classList.add('active');
-                const tabName = e.currentTarget.dataset.tab;
-                const panel = document.getElementById(`tab-${tabName}`);
-                panel.classList.add('active');
-                currentTab = tabName;
+        function activateTab(tabName, { focusTab = false } = {}) {
+            if (!tabRenderers[tabName]) return;
 
-                setTimeout(() => {
-                    const tabs = document.getElementById('tabs');
-                    const activeTab = document.querySelector('.tab.active');
-                    tabs.scrollLeft = activeTab.offsetLeft - 50;
-                }, 0);
-
-                requestAnimationFrame(() => {
-                    try {
-                        tabRenderers[tabName]();
-                    } catch (error) {
-                        console.error(`Could not render ${tabName} tab:`, error);
-                        const existing = panel.querySelector('.tab-error');
-                        if (!existing) {
-                            const message = document.createElement('div');
-                            message.className = 'error tab-error';
-                            message.textContent = 'This section could not finish loading. Refresh the page and try again.';
-                            panel.prepend(message);
-                        }
-                    }
-                });
+            primaryTabs.forEach(tab => {
+                const isActive = tab.dataset.tab === tabName;
+                tab.classList.toggle('active', isActive);
+                tab.setAttribute('aria-selected', String(isActive));
+                tab.tabIndex = isActive ? 0 : -1;
             });
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            const panel = document.getElementById(`tab-${tabName}`);
+            const activePrimaryTab = primaryTabs.find(tab => tab.dataset.tab === tabName);
+            if (!activePrimaryTab) primaryTabs[0].tabIndex = 0;
+            panel.classList.add('active');
+            currentTab = tabName;
+            moreTabs.value = activePrimaryTab ? '' : tabName;
+
+            if (activePrimaryTab) {
+                activePrimaryTab.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+                if (focusTab) activePrimaryTab.focus();
+            }
+
+            requestAnimationFrame(() => {
+                try {
+                    tabRenderers[tabName]();
+                } catch (error) {
+                    console.error(`Could not render ${tabName} tab:`, error);
+                    const existing = panel.querySelector('.tab-error');
+                    if (!existing) {
+                        const message = document.createElement('div');
+                        message.className = 'error tab-error';
+                        message.textContent = 'This section could not finish loading. Refresh the page and try again.';
+                        panel.prepend(message);
+                    }
+                }
+            });
+        }
+
+        primaryTabs.forEach((tab, index) => {
+            tab.addEventListener('click', () => activateTab(tab.dataset.tab));
+            tab.addEventListener('keydown', event => {
+                let targetIndex = null;
+                if (event.key === 'ArrowRight') targetIndex = (index + 1) % primaryTabs.length;
+                if (event.key === 'ArrowLeft') targetIndex = (index - 1 + primaryTabs.length) % primaryTabs.length;
+                if (event.key === 'Home') targetIndex = 0;
+                if (event.key === 'End') targetIndex = primaryTabs.length - 1;
+                if (targetIndex === null) return;
+                event.preventDefault();
+                activateTab(primaryTabs[targetIndex].dataset.tab, { focusTab: true });
+            });
+        });
+
+        moreTabs.addEventListener('change', event => {
+            if (event.target.value) activateTab(event.target.value);
         });
 
         // ============ RENDER LIVE TAB ============
@@ -1352,6 +1686,15 @@
             const dataStatus = document.getElementById('dataStatus');
             dataStatus.textContent = statusParts.join(' · ') + '. Educational, not investment advice.';
             dataStatus.className = `text-block ${liveData.status === 'partial' || vix.stale ? 'warning' : 'info'}`;
+
+            const marketState = String(liveData.marketState || 'latest session').replaceAll('-', ' ');
+            const hasDataWarning = liveData.status === 'partial' || vix.stale;
+            const isMarketOpen = marketState.includes('open');
+            const statusDot = document.getElementById('marketStatusDot');
+            statusDot.className = `status-dot ${hasDataWarning ? 'warning' : isMarketOpen ? 'open' : 'closed'}`;
+            const updatedLabel = formatUpdatedTime(liveData.updatedAt);
+            document.getElementById('marketStatusText').textContent =
+                `${marketState.charAt(0).toUpperCase() + marketState.slice(1)} · Prices ${formatSessionDate(liveData.latestSessionDate || nifty.session_date || last.Date)}${updatedLabel ? ` · Updated ${updatedLabel}` : ''}`;
 
             document.getElementById('niftyPrice').textContent = formatNumber(nifty.price);
             document.getElementById('niftyDelta').textContent = `${nifty.delta >= 0 ? '↑' : '↓'} ${formatNumber(Math.abs(nifty.delta), 2)}%`;
@@ -1372,6 +1715,9 @@
             const range2Sigma = range1Sigma * 2;
             document.getElementById('vixRange1').textContent = `±${formatNumber(range1Sigma, 0)}`;
             document.getElementById('vixRange2').textContent = `±${formatNumber(range2Sigma, 0)}`;
+            document.getElementById('overviewSupport').textContent = formatNumber(last.Support_Strike, 0);
+            document.getElementById('overviewResistance').textContent = formatNumber(last.Resistance_Strike, 0);
+            document.getElementById('overviewRange').textContent = `${formatNumber(nifty.price - range1Sigma, 0)}–${formatNumber(nifty.price + range1Sigma, 0)}`;
 
             const fallbackLean = calculateTrendLean();
             const liveLean = liveData.trendLean;
@@ -1383,6 +1729,12 @@
             leanEl.textContent = lean.toUpperCase();
             leanEl.className = `lean ${lean}`;
             document.getElementById('trendReasons').textContent = reasons;
+
+            const signalLabels = { up: 'Bullish', down: 'Bearish', neutral: 'Neutral' };
+            document.getElementById('overviewSignal').textContent = signalLabels[lean] || 'Neutral';
+            document.getElementById('overviewSignal').className = `signal-badge-value ${lean}`;
+            document.getElementById('overviewSummary').textContent =
+                `Nifty 50 is ${formatNumber(nifty.price)}. The experimental research signal is ${(signalLabels[lean] || 'neutral').toLowerCase()}, with an estimated one-session VIX range of ±${formatNumber(range1Sigma, 0)} points. Research levels use data through ${formatSessionDate(last.Date)}.`;
 
             const trackRecord = document.getElementById('trackRecord');
             trackRecord.innerHTML = '';
@@ -1773,8 +2125,8 @@
                         {
                             label: 'Spot',
                             data: spots,
-                            borderColor: '#1a1a1a',
-                            backgroundColor: 'rgba(26, 26, 26, 0.05)',
+                            borderColor: cssColor('--chart-line'),
+                            backgroundColor: 'rgba(36, 87, 214, 0.08)',
                             fill: true,
                             borderWidth: 2,
                             tension: 0.3,
@@ -1840,8 +2192,8 @@
                         {
                             label: 'Spot',
                             data: spots,
-                            borderColor: '#1a1a1a',
-                            backgroundColor: 'rgba(26, 26, 26, 0.05)',
+                            borderColor: cssColor('--chart-line'),
+                            backgroundColor: 'rgba(36, 87, 214, 0.08)',
                             fill: false,
                             borderWidth: 2,
                             tension: 0.3,
@@ -2195,6 +2547,7 @@
             darkMode = true;
             document.body.classList.add('dark-mode');
             darkModeBtn.textContent = '☀️';
+            darkModeBtn.setAttribute('aria-label', 'Disable dark mode');
         }
 
         darkModeBtn.addEventListener('click', () => {
@@ -2202,23 +2555,28 @@
             if (darkMode) {
                 document.body.classList.add('dark-mode');
                 darkModeBtn.textContent = '☀️';
+                darkModeBtn.setAttribute('aria-label', 'Disable dark mode');
             } else {
                 document.body.classList.remove('dark-mode');
                 darkModeBtn.textContent = '🌙';
+                darkModeBtn.setAttribute('aria-label', 'Enable dark mode');
             }
             tryLocalStorage('darkMode', darkMode.toString());
+            tabRenderers[currentTab]();
         });
 
         // ============ OPEN QA ITEMS ============
         document.querySelectorAll('.qa-item').forEach(item => {
-            item.querySelector('.qa-question').addEventListener('click', () => {
-                item.classList.toggle('open');
+            const question = item.querySelector('.qa-question');
+            question.addEventListener('click', () => {
+                const isOpen = item.classList.toggle('open');
+                question.setAttribute('aria-expanded', String(isOpen));
             });
         });
 
         // ============ INIT ============
         loadCachedLiveData();
-        renderLiveTab();
+        activateTab('live');
         loadResearchData();
         fetchLiveData();
         setInterval(fetchLiveData, 60000);
