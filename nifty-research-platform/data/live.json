@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T11:58:16.326575+05:30",
-  "generated_at_utc": "2026-11-30T06:28:16.326575+00:00",
+  "generated_at_ist": "2026-11-30T13:43:32.741026+05:30",
+  "generated_at_utc": "2026-11-30T08:13:32.741026+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-11-30",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25838.2,
-      "delta": 0.9,
+      "price": 25949.8,
+      "delta": 1.34,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 25838.2
+          "close": 25949.8
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84225.89,
-      "delta": 1.06,
+      "price": 84656.86,
+      "delta": 1.58,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 84225.89
+          "close": 84656.86
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63834.2,
-      "delta": 1.26,
+      "price": 64100.0,
+      "delta": 1.68,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 63834.2
+          "close": 64100.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.82,
-    "change": -0.73,
+    "value": 16.2,
+    "change": -0.35,
     "session_date": "2026-11-30",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 15.82
+        "close": 16.2
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 257.49,
-    "range_2sigma": 514.99,
-    "lower_1sigma": 25580.71,
-    "upper_1sigma": 26095.69,
-    "lower_2sigma": 25323.21,
-    "upper_2sigma": 26353.19,
+    "range_1sigma": 264.82,
+    "range_2sigma": 529.64,
+    "lower_1sigma": 25684.98,
+    "upper_1sigma": 26214.62,
+    "lower_2sigma": 25420.16,
+    "upper_2sigma": 26479.44,
     "session_date": "2026-11-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25020 is above 50-day EMA 24312",
-      "Five-session return is +0.15%",
-      "RSI(14) is 68.4, showing positive momentum"
+      "20-day EMA 25031 is above 50-day EMA 24316",
+      "Five-session return is +0.58%",
+      "RSI(14) is 69.5, showing positive momentum"
     ],
-    "ema20": 25019.94,
-    "ema50": 24311.56,
-    "return_5d_pct": 0.15,
-    "rsi14": 68.44,
+    "ema20": 25030.57,
+    "ema50": 24315.93,
+    "return_5d_pct": 0.58,
+    "rsi14": 69.51,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1537,60 +1537,60 @@
   ],
   "news": [
     {
-      "title": "Battle for Control of Tata Group in Legal Limbo",
+      "title": "UK Shares Climb as Global Risk Appetite Returns",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T11:38:01+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/battle-for-control-of-tata-group-in-legal-limbo-video"
+      "date": "2026-11-30T13:21:40+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns"
     },
     {
-      "title": "Leon: OPEC+ Faces Surplus as Oil Demand Slows",
+      "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T11:35:42+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/leon-opec-faces-surplus-as-oil-demand-slows-video"
+      "date": "2026-11-30T13:21:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
     },
     {
-      "title": "StanChart Set to Arrange Rare $600 Million Emerging-Market CLO",
+      "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T13:11:02+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video"
+    },
+    {
+      "title": "China Water Environment Extends Deadline for Loan Restructuring",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T12:51:33+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring"
+    },
+    {
+      "title": "Retail Traders Chase APL Apollo-Tata Steel Swings With Leverage",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T12:48:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage"
+    },
+    {
+      "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-11-30T11:30:00+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo"
     },
     {
-      "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
+      "title": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T11:22:32+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025"
+      "date": "2026-11-30T05:28:25+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data"
     },
     {
-      "title": "Global Stocks Build on Best Week Since 2023",
+      "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T10:54:42+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-asia-trade-11-30-2026-video"
-    },
-    {
-      "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T10:20:32+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 30",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T04:38:36+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"
-    },
-    {
-      "title": "Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T03:33:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-11-29T18:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks"
     }
   ],
   "log": {
