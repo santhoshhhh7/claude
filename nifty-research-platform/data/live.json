@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T10:23:54.537206+05:30",
-  "generated_at_utc": "2026-11-30T04:53:54.537206+00:00",
+  "generated_at_ist": "2026-11-30T10:35:55.190151+05:30",
+  "generated_at_utc": "2026-11-30T05:05:55.190151+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-11-30",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25825.25,
-      "delta": 0.85,
+      "price": 25839.0,
+      "delta": 0.91,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 25825.25
+          "close": 25839.0
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83932.01,
-      "delta": 0.71,
+      "price": 84092.47,
+      "delta": 0.9,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 83932.01
+          "close": 84092.47
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63919.6,
-      "delta": 1.39,
+      "price": 63908.0,
+      "delta": 1.38,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 63919.6
+          "close": 63908.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.94,
-    "change": -0.61,
+    "value": 16.01,
+    "change": -0.54,
     "session_date": "2026-11-30",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 15.94
+        "close": 16.01
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 259.32,
-    "range_2sigma": 518.64,
-    "lower_1sigma": 25565.93,
-    "upper_1sigma": 26084.57,
-    "lower_2sigma": 25306.61,
-    "upper_2sigma": 26343.89,
+    "range_1sigma": 260.6,
+    "range_2sigma": 521.19,
+    "lower_1sigma": 25578.4,
+    "upper_1sigma": 26099.6,
+    "lower_2sigma": 25317.81,
+    "upper_2sigma": 26360.19,
     "session_date": "2026-11-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25019 is above 50-day EMA 24311",
-      "Five-session return is +0.10%",
-      "RSI(14) is 68.3, showing positive momentum"
+      "20-day EMA 25020 is above 50-day EMA 24312",
+      "Five-session return is +0.15%",
+      "RSI(14) is 68.5, showing positive momentum"
     ],
-    "ema20": 25018.71,
-    "ema50": 24311.05,
-    "return_5d_pct": 0.1,
-    "rsi14": 68.32,
+    "ema20": 25020.01,
+    "ema50": 24311.59,
+    "return_5d_pct": 0.15,
+    "rsi14": 68.45,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1536,6 +1536,13 @@
     }
   ],
   "news": [
+    {
+      "title": "Puig Splashes Cash in Fresh Deal to Buy Parfums de Marly Owner",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T10:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/puig-splashes-cash-in-fresh-deal-to-buy-parfums-de-marly-owner"
+    },
     {
       "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
       "category": "Global",
@@ -1565,13 +1572,6 @@
       "link": "https://www.bloomberg.com/news/videos/2026-11-30/southern-california-hit-by-magnitude-5-quake-video"
     },
     {
-      "title": "Japan’s 2-Year Bond Sale Sees Weaker Demand as Ueda Signals Hike",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T09:09:12+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average"
-    },
-    {
       "title": "China’s Factory Activity Slump Comes With New Deflationary Fears",
       "category": "Global",
       "source": "Bloomberg",
@@ -1586,11 +1586,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"
     },
     {
-      "title": "Brazil Investors Revel in Getting Their Banker on the Inside",
+      "title": "Stocks Build on Best Week Since 2023, Gold Gains: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T01:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside"
+      "date": "2026-11-30T03:33:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
