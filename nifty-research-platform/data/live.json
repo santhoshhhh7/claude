@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T13:43:32.741026+05:30",
-  "generated_at_utc": "2026-11-30T08:13:32.741026+00:00",
+  "generated_at_ist": "2026-11-30T15:12:16.413304+05:30",
+  "generated_at_utc": "2026-11-30T09:42:16.413304+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-11-30",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25949.8,
-      "delta": 1.34,
+      "price": 25977.15,
+      "delta": 1.44,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 25949.8
+          "close": 25977.15
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84656.86,
-      "delta": 1.58,
+      "price": 84592.28,
+      "delta": 1.5,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 84656.86
+          "close": 84592.28
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64100.0,
-      "delta": 1.68,
+      "price": 64126.85,
+      "delta": 1.72,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 64100.0
+          "close": 64126.85
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 16.2,
-    "change": -0.35,
+    "value": 16.14,
+    "change": -0.41,
     "session_date": "2026-11-30",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 16.2
+        "close": 16.14
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 264.82,
-    "range_2sigma": 529.64,
-    "lower_1sigma": 25684.98,
-    "upper_1sigma": 26214.62,
-    "lower_2sigma": 25420.16,
-    "upper_2sigma": 26479.44,
+    "range_1sigma": 264.12,
+    "range_2sigma": 528.23,
+    "lower_1sigma": 25713.03,
+    "upper_1sigma": 26241.27,
+    "lower_2sigma": 25448.92,
+    "upper_2sigma": 26505.38,
     "session_date": "2026-11-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25031 is above 50-day EMA 24316",
-      "Five-session return is +0.58%",
-      "RSI(14) is 69.5, showing positive momentum"
+      "20-day EMA 25033 is above 50-day EMA 24317",
+      "Five-session return is +0.68%",
+      "RSI(14) is 69.8, showing positive momentum"
     ],
-    "ema20": 25030.57,
-    "ema50": 24315.93,
-    "return_5d_pct": 0.58,
-    "rsi14": 69.51,
+    "ema20": 25033.17,
+    "ema50": 24317.0,
+    "return_5d_pct": 0.68,
+    "rsi14": 69.76,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1537,60 +1537,60 @@
   ],
   "news": [
     {
-      "title": "UK Shares Climb as Global Risk Appetite Returns",
+      "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T13:21:40+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/uk-shares-climb-as-global-risk-appetite-returns"
+      "date": "2026-11-30T14:43:22+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike"
     },
     {
-      "title": "Morgan Stanley Calls Bottom for China Stocks on Beijing Support",
+      "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T13:21:09+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-calls-bottom-for-china-stocks-on-beijing-support"
+      "date": "2026-11-30T14:32:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
     },
     {
-      "title": "JPMorgan’s Batra Sees AI Rally Extending Into 2027",
+      "title": "Louis-Vincent Gave on the New State of US-China Relations",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T13:11:02+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/jpmorgan-s-batra-sees-ai-rally-extending-into-2027-video"
+      "date": "2026-11-30T14:30:07+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230"
     },
     {
-      "title": "China Water Environment Extends Deadline for Loan Restructuring",
+      "title": "Louis Vincent-Gave on the New State of US-China Relations",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T12:51:33+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-water-environment-extends-deadline-for-loan-restructuring"
+      "date": "2026-11-30T14:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations"
     },
     {
-      "title": "Retail Traders Chase APL Apollo-Tata Steel Swings With Leverage",
+      "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T12:48:56+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage"
+      "date": "2026-11-30T14:26:58+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks"
     },
     {
-      "title": "StanChart to Arrange Rare $600 Million Emerging-Market CLO",
+      "title": "China Halts Real-Time ETF Data That Tracked State Buying",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T11:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo"
+      "date": "2026-11-30T13:43:01+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying"
     },
     {
-      "title": "Gold Steadies as Risk Appetite Recovers Before US Jobs Data",
+      "title": "Latest Oil Market News and Analysis for Nov. 30",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T05:28:25+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data"
+      "date": "2026-11-30T04:38:36+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"
     },
     {
-      "title": "Emerging-Market Bonds Buck Risk-Off Playbook During AI Rout",
+      "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-29T18:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/emerging-market-bonds-prove-their-mettle-as-ai-trade-cracks"
+      "date": "2026-11-30T03:33:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
