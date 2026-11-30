@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T15:12:16.413304+05:30",
-  "generated_at_utc": "2026-11-30T09:42:16.413304+00:00",
+  "generated_at_ist": "2026-11-30T16:25:17.457888+05:30",
+  "generated_at_utc": "2026-11-30T10:55:17.457888+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "market-hours",
+  "market_state": "closed",
   "latest_session_date": "2026-11-30",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25977.15,
-      "delta": 1.44,
+      "price": 26150.55,
+      "delta": 2.12,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 25977.15
+          "close": 26150.55
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84592.28,
-      "delta": 1.5,
+      "price": 85021.02,
+      "delta": 2.02,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 84592.28
+          "close": 85021.02
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64126.85,
-      "delta": 1.72,
+      "price": 64787.15,
+      "delta": 2.77,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 64126.85
+          "close": 64787.15
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 16.14,
-    "change": -0.41,
+    "value": 16.16,
+    "change": -0.39,
     "session_date": "2026-11-30",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 16.14
+        "close": 16.16
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 264.12,
-    "range_2sigma": 528.23,
-    "lower_1sigma": 25713.03,
-    "upper_1sigma": 26241.27,
-    "lower_2sigma": 25448.92,
-    "upper_2sigma": 26505.38,
+    "range_1sigma": 266.21,
+    "range_2sigma": 532.42,
+    "lower_1sigma": 25884.34,
+    "upper_1sigma": 26416.76,
+    "lower_2sigma": 25618.13,
+    "upper_2sigma": 26682.97,
     "session_date": "2026-11-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25033 is above 50-day EMA 24317",
-      "Five-session return is +0.68%",
-      "RSI(14) is 69.8, showing positive momentum"
+      "20-day EMA 25050 is above 50-day EMA 24324",
+      "Five-session return is +1.36%",
+      "RSI(14) is 71.3, showing positive momentum"
     ],
-    "ema20": 25033.17,
-    "ema50": 24317.0,
-    "return_5d_pct": 0.68,
-    "rsi14": 69.76,
+    "ema20": 25049.69,
+    "ema50": 24323.8,
+    "return_5d_pct": 1.36,
+    "rsi14": 71.26,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1533,15 +1533,56 @@
       "realized_move_pct": 0.852,
       "actual_direction": "up",
       "correct": true
+    },
+    {
+      "input_session_date": "2026-11-30",
+      "input_close": 26150.55,
+      "generated_at_ist": "2026-11-30T16:25:17.457888+05:30",
+      "lean": "up",
+      "reasons": [
+        "20-day EMA 25050 is above 50-day EMA 24324",
+        "Five-session return is +1.36%",
+        "RSI(14) is 71.3, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
+      "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Bond Yields Surge in India as Bets Grow on Larger RBI Rate Hike",
+      "title": "Oil Heads for Its First Monthly Decline Since June (Video)",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T14:43:22+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/bond-yields-surge-in-india-as-bets-grow-on-larger-rbi-rate-hike"
+      "date": "2026-11-30T16:24:22+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video"
+    },
+    {
+      "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T16:15:03+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox"
+    },
+    {
+      "title": "UAE Agrees to Help Japan Replenish Its Depleted Crude Stockpiles",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T15:45:10+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/uae-agrees-to-help-japan-replenish-its-depleted-crude-stockpiles"
+    },
+    {
+      "title": "The Tech Comeback Trade Is Roaring Again: Market Analysis",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T15:29:57+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-tech-comeback-trade-is-roaring-again-3-minutes-mliv-video"
+    },
+    {
+      "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T15:16:25+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
     },
     {
       "title": "Bain, GIC-Backed WHI Downsizes Biggest 2026 Japan IPO",
@@ -1551,39 +1592,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
     },
     {
-      "title": "Louis-Vincent Gave on the New State of US-China Relations",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T14:30:07+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations-mx31f230"
-    },
-    {
-      "title": "Louis Vincent-Gave on the New State of US-China Relations",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T14:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/audio/2026-11-30/louis-vincent-gave-on-the-new-state-of-us-china-relations"
-    },
-    {
       "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-11-30T14:26:58+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks"
-    },
-    {
-      "title": "China Halts Real-Time ETF Data That Tracked State Buying",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T13:43:01+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-halts-real-time-etf-flow-data-that-tracked-state-buying"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Nov. 30",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T04:38:36+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"
     },
     {
       "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
