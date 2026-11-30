@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T10:35:55.190151+05:30",
-  "generated_at_utc": "2026-11-30T05:05:55.190151+00:00",
+  "generated_at_ist": "2026-11-30T11:58:16.326575+05:30",
+  "generated_at_utc": "2026-11-30T06:28:16.326575+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-11-30",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25839.0,
-      "delta": 0.91,
+      "price": 25838.2,
+      "delta": 0.9,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 25839.0
+          "close": 25838.2
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84092.47,
-      "delta": 0.9,
+      "price": 84225.89,
+      "delta": 1.06,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 84092.47
+          "close": 84225.89
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63908.0,
-      "delta": 1.38,
+      "price": 63834.2,
+      "delta": 1.26,
       "session_date": "2026-11-30",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-11-30",
-          "close": 63908.0
+          "close": 63834.2
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 16.01,
-    "change": -0.54,
+    "value": 15.82,
+    "change": -0.73,
     "session_date": "2026-11-30",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-11-30",
-        "close": 16.01
+        "close": 15.82
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 260.6,
-    "range_2sigma": 521.19,
-    "lower_1sigma": 25578.4,
-    "upper_1sigma": 26099.6,
-    "lower_2sigma": 25317.81,
-    "upper_2sigma": 26360.19,
+    "range_1sigma": 257.49,
+    "range_2sigma": 514.99,
+    "lower_1sigma": 25580.71,
+    "upper_1sigma": 26095.69,
+    "lower_2sigma": 25323.21,
+    "upper_2sigma": 26353.19,
     "session_date": "2026-11-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1506,12 +1506,12 @@
     "reasons": [
       "20-day EMA 25020 is above 50-day EMA 24312",
       "Five-session return is +0.15%",
-      "RSI(14) is 68.5, showing positive momentum"
+      "RSI(14) is 68.4, showing positive momentum"
     ],
-    "ema20": 25020.01,
-    "ema50": 24311.59,
+    "ema20": 25019.94,
+    "ema50": 24311.56,
     "return_5d_pct": 0.15,
-    "rsi14": 68.45,
+    "rsi14": 68.44,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1537,11 +1537,39 @@
   ],
   "news": [
     {
-      "title": "Puig Splashes Cash in Fresh Deal to Buy Parfums de Marly Owner",
+      "title": "Battle for Control of Tata Group in Legal Limbo",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T10:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/puig-splashes-cash-in-fresh-deal-to-buy-parfums-de-marly-owner"
+      "date": "2026-11-30T11:38:01+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/battle-for-control-of-tata-group-in-legal-limbo-video"
+    },
+    {
+      "title": "Leon: OPEC+ Faces Surplus as Oil Demand Slows",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T11:35:42+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/leon-opec-faces-surplus-as-oil-demand-slows-video"
+    },
+    {
+      "title": "StanChart Set to Arrange Rare $600 Million Emerging-Market CLO",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T11:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo"
+    },
+    {
+      "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T11:22:32+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025"
+    },
+    {
+      "title": "Global Stocks Build on Best Week Since 2023",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T10:54:42+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/the-asia-trade-11-30-2026-video"
     },
     {
       "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
@@ -1551,34 +1579,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-11-30/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters"
     },
     {
-      "title": "Indonesia’s Prabowo Says Former Police Chief Wanted to Kill Him",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T10:02:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/indonesia-s-prabowo-says-former-police-chief-wanted-to-kill-him"
-    },
-    {
-      "title": "Wheat Gains as Fresh Attacks in Black Sea Raise Shipping Risks",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T10:01:42+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/wheat-gains-as-fresh-attacks-in-black-sea-raise-shipping-risks"
-    },
-    {
-      "title": "Southern California Hit by Magnitude 5 Quake",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T09:56:14+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/southern-california-hit-by-magnitude-5-quake-video"
-    },
-    {
-      "title": "China’s Factory Activity Slump Comes With New Deflationary Fears",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-11-30T07:04:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount"
-    },
-    {
       "title": "Latest Oil Market News and Analysis for Nov. 30",
       "category": "Global",
       "source": "Bloomberg",
@@ -1586,7 +1586,7 @@
       "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30"
     },
     {
-      "title": "Stocks Build on Best Week Since 2023, Gold Gains: Markets Wrap",
+      "title": "Stocks Build on Best Week Since 2023, Dollar Gains: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-11-30T03:33:00+05:30",
