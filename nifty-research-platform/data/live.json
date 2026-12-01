@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-01T11:31:06.930426+05:30",
-  "generated_at_utc": "2026-12-01T06:01:06.930426+00:00",
+  "generated_at_ist": "2026-12-01T14:05:41.175673+05:30",
+  "generated_at_utc": "2026-12-01T08:35:41.175673+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-01",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25879.3,
-      "delta": -1.04,
+      "price": 25892.3,
+      "delta": -0.99,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 25879.3
+          "close": 25892.3
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84386.41,
-      "delta": -0.75,
+      "price": 84339.74,
+      "delta": -0.8,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 84386.41
+          "close": 84339.74
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64221.8,
-      "delta": -0.87,
+      "price": 64291.0,
+      "delta": -0.77,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 64221.8
+          "close": 64291.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.94,
-    "change": -0.22,
+    "value": 15.88,
+    "change": -0.28,
     "session_date": "2026-12-01",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-01",
-        "close": 15.94
+        "close": 15.88
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 259.86,
-    "range_2sigma": 519.72,
-    "lower_1sigma": 25619.44,
-    "upper_1sigma": 26139.16,
-    "lower_2sigma": 25359.58,
-    "upper_2sigma": 26399.02,
+    "range_1sigma": 259.01,
+    "range_2sigma": 518.03,
+    "lower_1sigma": 25633.29,
+    "upper_1sigma": 26151.31,
+    "lower_2sigma": 25374.27,
+    "upper_2sigma": 26410.33,
     "session_date": "2026-12-01",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25129 is above 50-day EMA 24389",
-      "Five-session return is +2.09%",
-      "RSI(14) is 65.8, showing positive momentum"
+      "20-day EMA 25130 is above 50-day EMA 24389",
+      "Five-session return is +2.14%",
+      "RSI(14) is 66.0, showing positive momentum"
     ],
-    "ema20": 25128.71,
-    "ema50": 24388.87,
-    "return_5d_pct": 2.09,
-    "rsi14": 65.79,
+    "ema20": 25129.95,
+    "ema50": 24389.38,
+    "return_5d_pct": 2.14,
+    "rsi14": 66.03,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1555,60 +1555,60 @@
   ],
   "news": [
     {
-      "title": "Australia Household Spending Nearly Stalls",
+      "title": "Eurogroup Optimistic About Europe’s Fiscal Outlook",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T11:28:33+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-01/australia-household-spending-nearly-stalls-video"
+      "date": "2026-12-01T13:53:28+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/eurogroup-optimistic-about-europe-s-fiscal-outlook-video"
     },
     {
-      "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years",
+      "title": "India Scales Back Emergency Dollar Window for State Oil Refiners",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T10:39:15+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years"
+      "date": "2026-12-01T13:23:38+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners"
     },
     {
-      "title": "Tsingshan to Sell Most of Indonesian Weda Bay Aluminum Stake",
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T10:32:41+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/tsingshan-to-sell-most-of-indonesian-weda-bay-aluminum-stake"
+      "date": "2026-12-01T11:29:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation"
     },
     {
-      "title": "Rupee Starts December With Gains After Best Month in Eight Years",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-01T10:24:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years"
-    },
-    {
-      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falters",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-01T10:19:52+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
     },
     {
-      "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
+      "title": "Latest Oil Market News and Analysis for Dec. 1",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T09:55:53+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus"
+      "date": "2026-12-01T04:31:29+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1"
     },
     {
-      "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-01T06:48:59+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets"
-    },
-    {
-      "title": "Stocks Rise as AI Trade Builds, Brent Crude Climbs: Markets Wrap",
+      "title": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-01T03:36:09+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "title": "LVMH Names New Louis Vuitton CEO as It Deals With China Rut",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T23:26:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
+    },
+    {
+      "title": "Tata Sons Rebuffs Patriarch to Approve Listing, Tata Stocks Jump",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-11-30T16:16:06+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit"
     }
   ],
   "log": {
