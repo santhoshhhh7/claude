@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-11-30T16:47:16.254906+05:30",
-  "generated_at_utc": "2026-11-30T11:17:16.254906+00:00",
+  "generated_at_ist": "2026-12-01T11:24:24.283263+05:30",
+  "generated_at_utc": "2026-12-01T05:54:24.283263+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-11-30",
+  "market_state": "market-hours",
+  "latest_session_date": "2026-12-01",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 26150.55,
-      "delta": 2.12,
-      "session_date": "2026-11-30",
+      "price": 25898.25,
+      "delta": -0.96,
+      "session_date": "2026-12-01",
       "series": [
-        {
-          "date": "2026-07-21",
-          "close": 24187.7
-        },
         {
           "date": "2026-07-22",
           "close": 23996.25
@@ -372,6 +368,10 @@
         {
           "date": "2026-11-30",
           "close": 26150.55
+        },
+        {
+          "date": "2026-12-01",
+          "close": 25898.25
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 85021.02,
-      "delta": 2.02,
-      "session_date": "2026-11-30",
+      "price": 84371.52,
+      "delta": -0.76,
+      "session_date": "2026-12-01",
       "series": [
-        {
-          "date": "2026-07-21",
-          "close": 77470.11
-        },
         {
           "date": "2026-07-22",
           "close": 76755.05
@@ -743,6 +739,10 @@
         {
           "date": "2026-11-30",
           "close": 85021.02
+        },
+        {
+          "date": "2026-12-01",
+          "close": 84371.52
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64787.15,
-      "delta": 2.77,
-      "session_date": "2026-11-30",
+      "price": 64215.5,
+      "delta": -0.88,
+      "session_date": "2026-12-01",
       "series": [
-        {
-          "date": "2026-07-21",
-          "close": 57835.35
-        },
         {
           "date": "2026-07-22",
           "close": 57126.8
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-11-30",
           "close": 64787.15
+        },
+        {
+          "date": "2026-12-01",
+          "close": 64215.5
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 16.16,
-    "change": -0.39,
-    "session_date": "2026-11-30",
+    "value": 15.9,
+    "change": -0.26,
+    "session_date": "2026-12-01",
     "series": [
-      {
-        "date": "2026-07-21",
-        "close": 12.6
-      },
       {
         "date": "2026-07-22",
         "close": 13.29
@@ -1484,6 +1480,10 @@
       {
         "date": "2026-11-30",
         "close": 16.16
+      },
+      {
+        "date": "2026-12-01",
+        "close": 15.9
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 266.21,
-    "range_2sigma": 532.42,
-    "lower_1sigma": 25884.34,
-    "upper_1sigma": 26416.76,
-    "lower_2sigma": 25618.13,
-    "upper_2sigma": 26682.97,
-    "session_date": "2026-11-30",
+    "range_1sigma": 259.4,
+    "range_2sigma": 518.8,
+    "lower_1sigma": 25638.85,
+    "upper_1sigma": 26157.65,
+    "lower_2sigma": 25379.45,
+    "upper_2sigma": 26417.05,
+    "session_date": "2026-12-01",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25050 is above 50-day EMA 24324",
-      "Five-session return is +1.36%",
-      "RSI(14) is 71.3, showing positive momentum"
+      "20-day EMA 25131 is above 50-day EMA 24390",
+      "Five-session return is +2.16%",
+      "RSI(14) is 66.1, showing positive momentum"
     ],
-    "ema20": 25049.69,
-    "ema50": 24323.8,
-    "return_5d_pct": 1.36,
-    "rsi14": 71.26,
+    "ema20": 25130.52,
+    "ema50": 24389.61,
+    "return_5d_pct": 2.16,
+    "rsi14": 66.14,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1545,65 +1545,70 @@
         "RSI(14) is 71.3, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
-      "resolved": false
+      "resolved": true,
+      "outcome_session_date": "2026-12-01",
+      "outcome_close": 25898.25,
+      "realized_move_pct": -0.965,
+      "actual_direction": "down",
+      "correct": false
     }
   ],
   "news": [
     {
-      "title": "Targa Agrees to Buy Blackstone-Backed Pipeline Operator Kinetik",
+      "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T16:40:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik"
+      "date": "2026-12-01T10:39:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/copper-rises-after-posting-biggest-monthly-decline-in-15-years"
     },
     {
-      "title": "Oil Heads for Its First Monthly Decline Since June",
+      "title": "Tsingshan to Sell Most of Indonesian Weda Bay Aluminum Stake",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T16:24:22+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video"
+      "date": "2026-12-01T10:32:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/tsingshan-to-sell-most-of-indonesian-weda-bay-aluminum-stake"
     },
     {
-      "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
+      "title": "Rupee Starts December With Gains After Best Month in Eight Years",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T16:18:05+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999"
+      "date": "2026-12-01T10:24:23+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years"
     },
     {
-      "title": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+      "title": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T16:16:06+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit"
+      "date": "2026-12-01T10:19:52+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
     },
     {
-      "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
+      "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T16:15:03+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox"
+      "date": "2026-12-01T09:55:53+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus"
     },
     {
-      "title": "India Gold Lenders Muthoot, Manappuram Drop as RBI Steps Up Loan Risk Checks",
+      "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T14:26:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-gold-lenders-muthoot-manappuram-drop-as-rbi-steps-up-loan-risk-checks"
+      "date": "2026-12-01T09:51:03+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video"
     },
     {
-      "title": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
+      "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T03:33:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-01T06:48:59+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets"
     },
     {
-      "title": "Bond Traders Eye Jobs Data for Clues on Fed’s Rate-Hike Path",
+      "title": "Stocks Rise as AI Trade Builds, Brent Crude Climbs: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-11-30T01:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path"
+      "date": "2026-12-01T03:36:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
