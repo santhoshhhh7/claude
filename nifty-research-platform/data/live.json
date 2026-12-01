@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-01T11:24:24.283263+05:30",
-  "generated_at_utc": "2026-12-01T05:54:24.283263+00:00",
+  "generated_at_ist": "2026-12-01T11:31:06.930426+05:30",
+  "generated_at_utc": "2026-12-01T06:01:06.930426+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-01",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25898.25,
-      "delta": -0.96,
+      "price": 25879.3,
+      "delta": -1.04,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 25898.25
+          "close": 25879.3
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84371.52,
-      "delta": -0.76,
+      "price": 84386.41,
+      "delta": -0.75,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 84371.52
+          "close": 84386.41
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64215.5,
-      "delta": -0.88,
+      "price": 64221.8,
+      "delta": -0.87,
       "session_date": "2026-12-01",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-01",
-          "close": 64215.5
+          "close": 64221.8
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.9,
-    "change": -0.26,
+    "value": 15.94,
+    "change": -0.22,
     "session_date": "2026-12-01",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-01",
-        "close": 15.9
+        "close": 15.94
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 259.4,
-    "range_2sigma": 518.8,
-    "lower_1sigma": 25638.85,
-    "upper_1sigma": 26157.65,
-    "lower_2sigma": 25379.45,
-    "upper_2sigma": 26417.05,
+    "range_1sigma": 259.86,
+    "range_2sigma": 519.72,
+    "lower_1sigma": 25619.44,
+    "upper_1sigma": 26139.16,
+    "lower_2sigma": 25359.58,
+    "upper_2sigma": 26399.02,
     "session_date": "2026-12-01",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25131 is above 50-day EMA 24390",
-      "Five-session return is +2.16%",
-      "RSI(14) is 66.1, showing positive momentum"
+      "20-day EMA 25129 is above 50-day EMA 24389",
+      "Five-session return is +2.09%",
+      "RSI(14) is 65.8, showing positive momentum"
     ],
-    "ema20": 25130.52,
-    "ema50": 24389.61,
-    "return_5d_pct": 2.16,
-    "rsi14": 66.14,
+    "ema20": 25128.71,
+    "ema50": 24388.87,
+    "return_5d_pct": 2.09,
+    "rsi14": 65.79,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1555,6 +1555,13 @@
   ],
   "news": [
     {
+      "title": "Australia Household Spending Nearly Stalls",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-01T11:28:33+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-01/australia-household-spending-nearly-stalls-video"
+    },
+    {
       "title": "Copper Rises After Posting Biggest Monthly Decline in 15 Years",
       "category": "Global",
       "source": "Bloomberg",
@@ -1588,13 +1595,6 @@
       "source": "Bloomberg",
       "date": "2026-12-01T09:55:53+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus"
-    },
-    {
-      "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-01T09:51:03+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video"
     },
     {
       "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
