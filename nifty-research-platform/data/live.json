@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-01T17:32:43.549203+05:30",
-  "generated_at_utc": "2026-12-01T12:02:43.549203+00:00",
+  "generated_at_ist": "2026-12-01T17:50:11.714601+05:30",
+  "generated_at_utc": "2026-12-01T12:20:11.714601+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-01",
@@ -1568,6 +1568,13 @@
   ],
   "news": [
     {
+      "title": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-01T17:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses"
+    },
+    {
       "title": "Abu Dhabi’s Lunate Targets at Least $23 Billion in New Fundraise",
       "category": "Global",
       "source": "Bloomberg",
@@ -1582,25 +1589,25 @@
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/insiders-are-loading-up-on-their-companies-shares"
     },
     {
-      "title": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+      "title": "Dangote Refinery to Pay $1.5 Billion in Dividends on IPO",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T16:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time"
+      "date": "2026-12-01T15:27:48+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo"
     },
     {
-      "title": "Tata Steel to Rework APL Apollo Deal After Investor Backlash",
+      "title": "Tata Steel Reworks APL Apollo Deal After Investor Backlash",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-01T15:20:40+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash"
     },
     {
-      "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+      "title": "Apollo to Lead £6.55 Billion Debt Package in Thames Water Rescue",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T13:23:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners"
+      "date": "2026-12-01T12:55:31+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
     },
     {
       "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
@@ -1608,13 +1615,6 @@
       "source": "Bloomberg",
       "date": "2026-12-01T08:54:34+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports"
-    },
-    {
-      "title": "Gold Rises as Traders Weigh Fed Rate Hike Bets, Equities Rally",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-01T05:32:18+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery"
     },
     {
       "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
