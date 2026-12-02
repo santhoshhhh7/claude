@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-01T17:50:11.714601+05:30",
-  "generated_at_utc": "2026-12-01T12:20:11.714601+00:00",
+  "generated_at_ist": "2026-12-02T11:21:46.693313+05:30",
+  "generated_at_utc": "2026-12-02T05:51:46.693313+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-01",
+  "market_state": "market-hours",
+  "latest_session_date": "2026-12-02",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25893.25,
-      "delta": -0.98,
-      "session_date": "2026-12-01",
+      "price": 25596.2,
+      "delta": -1.15,
+      "session_date": "2026-12-02",
       "series": [
-        {
-          "date": "2026-07-22",
-          "close": 23996.25
-        },
         {
           "date": "2026-07-23",
           "close": 23869.6
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-01",
           "close": 25893.25
+        },
+        {
+          "date": "2026-12-02",
+          "close": 25596.2
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84483.08,
-      "delta": -0.63,
-      "session_date": "2026-12-01",
+      "price": 83406.38,
+      "delta": -1.27,
+      "session_date": "2026-12-02",
       "series": [
-        {
-          "date": "2026-07-22",
-          "close": 76755.05
-        },
         {
           "date": "2026-07-23",
           "close": 76391.39
@@ -743,6 +739,10 @@
         {
           "date": "2026-12-01",
           "close": 84483.08
+        },
+        {
+          "date": "2026-12-02",
+          "close": 83406.38
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64168.05,
-      "delta": -0.96,
-      "session_date": "2026-12-01",
+      "price": 63391.2,
+      "delta": -1.21,
+      "session_date": "2026-12-02",
       "series": [
-        {
-          "date": "2026-07-22",
-          "close": 57126.8
-        },
         {
           "date": "2026-07-23",
           "close": 56592.0
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-12-01",
           "close": 64168.05
+        },
+        {
+          "date": "2026-12-02",
+          "close": 63391.2
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 15.77,
-    "change": -0.39,
-    "session_date": "2026-12-01",
+    "value": 16.23,
+    "change": 0.46,
+    "session_date": "2026-12-02",
     "series": [
-      {
-        "date": "2026-07-22",
-        "close": 13.29
-      },
       {
         "date": "2026-07-23",
         "close": 13.48
@@ -1484,6 +1480,10 @@
       {
         "date": "2026-12-01",
         "close": 15.77
+      },
+      {
+        "date": "2026-12-02",
+        "close": 16.23
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 257.23,
-    "range_2sigma": 514.46,
-    "lower_1sigma": 25636.02,
-    "upper_1sigma": 26150.48,
-    "lower_2sigma": 25378.79,
-    "upper_2sigma": 26407.71,
-    "session_date": "2026-12-01",
+    "range_1sigma": 261.69,
+    "range_2sigma": 523.39,
+    "lower_1sigma": 25334.51,
+    "upper_1sigma": 25857.89,
+    "lower_2sigma": 25072.81,
+    "upper_2sigma": 26119.59,
+    "session_date": "2026-12-02",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
-    "lean": "up",
-    "score": 3,
+    "lean": "neutral",
+    "score": 1,
     "reasons": [
-      "20-day EMA 25130 is above 50-day EMA 24389",
-      "Five-session return is +2.14%",
-      "RSI(14) is 66.0, showing positive momentum"
+      "20-day EMA 25174 is above 50-day EMA 24442",
+      "Five-session return is -0.86%",
+      "RSI(14) is 60.5, showing positive momentum"
     ],
-    "ema20": 25130.04,
-    "ema50": 24389.41,
-    "return_5d_pct": 2.14,
-    "rsi14": 66.05,
+    "ema20": 25174.46,
+    "ema50": 24442.1,
+    "return_5d_pct": -0.86,
+    "rsi14": 60.54,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1563,65 +1563,70 @@
         "RSI(14) is 66.0, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
-      "resolved": false
+      "resolved": true,
+      "outcome_session_date": "2026-12-02",
+      "outcome_close": 25596.2,
+      "realized_move_pct": -1.147,
+      "actual_direction": "down",
+      "correct": false
     }
   ],
   "news": [
     {
-      "title": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
+      "title": "Veolia CEO Sees Massive Asia Water Opportunity in AI",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T17:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/blackrock-says-lofty-treasury-yields-should-limit-further-losses"
+      "date": "2026-12-02T10:39:13+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/veolia-ceo-sees-massive-asia-water-opportunity-in-ai-video"
     },
     {
-      "title": "Abu Dhabi’s Lunate Targets at Least $23 Billion in New Fundraise",
+      "title": "Mitsui OSK CEO Sees Shift to Shorter Tanker Deals",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T17:07:18+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/abu-dhabi-s-lunate-targets-at-least-23-billion-in-new-fundraise"
+      "date": "2026-12-02T10:31:07+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/mitsui-osk-ceo-sees-shift-to-shorter-tanker-deals-video"
     },
     {
-      "title": "Insiders Are Loading Up on Their Companies’ Shares",
+      "title": "Warren Buffett's Words of Advice, From the Archives",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T16:54:18+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-01/insiders-are-loading-up-on-their-companies-shares"
+      "date": "2026-12-02T09:59:58+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-words-of-advice-from-the-archives-video"
     },
     {
-      "title": "Dangote Refinery to Pay $1.5 Billion in Dividends on IPO",
+      "title": "Warren Buffett's Japan Investment Legacy",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T15:27:48+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo"
+      "date": "2026-12-02T08:24:49+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video"
     },
     {
-      "title": "Tata Steel Reworks APL Apollo Deal After Investor Backlash",
+      "title": "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T15:20:40+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash"
+      "date": "2026-12-02T07:46:49+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows"
     },
     {
-      "title": "Apollo to Lead £6.55 Billion Debt Package in Thames Water Rescue",
+      "title": "The Trump Family’s Crypto Empire Just Took $650 Million Hit",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T12:55:31+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+      "date": "2026-12-02T05:04:46+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit"
     },
     {
-      "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
+      "title": "Latest Oil Market News and Analysis for Dec. 2",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T08:54:34+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports"
+      "date": "2026-12-02T04:33:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2"
     },
     {
-      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+      "title": "Stocks Decline After Huang Testimony, Oil Climbs: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-01T03:36:09+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-02T03:35:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
