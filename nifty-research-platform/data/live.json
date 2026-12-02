@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-02T11:21:46.693313+05:30",
-  "generated_at_utc": "2026-12-02T05:51:46.693313+00:00",
+  "generated_at_ist": "2026-12-02T11:27:54.467619+05:30",
+  "generated_at_utc": "2026-12-02T05:57:54.467619+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-02",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25596.2,
-      "delta": -1.15,
+      "price": 25601.5,
+      "delta": -1.13,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 25596.2
+          "close": 25601.5
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83406.38,
-      "delta": -1.27,
+      "price": 83394.39,
+      "delta": -1.29,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 83406.38
+          "close": 83394.39
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63391.2,
-      "delta": -1.21,
+      "price": 63408.9,
+      "delta": -1.18,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 63391.2
+          "close": 63408.9
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 16.23,
-    "change": 0.46,
+    "value": 16.12,
+    "change": 0.35,
     "session_date": "2026-12-02",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-02",
-        "close": 16.23
+        "close": 16.12
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 261.69,
-    "range_2sigma": 523.39,
-    "lower_1sigma": 25334.51,
-    "upper_1sigma": 25857.89,
-    "lower_2sigma": 25072.81,
-    "upper_2sigma": 26119.59,
+    "range_1sigma": 259.97,
+    "range_2sigma": 519.95,
+    "lower_1sigma": 25341.53,
+    "upper_1sigma": 25861.47,
+    "lower_2sigma": 25081.55,
+    "upper_2sigma": 26121.45,
     "session_date": "2026-12-02",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25174 is above 50-day EMA 24442",
-      "Five-session return is -0.86%",
-      "RSI(14) is 60.5, showing positive momentum"
+      "20-day EMA 25175 is above 50-day EMA 24442",
+      "Five-session return is -0.84%",
+      "RSI(14) is 60.6, showing positive momentum"
     ],
-    "ema20": 25174.46,
-    "ema50": 24442.1,
-    "return_5d_pct": -0.86,
-    "rsi14": 60.54,
+    "ema20": 25174.96,
+    "ema50": 24442.3,
+    "return_5d_pct": -0.84,
+    "rsi14": 60.63,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1573,6 +1573,13 @@
   ],
   "news": [
     {
+      "title": "Tata Steel’s APL Deal Overhaul Calms Investors, Steadies Stocks",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-02T11:14:46+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/tata-steel-s-apl-deal-overhaul-calms-investors-steadies-stocks"
+    },
+    {
       "title": "Veolia CEO Sees Massive Asia Water Opportunity in AI",
       "category": "Global",
       "source": "Bloomberg",
@@ -1606,13 +1613,6 @@
       "source": "Bloomberg",
       "date": "2026-12-02T07:46:49+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows"
-    },
-    {
-      "title": "The Trump Family’s Crypto Empire Just Took $650 Million Hit",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-02T05:04:46+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 2",
