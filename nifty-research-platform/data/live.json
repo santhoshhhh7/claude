@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-02T13:44:46.072552+05:30",
-  "generated_at_utc": "2026-12-02T08:14:46.072552+00:00",
+  "generated_at_ist": "2026-12-02T16:17:58.113968+05:30",
+  "generated_at_utc": "2026-12-02T10:47:58.113968+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "market-hours",
+  "market_state": "closed",
   "latest_session_date": "2026-12-02",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25601.4,
-      "delta": -1.13,
+      "price": 25670.0,
+      "delta": -0.86,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 25601.4
+          "close": 25670.0
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83516.74,
-      "delta": -1.14,
+      "price": 83630.69,
+      "delta": -1.01,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 83516.74
+          "close": 83630.69
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63439.45,
-      "delta": -1.14,
+      "price": 63785.55,
+      "delta": -0.6,
       "session_date": "2026-12-02",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-02",
-          "close": 63439.45
+          "close": 63785.55
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 16.2,
-    "change": 0.43,
+    "value": 16.09,
+    "change": 0.32,
     "session_date": "2026-12-02",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-02",
-        "close": 16.2
+        "close": 16.09
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 261.26,
-    "range_2sigma": 522.53,
-    "lower_1sigma": 25340.14,
-    "upper_1sigma": 25862.66,
-    "lower_2sigma": 25078.87,
-    "upper_2sigma": 26123.93,
+    "range_1sigma": 260.18,
+    "range_2sigma": 520.37,
+    "lower_1sigma": 25409.82,
+    "upper_1sigma": 25930.18,
+    "lower_2sigma": 25149.63,
+    "upper_2sigma": 26190.37,
     "session_date": "2026-12-02",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25175 is above 50-day EMA 24442",
-      "Five-session return is -0.84%",
-      "RSI(14) is 60.6, showing positive momentum"
+      "20-day EMA 25181 is above 50-day EMA 24445",
+      "Five-session return is -0.58%",
+      "RSI(14) is 61.8, showing positive momentum"
     ],
-    "ema20": 25174.96,
-    "ema50": 24442.3,
-    "return_5d_pct": -0.84,
-    "rsi14": 60.63,
+    "ema20": 25181.49,
+    "ema50": 24444.99,
+    "return_5d_pct": -0.58,
+    "rsi14": 61.83,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1569,64 +1569,77 @@
       "realized_move_pct": -1.147,
       "actual_direction": "down",
       "correct": false
+    },
+    {
+      "input_session_date": "2026-12-02",
+      "input_close": 25670.0,
+      "generated_at_ist": "2026-12-02T16:17:58.113968+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25181 is above 50-day EMA 24445",
+        "Five-session return is -0.58%",
+        "RSI(14) is 61.8, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
+      "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Lunate Targets New Fundraise",
+      "title": "South Africa Business Mood Slips to More Than Two-Year Low",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:29:45+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/lunate-targets-new-fundraise-video"
+      "date": "2026-12-02T15:59:51+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-business-mood-slips-to-more-than-two-year-low"
     },
     {
-      "title": "Softbank, BAT Headline $1.5 Billion Equity Deal Boom in India",
+      "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:10:28+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/softbank-bat-headline-1-5-billion-equity-deal-boom-in-india"
+      "date": "2026-12-02T15:59:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut"
     },
     {
-      "title": "Sterling Under Pressure Against Strong US Dollar",
+      "title": "Nigeria Finance Minister Cheers Dangote IPO, Plans Eurobond Sale",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:08:42+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-02/sterling-under-pressure-against-strong-us-dollar"
+      "date": "2026-12-02T15:40:22+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/nigeria-finance-minister-cheers-dangote-ipo-video"
     },
     {
-      "title": "Europe’s Gas Buffers Are Plunging at Fastest Pace in a Decade",
+      "title": "How Buffett’s European Advisor Helped Him Dodge Enron",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:07:59+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade"
+      "date": "2026-12-02T15:38:13+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-buffett-s-european-advisor-helped-him-dodge-enron-video"
     },
     {
-      "title": "Warren Buffett Dies at 96; Nvidia’s Huang Faces Congress",
+      "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:04:42+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/horizons-middle-east-africa-12-2-2026-video"
+      "date": "2026-12-02T15:12:35+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer"
     },
     {
-      "title": "What Set Warren Buffett Apart as an Investor?",
+      "title": "UK Homebuilder Slump Sends Sector Toward Worst Year in Decades",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T12:56:12+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/what-set-warren-buffett-apart-as-an-investor-video"
+      "date": "2026-12-02T15:12:12+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades"
     },
     {
-      "title": "How Warren Buffett Influenced Chinese Investing",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-02T12:54:32+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video"
-    },
-    {
-      "title": "Gold Holds Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
+      "title": "Gold Edges Higher as Traders Weigh Fed Rate Path, Stock Market",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-02T05:36:09+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high"
+    },
+    {
+      "title": "US Stocks Drop as Nvidia Falls After Huang Hearing: Markets Wrap",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-02T03:35:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
