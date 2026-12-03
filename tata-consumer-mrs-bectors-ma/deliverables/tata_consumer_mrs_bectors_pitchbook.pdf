@@ -137,7 +137,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 19 0 R /F2 20 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 1172 >>
+<< /Length 1239 >>
 stream
 0.09 0.21 0.36 rg
 0 465 960 75 re f
@@ -146,7 +146,7 @@ BT /F2 24 Tf 34 TL
 40 492 Td (Company profiles) Tj ET
 0.35 0.35 0.35 rg
 BT /F1 11 Tf
-40 444 Td (FY2026 consolidated financial snapshot) Tj ET
+40 444 Td (Latest actual H1 FY2027 and model base FY2027E) Tj ET
 0.85 0.92 0.97 rg
 40.0 380 428.0 34 re f
 0.09 0.21 0.36 rg
@@ -156,16 +156,16 @@ BT /F2 14 Tf
 40.0 65 428.0 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 350 Td (Revenue: INR 20,290 cr) Tj ET
+50.0 350 Td (H1 FY27 revenue: INR 11,010 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 328 Td (EBITDA: INR 2,815 cr) Tj ET
+50.0 328 Td (H1 EBITDA: INR 1,524 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 306 Td (PAT: INR 1,547 cr) Tj ET
+50.0 306 Td (FY2027E revenue: INR 22,824 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 284 Td (EBITDA margin: 13.9%) Tj ET
+50.0 284 Td (FY2027E PAT: INR 1,829 cr) Tj ET
 0.85 0.92 0.97 rg
 480.0 380 428.0 34 re f
 0.09 0.21 0.36 rg
@@ -175,16 +175,16 @@ BT /F2 14 Tf
 480.0 65 428.0 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-490.0 350 Td (Revenue: INR 2,043.6 cr) Tj ET
+490.0 350 Td (H1 FY27 revenue: INR 1,179.3 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-490.0 328 Td (EBITDA: INR 257.7 cr) Tj ET
+490.0 328 Td (H1 EBITDA: INR 154.6 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-490.0 306 Td (PAT: INR 140.9 cr) Tj ET
+490.0 306 Td (FY2027E revenue: INR 2,320.8 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-490.0 284 Td (EBITDA margin: 12.6%) Tj ET
+490.0 284 Td (FY2027E PAT: INR 169.0 cr) Tj ET
 0.45 0.45 0.45 rg
 BT /F1 8 Tf
 40 28 Td (Hypothetical educational case study - not investment advice | 3) Tj ET
@@ -194,7 +194,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 19 0 R /F2 20 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 1888 >>
+<< /Length 2017 >>
 stream
 0.09 0.21 0.36 rg
 0 465 960 75 re f
@@ -203,7 +203,7 @@ BT /F2 24 Tf 34 TL
 40 492 Td (Historical performance) Tj ET
 0.35 0.35 0.35 rg
 BT /F1 11 Tf
-40 444 Td (Three-year operating trend) Tj ET
+40 444 Td (FY2024-FY2026 actuals plus FY2027 estimate) Tj ET
 0.85 0.92 0.97 rg
 40.0 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -213,10 +213,10 @@ BT /F2 14 Tf
 40.0 65 281.3333333333333 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 350 Td (Revenue FY24-FY26:) Tj ET
+50.0 350 Td (Revenue:) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 328 Td (15,206 ? 17,618 ? 20,290) Tj ET
+50.0 328 Td (15,206 ? 17,618 ? 20,290 ? 22,824) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
 50.0 306 Td () Tj ET
@@ -225,7 +225,7 @@ BT /F1 11 Tf
 50.0 284 Td (EBITDA:) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 262 Td (2,323 ? 2,502 ? 2,815) Tj ET
+50.0 262 Td (2,323 ? 2,502 ? 2,815 ? 3,282) Tj ET
 0.85 0.92 0.97 rg
 333.3333333333333 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -235,10 +235,10 @@ BT /F2 14 Tf
 333.3333333333333 65 281.3333333333333 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 350 Td (Revenue FY24-FY26:) Tj ET
+343.3333333333333 350 Td (Revenue:) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 328 Td (1,643 ? 1,873.9 ? 2,043.6) Tj ET
+343.3333333333333 328 Td (1,643 ? 1,873.9 ? 2,043.6 ? 2,320.8) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
 343.3333333333333 306 Td () Tj ET
@@ -247,7 +247,7 @@ BT /F1 11 Tf
 343.3333333333333 284 Td (EBITDA:) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 262 Td (242.5 ? 251.5 ? 257.7) Tj ET
+343.3333333333333 262 Td (242.5 ? 251.5 ? 257.7 ? 310.7) Tj ET
 0.85 0.92 0.97 rg
 626.6666666666666 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -257,13 +257,16 @@ BT /F2 14 Tf
 626.6666666666666 65 281.3333333333333 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 350 Td (Both companies grew revenue. Mrs.) Tj ET
+636.6666666666666 350 Td (H1 FY2027 revenue and EBITDA) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 333 Td (Bectors' EBITDA margin compressed) Tj ET
+636.6666666666666 333 Td (increased for both companies.) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 316 Td (from the FY2024 level.) Tj ET
+636.6666666666666 316 Td (FY2027E remains an analyst estimate,) Tj ET
+0.18 0.18 0.18 rg
+BT /F1 11 Tf
+636.6666666666666 299 Td (not reported full-year data.) Tj ET
 0.45 0.45 0.45 rg
 BT /F1 8 Tf
 40 28 Td (Hypothetical educational case study - not investment advice | 4) Tj ET
@@ -273,7 +276,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 19 0 R /F2 20 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 1722 >>
+<< /Length 1736 >>
 stream
 0.09 0.21 0.36 rg
 0 465 960 75 re f
@@ -282,7 +285,7 @@ BT /F2 24 Tf 34 TL
 40 492 Td (Valuation) Tj ET
 0.35 0.35 0.35 rg
 BT /F1 11 Tf
-40 444 Td (DCF and comparable-company reference ranges) Tj ET
+40 444 Td (DCF and comparable-company references using FY2027E) Tj ET
 0.85 0.92 0.97 rg
 40.0 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -292,13 +295,13 @@ BT /F2 14 Tf
 40.0 65 281.3333333333333 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 350 Td (Enterprise value: INR 4,168 cr) Tj ET
+50.0 350 Td (Enterprise value: INR 4,712 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 328 Td (Equity value: INR 4,273 cr) Tj ET
+50.0 328 Td (Equity value: INR 4,817 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 306 Td (Value/share: INR 139.18) Tj ET
+50.0 306 Td (Value/share: INR 156.92) Tj ET
 0.85 0.92 0.97 rg
 333.3333333333333 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -311,10 +314,10 @@ BT /F1 11 Tf
 343.3333333333333 350 Td (Median EV/EBITDA: 25.5x) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 328 Td (Equity value: INR 6,676 cr) Tj ET
+343.3333333333333 328 Td (Equity value: INR 8,028 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 306 Td (Value/share: INR 217.47) Tj ET
+343.3333333333333 306 Td (Value/share: INR 261.49) Tj ET
 0.85 0.92 0.97 rg
 626.6666666666666 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -330,7 +333,7 @@ BT /F1 11 Tf
 636.6666666666666 328 Td (Offer price: INR 274.51) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 306 Td (Offer exceeds both modeled) Tj ET
+636.6666666666666 306 Td (Offer remains above both modeled) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
 636.6666666666666 289 Td (references.) Tj ET
@@ -407,7 +410,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 19 0 R /F2 20 0 R >> >> /Contents 16 0 R >>
 endobj
 16 0 obj
-<< /Length 1632 >>
+<< /Length 1646 >>
 stream
 0.09 0.21 0.36 rg
 0 465 960 75 re f
@@ -416,7 +419,7 @@ BT /F2 24 Tf 34 TL
 40 492 Td (EPS impact) Tj ET
 0.35 0.35 0.35 rg
 BT /F1 11 Tf
-40 444 Td (Low, base and high recurring synergy cases) Tj ET
+40 444 Td (Low, base and high recurring synergy cases using FY2027E) Tj ET
 0.85 0.92 0.97 rg
 40.0 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -429,10 +432,10 @@ BT /F1 11 Tf
 50.0 350 Td (Synergy: 2.0% of revenue) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 328 Td (Combined EPS: INR 14.82) Tj ET
+50.0 328 Td (Combined EPS: INR 18.00) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-50.0 306 Td (Accretion/\(dilution\): -5.2%) Tj ET
+50.0 306 Td (Accretion/\(dilution\): -2.6%) Tj ET
 0.85 0.92 0.97 rg
 333.3333333333333 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -445,10 +448,10 @@ BT /F1 11 Tf
 343.3333333333333 350 Td (Synergy: 3.0% of revenue) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 328 Td (Combined EPS: INR 14.98) Tj ET
+343.3333333333333 328 Td (Combined EPS: INR 18.18) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 306 Td (Accretion/\(dilution\): -4.2%) Tj ET
+343.3333333333333 306 Td (Accretion/\(dilution\): -1.7%) Tj ET
 0.85 0.92 0.97 rg
 626.6666666666666 380 281.3333333333333 34 re f
 0.09 0.21 0.36 rg
@@ -461,10 +464,10 @@ BT /F1 11 Tf
 636.6666666666666 350 Td (Synergy: 4.0% of revenue) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 328 Td (Combined EPS: INR 15.13) Tj ET
+636.6666666666666 328 Td (Combined EPS: INR 18.35) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-636.6666666666666 306 Td (Accretion/\(dilution\): -3.2%) Tj ET
+636.6666666666666 306 Td (Accretion/\(dilution\): -0.7%) Tj ET
 0.45 0.45 0.45 rg
 BT /F1 8 Tf
 40 28 Td (Hypothetical educational case study - not investment advice | 7) Tj ET
@@ -474,7 +477,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 960 540] /Resources << /Font << /F1 19 0 R /F2 20 0 R >> >> /Contents 18 0 R >>
 endobj
 18 0 obj
-<< /Length 1888 >>
+<< /Length 1896 >>
 stream
 0.09 0.21 0.36 rg
 0 465 960 75 re f
@@ -515,10 +518,10 @@ BT /F2 14 Tf
 333.3333333333333 65 281.3333333333333 305 re f
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 350 Td (Required pretax synergy: INR 149 cr) Tj ET
+343.3333333333333 350 Td (Required pretax synergy: INR 111 cr) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
-343.3333333333333 328 Td (Equivalent to 7.3% of target) Tj ET
+343.3333333333333 328 Td (Equivalent to 4.8% of FY2027E target) Tj ET
 0.18 0.18 0.18 rg
 BT /F1 11 Tf
 343.3333333333333 311 Td (revenue.) Tj ET
@@ -554,29 +557,29 @@ endobj
 endobj
 xref
 0 21
-0000000000 65535 f 
-0000000015 00000 n 
-0000000064 00000 n 
-0000000167 00000 n 
-0000000305 00000 n 
-0000001527 00000 n 
-0000001665 00000 n 
-0000003507 00000 n 
-0000003645 00000 n 
-0000004869 00000 n 
-0000005008 00000 n 
-0000006949 00000 n 
-0000007089 00000 n 
-0000008864 00000 n 
-0000009004 00000 n 
-0000010635 00000 n 
-0000010775 00000 n 
-0000012460 00000 n 
-0000012600 00000 n 
-0000014541 00000 n 
-0000014612 00000 n 
+0000000000 65535 f
+0000000015 00000 n
+0000000064 00000 n
+0000000167 00000 n
+0000000305 00000 n
+0000001527 00000 n
+0000001665 00000 n
+0000003507 00000 n
+0000003645 00000 n
+0000004936 00000 n
+0000005075 00000 n
+0000007145 00000 n
+0000007285 00000 n
+0000009074 00000 n
+0000009214 00000 n
+0000010845 00000 n
+0000010985 00000 n
+0000012684 00000 n
+0000012824 00000 n
+0000014773 00000 n
+0000014844 00000 n
 trailer
 << /Size 21 /Root 1 0 R >>
 startxref
-14688
+14920
 %%EOF

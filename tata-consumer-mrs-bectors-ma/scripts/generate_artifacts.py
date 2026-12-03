@@ -124,23 +124,31 @@ def build_workbook(data: dict, model: dict, output: Path) -> None:
     ]
     sheets.append(("Cover", sheet_xml(cover, [24, 90], ["A1:B1"])))
 
-    hist_rows = [[c("Historical financial performance", 1)]]
-    hist_rows.append([c("Company / Metric", 2), c("FY2024", 1), c("FY2025", 1), c("FY2026", 1)])
+    base_period = data["project"]["model_base_period"]
+    historical_periods = ("FY2024", "FY2025", "FY2026", base_period)
+    hist_rows = [[c("Historical financial performance and current estimate", 1)]]
+    hist_rows.append([c("Company / Metric", 2)] + [c(period, 1) for period in historical_periods])
     for company_label, key in (("Tata Consumer", "tata_consumer"), ("Mrs. Bectors", "mrs_bectors")):
         hist_rows.append([c(company_label, 2)])
         for label, metric in (("Revenue", "revenue"), ("EBITDA", "ebitda"), ("EBITDA margin", "margin"), ("PAT", "pat")):
             row = [c(label)]
-            for year in ("FY2024", "FY2025", "FY2026"):
-                item = historical[key][year]
+            for period in historical_periods:
+                item = historical[key][period]
                 value = item["ebitda"] / item["revenue"] if metric == "margin" else item[metric]
                 row.append(c(value, 6 if metric == "margin" else 4))
             hist_rows.append(row)
-    sheets.append(("Historical Financials", sheet_xml(hist_rows, [26, 16, 16, 16], ["A1:D1"])))
+    hist_rows += [
+        [],
+        [c("Latest reported interim period", 2), c("H1 FY2027", 1), c("Revenue", 1), c("EBITDA", 1), c("PAT", 1)],
+        [c("Tata Consumer"), c("Actual to 30 Sep 2026"), c(historical["tata_consumer"]["H1FY2027"]["revenue"], 4), c(historical["tata_consumer"]["H1FY2027"]["ebitda"], 4), c(historical["tata_consumer"]["H1FY2027"]["pat"], 4)],
+        [c("Mrs. Bectors"), c("Actual to 30 Sep 2026"), c(historical["mrs_bectors"]["H1FY2027"]["revenue"], 4), c(historical["mrs_bectors"]["H1FY2027"]["ebitda"], 4), c(historical["mrs_bectors"]["H1FY2027"]["pat"], 4)],
+    ]
+    sheets.append(("Historical Financials", sheet_xml(hist_rows, [26, 18, 18, 18, 18], ["A1:E1"])))
 
     dcf_rows = [[c("Mrs. Bectors discounted cash flow", 1)]]
     dcf_rows += [
         [c("Assumption", 2), c("Value", 1)],
-        [c("Base revenue"), c(historical["mrs_bectors"]["FY2026"]["revenue"], 3)],
+        [c(f"Base revenue ({base_period})"), c(historical["mrs_bectors"][base_period]["revenue"], 3)],
         [c("Tax rate"), c(market["tax_rate"], 5)],
         [c("WACC"), c(data["dcf"]["wacc"], 5)],
         [c("Terminal growth"), c(data["dcf"]["terminal_growth"], 5)],
@@ -213,7 +221,7 @@ def build_workbook(data: dict, model: dict, output: Path) -> None:
         comp_rows.append([c(item["company"]), c(item["ev_ebitda"], 7)])
     comp_rows += [
         [c("Median multiple", 2), c(model["comps"]["median_multiple"], 8)],
-        [c("Target FY2026 EBITDA"), c(historical["mrs_bectors"]["FY2026"]["ebitda"], 4)],
+        [c(f"Target {base_period} EBITDA"), c(historical["mrs_bectors"][base_period]["ebitda"], 4)],
         [c("Implied enterprise value"), c(model["comps"]["enterprise_value"], 9)],
         [c("Implied equity value"), c(model["comps"]["equity_value"], 9)],
         [c("Implied value per share"), c(model["comps"]["value_per_share"], 9)],
@@ -259,7 +267,7 @@ def build_workbook(data: dict, model: dict, output: Path) -> None:
 
     source_rows = [[c("Source register", 1)], [c("Category", 2), c("Description", 1)]]
     source_rows += [
-        [c("Historical financials"), c("Company annual reports and published FY2024-FY2026 results; see docs/SOURCES.md")],
+        [c("Historical and interim financials"), c("Company FY2024-FY2026 results, H1 FY2027 actuals and FY2027E analyst estimates; see docs/SOURCES.md")],
         [c("Market price"), c("Mrs. Bectors closing price on 27 Nov 2026; see docs/SOURCES.md")],
         [c("Assumptions"), c("Blue model inputs are analyst assumptions, not sourced facts")],
         [c("Limitations"), c("No purchase accounting, transaction fees, integration costs or cash opportunity cost")],
@@ -314,19 +322,25 @@ def slide_xml(title: str, subtitle: str, blocks: list[tuple[str, str]], footer: 
 
 def slide_content(data: dict, model: dict) -> list[tuple[str, str, list[tuple[str, str]]]]:
     market = data["market_inputs"]
+    historical = data["historical"]
+    base_period = data["project"]["model_base_period"]
     dcf = model["dcf"]
     comps = model["comps"]
     deal = model["deal"]
     scenarios = deal["scenarios"]
+    tata_base = historical["tata_consumer"][base_period]
+    bectors_base = historical["mrs_bectors"][base_period]
+    tata_h1 = historical["tata_consumer"]["H1FY2027"]
+    bectors_h1 = historical["mrs_bectors"]["H1FY2027"]
     return [
         ("Hypothetical M&A transaction", "Tata Consumer Products / Mrs. Bectors Food Specialities", [("Transaction", f"100% acquisition\nOffer price: INR {deal['offer_price']:.2f}/share\nPremium: {market['offer_premium']:.0%}\nEquity value: INR {deal['equity_purchase_price']:,.0f} cr"), ("Recommendation", "Do not proceed at the modeled price and funding mix.\n\nEducational case study; not an announced deal.")]),
         ("Strategic rationale", "Potential portfolio and distribution fit", [("Portfolio", "Adds Cremica biscuits and English Oven bakery products.\n\nExpands premium packaged-food exposure."), ("Distribution", "Potential access to Tata Consumer's national retail footprint and channel capabilities."), ("Execution", "Value depends on integration, recurring synergies and disciplined purchase price.")]),
-        ("Company profiles", "FY2026 consolidated financial snapshot", [("Tata Consumer", f"Revenue: INR 20,290 cr\nEBITDA: INR 2,815 cr\nPAT: INR 1,547 cr\nEBITDA margin: {2815/20290:.1%}"), ("Mrs. Bectors", f"Revenue: INR 2,043.6 cr\nEBITDA: INR 257.7 cr\nPAT: INR 140.9 cr\nEBITDA margin: {257.7/2043.6:.1%}")]),
-        ("Historical performance", "Three-year operating trend", [("Tata Consumer", "Revenue FY24-FY26:\n15,206 → 17,618 → 20,290\n\nEBITDA:\n2,323 → 2,502 → 2,815"), ("Mrs. Bectors", "Revenue FY24-FY26:\n1,643 → 1,873.9 → 2,043.6\n\nEBITDA:\n242.5 → 251.5 → 257.7"), ("Observation", "Both companies grew revenue. Mrs. Bectors' EBITDA margin compressed from the FY2024 level.")]),
-        ("Valuation", "DCF and comparable-company reference ranges", [("DCF", f"Enterprise value: INR {dcf['enterprise_value']:,.0f} cr\nEquity value: INR {dcf['equity_value']:,.0f} cr\nValue/share: INR {dcf['value_per_share']:.2f}"), ("Comparable companies", f"Median EV/EBITDA: {comps['median_multiple']:.1f}x\nEquity value: INR {comps['equity_value']:,.0f} cr\nValue/share: INR {comps['value_per_share']:.2f}"), ("Offer", f"Current price: INR {market['target_share_price']:.2f}\nOffer price: INR {deal['offer_price']:.2f}\nOffer exceeds both modeled references.")]),
+        ("Company profiles", f"Latest actual H1 FY2027 and model base {base_period}", [("Tata Consumer", f"H1 FY27 revenue: INR {tata_h1['revenue']:,.0f} cr\nH1 EBITDA: INR {tata_h1['ebitda']:,.0f} cr\n{base_period} revenue: INR {tata_base['revenue']:,.0f} cr\n{base_period} PAT: INR {tata_base['pat']:,.0f} cr"), ("Mrs. Bectors", f"H1 FY27 revenue: INR {bectors_h1['revenue']:,.1f} cr\nH1 EBITDA: INR {bectors_h1['ebitda']:,.1f} cr\n{base_period} revenue: INR {bectors_base['revenue']:,.1f} cr\n{base_period} PAT: INR {bectors_base['pat']:,.1f} cr")]),
+        ("Historical performance", "FY2024-FY2026 actuals plus FY2027 estimate", [("Tata Consumer", f"Revenue:\n15,206 → 17,618 → 20,290 → {tata_base['revenue']:,.0f}\n\nEBITDA:\n2,323 → 2,502 → 2,815 → {tata_base['ebitda']:,.0f}"), ("Mrs. Bectors", f"Revenue:\n1,643 → 1,873.9 → 2,043.6 → {bectors_base['revenue']:,.1f}\n\nEBITDA:\n242.5 → 251.5 → 257.7 → {bectors_base['ebitda']:,.1f}"), ("Observation", "H1 FY2027 revenue and EBITDA increased for both companies. FY2027E remains an analyst estimate, not reported full-year data.")]),
+        ("Valuation", f"DCF and comparable-company references using {base_period}", [("DCF", f"Enterprise value: INR {dcf['enterprise_value']:,.0f} cr\nEquity value: INR {dcf['equity_value']:,.0f} cr\nValue/share: INR {dcf['value_per_share']:.2f}"), ("Comparable companies", f"Median EV/EBITDA: {comps['median_multiple']:.1f}x\nEquity value: INR {comps['equity_value']:,.0f} cr\nValue/share: INR {comps['value_per_share']:.2f}"), ("Offer", f"Current price: INR {market['target_share_price']:.2f}\nOffer price: INR {deal['offer_price']:.2f}\nOffer remains above both modeled references.")]),
         ("Deal structure", "Illustrative funding and purchase price", [("Purchase price", f"Equity purchase price: INR {deal['equity_purchase_price']:,.0f} cr\nTransaction EV: INR {deal['transaction_enterprise_value']:,.0f} cr"), ("Funding", f"Cash: INR {deal['cash_funding']:,.0f} cr\nNew debt: INR {deal['debt_funding']:,.0f} cr\nInterest rate: {market['new_debt_interest_rate']:.1%}"), ("Limitations", "Excludes fees, integration costs, purchase accounting and foregone interest on cash.")]),
-        ("EPS impact", "Low, base and high recurring synergy cases", [(s["name"], f"Synergy: {s['synergy_pct_revenue']:.1%} of revenue\nCombined EPS: INR {s['combined_eps']:.2f}\nAccretion/(dilution): {s['accretion_dilution']:.1%}") for s in scenarios]),
-        ("Recommendation and risks", "Conditional investment-banking conclusion", [("Recommendation", "Do not proceed at a 20% premium under 50% debt funding.\n\nRenegotiate price or validate synergies above breakeven."), ("Breakeven", f"Required pretax synergy: INR {deal['break_even_pretax_synergy']:.0f} cr\nEquivalent to {deal['break_even_pct_revenue']:.1%} of target revenue."), ("Key risks", "Integration and brand execution\nCommodity inflation\nLeverage and interest cost\nUnverified synergy timing")]),
+        ("EPS impact", f"Low, base and high recurring synergy cases using {base_period}", [(s["name"], f"Synergy: {s['synergy_pct_revenue']:.1%} of revenue\nCombined EPS: INR {s['combined_eps']:.2f}\nAccretion/(dilution): {s['accretion_dilution']:.1%}") for s in scenarios]),
+        ("Recommendation and risks", "Conditional investment-banking conclusion", [("Recommendation", f"Do not proceed at a {market['offer_premium']:.0%} premium under {market['debt_funding_pct']:.0%} debt funding.\n\nRenegotiate price or validate synergies above breakeven."), ("Breakeven", f"Required pretax synergy: INR {deal['break_even_pretax_synergy']:.0f} cr\nEquivalent to {deal['break_even_pct_revenue']:.1%} of {base_period} target revenue."), ("Key risks", "Integration and brand execution\nCommodity inflation\nLeverage and interest cost\nUnverified synergy timing")]),
     ]
 
 
@@ -403,9 +417,9 @@ def build_pdf_pages(pages: list[tuple[str, str, list[tuple[str, str]]]], output:
             offsets.append(handle.tell())
             handle.write(f"{object_id} 0 obj\n".encode() + obj + b"\nendobj\n")
         xref = handle.tell()
-        handle.write(f"xref\n0 {len(objects)+1}\n0000000000 65535 f \n".encode())
+        handle.write(f"xref\n0 {len(objects)+1}\n0000000000 65535 f\r\n".encode())
         for offset in offsets[1:]:
-            handle.write(f"{offset:010d} 00000 n \n".encode())
+            handle.write(f"{offset:010d} 00000 n\r\n".encode())
         handle.write(f"trailer\n<< /Size {len(objects)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode())
 
 
@@ -414,7 +428,7 @@ def build_executive_summary(data: dict, model: dict, output: Path) -> None:
     blocks = [
         ("Transaction", f"100% hypothetical acquisition at INR {deal['offer_price']:.2f} per share, funded 50% with cash and 50% with new debt."),
         ("Valuation", f"DCF: INR {model['dcf']['value_per_share']:.2f}/share. Comparable companies: INR {model['comps']['value_per_share']:.2f}/share. Modeled offer: INR {deal['offer_price']:.2f}/share."),
-        ("EPS impact", "All three modeled synergy cases remain dilutive. Breakeven recurring pretax synergy is approximately " + f"{deal['break_even_pct_revenue']:.1%} of FY2026 target revenue."),
+        ("EPS impact", "All three modeled synergy cases remain dilutive. Breakeven recurring pretax synergy is approximately " + f"{deal['break_even_pct_revenue']:.1%} of {data['project']['model_base_period']} target revenue."),
         ("Recommendation", model["recommendation"]),
     ]
     build_pdf_pages([("Executive summary", "Tata Consumer Products / Mrs. Bectors Food Specialities", blocks)], output, landscape=True)

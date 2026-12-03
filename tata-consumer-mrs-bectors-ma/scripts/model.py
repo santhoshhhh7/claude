@@ -14,7 +14,9 @@ def load_assumptions() -> dict[str, Any]:
 
 
 def calculate_dcf(data: dict[str, Any], wacc: float | None = None, terminal_growth: float | None = None) -> dict[str, Any]:
-    target = data["historical"]["mrs_bectors"]["FY2026"]
+    base_period = data["project"]["model_base_period"]
+    base_fiscal_year = int(data["project"]["base_fiscal_year"])
+    target = data["historical"]["mrs_bectors"][base_period]
     assumptions = data["dcf"]
     market = data["market_inputs"]
     wacc = assumptions["wacc"] if wacc is None else wacc
@@ -37,7 +39,7 @@ def calculate_dcf(data: dict[str, Any], wacc: float | None = None, terminal_grow
         discount_factor = 1 / ((1 + wacc) ** index)
         forecast.append(
             {
-                "year": f"FY{2026 + index}",
+                "year": f"FY{base_fiscal_year + index}",
                 "growth": growth,
                 "revenue": revenue,
                 "ebitda_margin": margin,
@@ -74,8 +76,9 @@ def calculate_dcf(data: dict[str, Any], wacc: float | None = None, terminal_grow
 
 def calculate_model(data: dict[str, Any]) -> dict[str, Any]:
     market = data["market_inputs"]
-    target = data["historical"]["mrs_bectors"]["FY2026"]
-    acquirer = data["historical"]["tata_consumer"]["FY2026"]
+    base_period = data["project"]["model_base_period"]
+    target = data["historical"]["mrs_bectors"][base_period]
+    acquirer = data["historical"]["tata_consumer"][base_period]
     dcf = calculate_dcf(data)
 
     multiples = [company["ev_ebitda"] for company in data["comps"]]
@@ -152,6 +155,7 @@ def calculate_model(data: dict[str, Any]) -> dict[str, Any]:
             "rows": sensitivity,
         },
         "recommendation": recommendation,
+        "model_base_period": base_period,
     }
 
 

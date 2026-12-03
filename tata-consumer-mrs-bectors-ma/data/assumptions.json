@@ -2,6 +2,9 @@
   "project": {
     "title": "Hypothetical Acquisition of Mrs. Bectors Food Specialities by Tata Consumer Products",
     "valuation_date": "2026-11-27",
+    "interim_data_date": "2026-09-30",
+    "model_base_period": "FY2027E",
+    "base_fiscal_year": 2027,
     "currency": "INR crore except per-share data",
     "disclaimer": "Hypothetical educational case study. This is not an announced transaction or investment advice."
   },
@@ -9,12 +12,16 @@
     "tata_consumer": {
       "FY2024": {"revenue": 15206.0, "ebitda": 2323.0, "pat": 1215.0},
       "FY2025": {"revenue": 17618.0, "ebitda": 2502.0, "pat": 1287.0},
-      "FY2026": {"revenue": 20290.0, "ebitda": 2815.0, "pat": 1547.0}
+      "FY2026": {"revenue": 20290.0, "ebitda": 2815.0, "pat": 1547.0},
+      "H1FY2027": {"revenue": 11010.0, "ebitda": 1524.0, "pat": 897.0},
+      "FY2027E": {"revenue": 22824.0, "ebitda": 3282.0, "pat": 1829.0}
     },
     "mrs_bectors": {
       "FY2024": {"revenue": 1643.0, "ebitda": 242.5, "pat": 140.4},
       "FY2025": {"revenue": 1873.9, "ebitda": 251.5, "pat": 143.2},
-      "FY2026": {"revenue": 2043.6, "ebitda": 257.7, "pat": 140.9}
+      "FY2026": {"revenue": 2043.6, "ebitda": 257.7, "pat": 140.9},
+      "H1FY2027": {"revenue": 1179.3, "ebitda": 154.6, "pat": 84.5},
+      "FY2027E": {"revenue": 2320.8, "ebitda": 310.7, "pat": 169.0}
     }
   },
   "market_inputs": {
@@ -30,8 +37,8 @@
     "tax_rate": 0.252
   },
   "dcf": {
-    "revenue_growth": [0.12, 0.11, 0.10, 0.09, 0.08],
-    "ebitda_margin": [0.13, 0.134, 0.138, 0.142, 0.145],
+    "revenue_growth": [0.11, 0.10, 0.09, 0.08, 0.07],
+    "ebitda_margin": [0.136, 0.140, 0.143, 0.146, 0.148],
     "depreciation_pct_revenue": 0.04,
     "capex_pct_revenue": 0.045,
     "change_nwc_pct_incremental_revenue": 0.03,
