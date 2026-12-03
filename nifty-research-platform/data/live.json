@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-02T17:46:38.780531+05:30",
-  "generated_at_utc": "2026-12-02T12:16:38.780531+00:00",
+  "generated_at_ist": "2026-12-03T11:29:50.547449+05:30",
+  "generated_at_utc": "2026-12-03T05:59:50.547449+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-02",
+  "market_state": "market-hours",
+  "latest_session_date": "2026-12-03",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25670.0,
-      "delta": -0.86,
-      "session_date": "2026-12-02",
+      "price": 25639.95,
+      "delta": -0.12,
+      "session_date": "2026-12-03",
       "series": [
-        {
-          "date": "2026-07-23",
-          "close": 23869.6
-        },
         {
           "date": "2026-07-24",
           "close": 23767.45
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-02",
           "close": 25670.0
+        },
+        {
+          "date": "2026-12-03",
+          "close": 25639.95
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83630.69,
-      "delta": -1.01,
-      "session_date": "2026-12-02",
+      "price": 83525.36,
+      "delta": -0.13,
+      "session_date": "2026-12-03",
       "series": [
-        {
-          "date": "2026-07-23",
-          "close": 76391.39
-        },
         {
           "date": "2026-07-24",
           "close": 76059.77
@@ -743,6 +739,10 @@
         {
           "date": "2026-12-02",
           "close": 83630.69
+        },
+        {
+          "date": "2026-12-03",
+          "close": 83525.36
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63785.55,
-      "delta": -0.6,
-      "session_date": "2026-12-02",
+      "price": 63455.5,
+      "delta": -0.52,
+      "session_date": "2026-12-03",
       "series": [
-        {
-          "date": "2026-07-23",
-          "close": 56592.0
-        },
         {
           "date": "2026-07-24",
           "close": 56693.5
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-12-02",
           "close": 63785.55
+        },
+        {
+          "date": "2026-12-03",
+          "close": 63455.5
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 16.09,
-    "change": 0.32,
-    "session_date": "2026-12-02",
+    "value": 15.38,
+    "change": -0.72,
+    "session_date": "2026-12-03",
     "series": [
-      {
-        "date": "2026-07-23",
-        "close": 13.48
-      },
       {
         "date": "2026-07-24",
         "close": 14.03
@@ -1483,7 +1479,11 @@
       },
       {
         "date": "2026-12-02",
-        "close": 16.09
+        "close": 16.1
+      },
+      {
+        "date": "2026-12-03",
+        "close": 15.38
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 260.18,
-    "range_2sigma": 520.37,
-    "lower_1sigma": 25409.82,
-    "upper_1sigma": 25930.18,
-    "lower_2sigma": 25149.63,
-    "upper_2sigma": 26190.37,
-    "session_date": "2026-12-02",
+    "range_1sigma": 248.41,
+    "range_2sigma": 496.82,
+    "lower_1sigma": 25391.54,
+    "upper_1sigma": 25888.36,
+    "lower_2sigma": 25143.13,
+    "upper_2sigma": 26136.77,
+    "session_date": "2026-12-03",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25181 is above 50-day EMA 24445",
-      "Five-session return is -0.58%",
-      "RSI(14) is 61.8, showing positive momentum"
+      "20-day EMA 25225 is above 50-day EMA 24497",
+      "Five-session return is -0.94%",
+      "RSI(14) is 61.3, showing positive momentum"
     ],
-    "ema20": 25181.49,
-    "ema50": 24444.99,
-    "return_5d_pct": -0.58,
-    "rsi14": 61.83,
+    "ema20": 25225.18,
+    "ema50": 24496.95,
+    "return_5d_pct": -0.94,
+    "rsi14": 61.26,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1581,65 +1581,70 @@
         "RSI(14) is 61.8, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
-      "resolved": false
+      "resolved": true,
+      "outcome_session_date": "2026-12-03",
+      "outcome_close": 25639.95,
+      "realized_move_pct": -0.117,
+      "actual_direction": "down",
+      "correct": null
     }
   ],
   "news": [
     {
-      "title": "Boata: Penciled Three Fed Hikes Before 2027 End",
+      "title": "Indonesia’s Prabowo Signals He May Remove More Police Officers",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T17:43:47+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/boata-penciled-three-fed-hikes-before-2027-end-video"
+      "date": "2026-12-03T11:22:17+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/indonesia-s-prabowo-signals-he-may-remove-more-police-officers"
     },
     {
-      "title": "Warren Buffett On His Legacy And Living A Successful Life",
+      "title": "Japan’s Sumitomo CEO Says Profit Could Exceed November Forecast",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T17:35:43+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-on-his-legacy-living-a-successful-life-video"
+      "date": "2026-12-03T11:03:57+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-sumitomo-ceo-says-profit-could-exceed-november-forecast"
     },
     {
-      "title": "VinFast’s Third-Quarter Loss Widens Amid Overseas Cost Pressures",
+      "title": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T17:25:46+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/vinfast-s-third-quarter-loss-widens-amid-overseas-cost-pressures"
+      "date": "2026-12-03T11:01:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo"
     },
     {
-      "title": "Copper Extends Rebound as Analysts Eye Buying Opportunities",
+      "title": "Nomura Sees End to Indian Equity Funds’ Record Inflow Streak",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T17:20:29+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/copper-extends-rebound-as-analysts-eye-buying-opportunities"
+      "date": "2026-12-03T10:51:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/nomura-sees-end-to-indian-equity-funds-record-inflow-streak"
     },
     {
-      "title": "Goldman’s Kaplan Says Credit Spreads Widening Is Healthy Sign",
+      "title": "Investment Firms on Global Capital Allocation",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T17:12:11+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-s-kaplan-says-credit-spreads-widening-is-healthy-sign"
+      "date": "2026-12-03T10:46:03+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/investment-firms-on-global-capital-allocation-video"
     },
     {
-      "title": "UK Homebuilder Slump Deepens as Bad News Piles Up for Sector",
+      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T15:12:12+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/uk-homebuilder-slump-sends-sector-toward-worst-year-in-decades"
+      "date": "2026-12-03T10:45:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish"
     },
     {
-      "title": "Europe Gas Buffers Are Plunging at Fastest Pace in a Decade",
+      "title": "Latest Oil Market News and Analysis for Dec. 3",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T13:07:59+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade"
+      "date": "2026-12-03T04:33:31+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3"
     },
     {
-      "title": "Traders Place Big Options Bet on Fed Cuts as Soon as 2027",
+      "title": "Senegal Creditor Group Meets With China, France as Co-Chairs",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T03:15:25+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/traders-place-big-options-bet-on-fed-cuts-as-soon-as-late-2027"
+      "date": "2026-12-02T23:15:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/senegal-creditor-group-convenes-with-china-france-as-co-chairs"
     }
   ],
   "log": {
