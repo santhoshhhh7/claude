@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-03T11:29:50.547449+05:30",
-  "generated_at_utc": "2026-12-03T05:59:50.547449+00:00",
+  "generated_at_ist": "2026-12-03T11:37:52.886035+05:30",
+  "generated_at_utc": "2026-12-03T06:07:52.886035+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-03",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25639.95,
-      "delta": -0.12,
+      "price": 25583.2,
+      "delta": -0.34,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 25639.95
+          "close": 25583.2
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83525.36,
-      "delta": -0.13,
+      "price": 83541.11,
+      "delta": -0.11,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 83525.36
+          "close": 83541.11
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63455.5,
-      "delta": -0.52,
+      "price": 63280.0,
+      "delta": -0.79,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 63455.5
+          "close": 63280.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.38,
-    "change": -0.72,
+    "value": 15.54,
+    "change": -0.56,
     "session_date": "2026-12-03",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-03",
-        "close": 15.38
+        "close": 15.54
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 248.41,
-    "range_2sigma": 496.82,
-    "lower_1sigma": 25391.54,
-    "upper_1sigma": 25888.36,
-    "lower_2sigma": 25143.13,
-    "upper_2sigma": 26136.77,
+    "range_1sigma": 250.44,
+    "range_2sigma": 500.88,
+    "lower_1sigma": 25332.76,
+    "upper_1sigma": 25833.64,
+    "lower_2sigma": 25082.32,
+    "upper_2sigma": 26084.08,
     "session_date": "2026-12-03",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25225 is above 50-day EMA 24497",
-      "Five-session return is -0.94%",
-      "RSI(14) is 61.3, showing positive momentum"
+      "20-day EMA 25220 is above 50-day EMA 24495",
+      "Five-session return is -1.16%",
+      "RSI(14) is 60.2, showing positive momentum"
     ],
-    "ema20": 25225.18,
-    "ema50": 24496.95,
-    "return_5d_pct": -0.94,
-    "rsi14": 61.26,
+    "ema20": 25219.77,
+    "ema50": 24494.73,
+    "return_5d_pct": -1.16,
+    "rsi14": 60.22,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1591,6 +1591,13 @@
   ],
   "news": [
     {
+      "title": "Goldman Sachs' McClure Optimistic for 2027 M&A Outlook",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-03T11:30:55+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-sachs-mcclure-optimistic-for-2027-m-a-outlook-video"
+    },
+    {
       "title": "Indonesia’s Prabowo Signals He May Remove More Police Officers",
       "category": "Global",
       "source": "Bloomberg",
@@ -1626,18 +1633,11 @@
       "link": "https://www.bloomberg.com/news/videos/2026-12-03/investment-firms-on-global-capital-allocation-video"
     },
     {
-      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
+      "title": "Stocks Advance as AI Trade Revives, Bitcoin Falls: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T10:45:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 3",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-03T04:33:31+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3"
+      "date": "2026-12-03T03:33:46+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates"
     },
     {
       "title": "Senegal Creditor Group Meets With China, France as Co-Chairs",
