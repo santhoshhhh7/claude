@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-03T11:37:52.886035+05:30",
-  "generated_at_utc": "2026-12-03T06:07:52.886035+00:00",
+  "generated_at_ist": "2026-12-03T17:43:00.434024+05:30",
+  "generated_at_utc": "2026-12-03T12:13:00.434024+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "market-hours",
+  "market_state": "closed",
   "latest_session_date": "2026-12-03",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25583.2,
-      "delta": -0.34,
+      "price": 25648.5,
+      "delta": -0.08,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 25583.2
+          "close": 25648.5
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83541.11,
-      "delta": -0.11,
+      "price": 83367.37,
+      "delta": -0.31,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 83541.11
+          "close": 83367.37
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63280.0,
-      "delta": -0.79,
+      "price": 63275.7,
+      "delta": -0.8,
       "session_date": "2026-12-03",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-03",
-          "close": 63280.0
+          "close": 63275.7
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.54,
-    "change": -0.56,
+    "value": 15.31,
+    "change": -0.79,
     "session_date": "2026-12-03",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-03",
-        "close": 15.54
+        "close": 15.31
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 250.44,
-    "range_2sigma": 500.88,
-    "lower_1sigma": 25332.76,
-    "upper_1sigma": 25833.64,
-    "lower_2sigma": 25082.32,
-    "upper_2sigma": 26084.08,
+    "range_1sigma": 247.36,
+    "range_2sigma": 494.73,
+    "lower_1sigma": 25401.14,
+    "upper_1sigma": 25895.86,
+    "lower_2sigma": 25153.77,
+    "upper_2sigma": 26143.23,
     "session_date": "2026-12-03",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25220 is above 50-day EMA 24495",
-      "Five-session return is -1.16%",
-      "RSI(14) is 60.2, showing positive momentum"
+      "20-day EMA 25226 is above 50-day EMA 24497",
+      "Five-session return is -0.91%",
+      "RSI(14) is 61.4, showing positive momentum"
     ],
-    "ema20": 25219.77,
-    "ema50": 24494.73,
-    "return_5d_pct": -1.16,
-    "rsi14": 60.22,
+    "ema20": 25225.99,
+    "ema50": 24497.29,
+    "return_5d_pct": -0.91,
+    "rsi14": 61.43,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1587,64 +1587,77 @@
       "realized_move_pct": -0.117,
       "actual_direction": "down",
       "correct": null
+    },
+    {
+      "input_session_date": "2026-12-03",
+      "input_close": 25648.5,
+      "generated_at_ist": "2026-12-03T17:43:00.434024+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25226 is above 50-day EMA 24497",
+        "Five-session return is -0.91%",
+        "RSI(14) is 61.4, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
+      "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Goldman Sachs' McClure Optimistic for 2027 M&A Outlook",
+      "title": "European Power Tops €800 as Lack of Wind Draws on Gas Stockpiles",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T11:30:55+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-03/goldman-sachs-mcclure-optimistic-for-2027-m-a-outlook-video"
+      "date": "2026-12-03T17:24:25+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles"
     },
     {
-      "title": "Indonesia’s Prabowo Signals He May Remove More Police Officers",
+      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T11:22:17+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/indonesia-s-prabowo-signals-he-may-remove-more-police-officers"
+      "date": "2026-12-03T17:07:38+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video"
     },
     {
-      "title": "Japan’s Sumitomo CEO Says Profit Could Exceed November Forecast",
+      "title": "Hungary’s Euro Push Shrinks Bond Gap With Higher-Rated Czech",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T11:03:57+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-sumitomo-ceo-says-profit-could-exceed-november-forecast"
+      "date": "2026-12-03T14:25:03+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path"
     },
     {
-      "title": "Razorpay Seeks Up to $290 Million From New Shares as Part of IPO",
+      "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T11:01:56+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/razorpay-seeks-up-to-290-million-from-new-shares-as-part-of-ipo"
+      "date": "2026-12-03T10:45:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish"
     },
     {
-      "title": "Nomura Sees End to Indian Equity Funds’ Record Inflow Streak",
+      "title": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-03T10:51:14+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/nomura-sees-end-to-indian-equity-funds-record-inflow-streak"
+      "date": "2026-12-03T09:03:39+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/japan-s-yen-defense-faces-scrutiny-as-intervention-bar-rises"
     },
     {
-      "title": "Investment Firms on Global Capital Allocation",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-03T10:46:03+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-03/investment-firms-on-global-capital-allocation-video"
-    },
-    {
-      "title": "Stocks Advance as AI Trade Revives, Bitcoin Falls: Markets Wrap",
+      "title": "Stocks Fall as Bitcoin Rout Spurs Flight From Risk: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-03T03:33:46+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates"
     },
     {
-      "title": "Senegal Creditor Group Meets With China, France as Co-Chairs",
+      "title": "Amazon Adds to Big Tech’s $486 Billion Fundraising Spree",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-02T23:15:15+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-02/senegal-creditor-group-convenes-with-china-france-as-co-chairs"
+      "date": "2026-12-03T02:29:22+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"
+    },
+    {
+      "title": "BlackRock, WTW Plan to Set Up Superfund in UK Pensions Push",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-03T02:28:31+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/blackrock-wtw-said-to-form-superfund-in-uk-pensions-push"
     }
   ],
   "log": {
