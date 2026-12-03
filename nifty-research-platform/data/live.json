@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-03T17:43:00.434024+05:30",
-  "generated_at_utc": "2026-12-03T12:13:00.434024+00:00",
+  "generated_at_ist": "2026-12-03T17:56:12.678536+05:30",
+  "generated_at_utc": "2026-12-03T12:26:12.678536+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-03",
@@ -1604,25 +1604,25 @@
   ],
   "news": [
     {
+      "title": "New Natural Gas Pipelines Will Become the Key Test for US Permitting Bill",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-03T17:53:28+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/new-natural-gas-pipelines-will-become-the-key-test-for-us-permitting-bill"
+    },
+    {
+      "title": "Hedge Funds Are Amplifying Wild Swings in Emerging Markets",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-03T17:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/hedge-funds-are-quietly-fueling-wild-swings-in-emerging-markets"
+    },
+    {
       "title": "European Power Tops €800 as Lack of Wind Draws on Gas Stockpiles",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-03T17:24:25+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-03/european-power-tops-800-as-lack-of-wind-draws-on-gas-stockpiles"
-    },
-    {
-      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-03T17:07:38+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video"
-    },
-    {
-      "title": "Hungary’s Euro Push Shrinks Bond Gap With Higher-Rated Czech",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-03T14:25:03+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/hungary-s-bonds-close-in-on-czech-as-investors-bet-on-euro-path"
     },
     {
       "title": "Turkish Stocks Are World’s Cheapest and Almost No One’s Bullish",
