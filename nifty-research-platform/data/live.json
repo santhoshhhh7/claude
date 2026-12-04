@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-04T12:13:07.136721+05:30",
-  "generated_at_utc": "2026-12-04T06:43:07.136721+00:00",
+  "generated_at_ist": "2026-12-04T19:20:17.607318+05:30",
+  "generated_at_utc": "2026-12-04T13:50:17.607318+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "market-hours",
+  "market_state": "closed",
   "latest_session_date": "2026-12-04",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25692.75,
-      "delta": 0.17,
+      "price": 25698.9,
+      "delta": 0.2,
       "session_date": "2026-12-04",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 25692.75
+          "close": 25698.9
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83855.18,
-      "delta": 0.59,
+      "price": 83796.94,
+      "delta": 0.52,
       "session_date": "2026-12-04",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 83855.18
+          "close": 83796.94
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63991.95,
-      "delta": 1.13,
+      "price": 64118.75,
+      "delta": 1.33,
       "session_date": "2026-12-04",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-04",
-          "close": 63991.95
+          "close": 64118.75
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 15.52,
-    "change": 0.21,
+    "value": 15.06,
+    "change": -0.25,
     "session_date": "2026-12-04",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-04",
-        "close": 15.52
+        "close": 15.06
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 251.19,
-    "range_2sigma": 502.38,
-    "lower_1sigma": 25441.56,
-    "upper_1sigma": 25943.94,
-    "lower_2sigma": 25190.37,
-    "upper_2sigma": 26195.13,
+    "range_1sigma": 243.8,
+    "range_2sigma": 487.61,
+    "lower_1sigma": 25455.1,
+    "upper_1sigma": 25942.7,
+    "lower_2sigma": 25211.29,
+    "upper_2sigma": 26186.51,
     "session_date": "2026-12-04",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25270 is above 50-day EMA 24549",
-      "Five-session return is +0.33%",
+      "20-day EMA 25271 is above 50-day EMA 24549",
+      "Five-session return is +0.36%",
       "RSI(14) is 62.0, showing positive momentum"
     ],
-    "ema20": 25270.47,
-    "ema50": 24548.62,
-    "return_5d_pct": 0.33,
-    "rsi14": 61.97,
+    "ema20": 25271.06,
+    "ema50": 24548.86,
+    "return_5d_pct": 0.36,
+    "rsi14": 62.05,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1605,60 +1605,73 @@
       "realized_move_pct": 0.173,
       "actual_direction": "up",
       "correct": null
+    },
+    {
+      "input_session_date": "2026-12-04",
+      "input_close": 25698.9,
+      "generated_at_ist": "2026-12-04T19:20:17.607318+05:30",
+      "lean": "up",
+      "reasons": [
+        "20-day EMA 25271 is above 50-day EMA 24549",
+        "Five-session return is +0.36%",
+        "RSI(14) is 62.0, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
+      "resolved": false
     }
   ],
   "news": [
     {
-      "title": "RBI Hikes Rate by 50 bps to 6%, Flags Global Risks",
+      "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T11:39:49+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/rbi-hikes-rate-by-50-bps-to-6-flags-global-risks-video"
+      "date": "2026-12-04T19:10:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
     },
     {
-      "title": "Helena Kennedy on UK’s Weinstein Moment",
+      "title": "Brookfield Nears Deal for Stake in Gulf Eyewear Retailer Eyewa",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T11:32:18+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/helena-kennedy-on-uk-s-weinstein-moment"
+      "date": "2026-12-04T18:44:27+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa"
     },
     {
-      "title": "Aggressive RBI Policy to Lift Rupee",
+      "title": "UK Stock Market Faces Threat as Listed Shares Shrink, Says Shore",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T11:13:16+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/aggressive-rbi-policy-to-lift-rupee-video"
+      "date": "2026-12-04T18:37:20+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore"
     },
     {
-      "title": "Indian Markets Weigh Surprise RBI Rate Hike, Firm Growth",
+      "title": "Colombia Woos Investors Then Proposes to Hit Them With 40% Tax",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T11:02:13+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/indian-markets-weigh-surprise-rbi-rate-hike-firm-growth-video"
+      "date": "2026-12-04T18:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax"
     },
     {
-      "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
+      "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T10:59:16+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/indonesia-s-prabowo-seeks-to-contain-deadly-unrest-in-papua"
+      "date": "2026-12-04T18:12:13+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video"
     },
     {
-      "title": "Korean Stocks Tumble From Cusp of Bull Market as AI Trade Sours",
+      "title": "Futures Slip on OpenAI Revenue Worries, Payrolls Estimates Miss",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T06:11:02+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+      "date": "2026-12-04T17:56:06+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
     },
     {
-      "title": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path",
+      "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T05:51:01+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path"
+      "date": "2026-12-04T13:41:02+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment"
     },
     {
-      "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap",
+      "title": "Stocks Pare Losses, Bonds Jump on Weak Jobs Data: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-04T03:55:57+05:30",
