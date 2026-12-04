@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-04T20:54:03.091299+05:30",
-  "generated_at_utc": "2026-12-04T15:24:03.091299+00:00",
+  "generated_at_ist": "2026-12-05T00:15:41.981383+05:30",
+  "generated_at_utc": "2026-12-04T18:45:41.981383+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-04",
+  "market_state": "weekend",
+  "latest_session_date": "2026-12-03",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25698.9,
-      "delta": 0.2,
-      "session_date": "2026-12-04",
+      "price": 25648.5,
+      "delta": -0.08,
+      "session_date": "2026-12-03",
       "series": [
+        {
+          "date": "2026-07-24",
+          "close": 23767.45
+        },
         {
           "date": "2026-07-27",
           "close": 23995.95
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-03",
           "close": 25648.5
-        },
-        {
-          "date": "2026-12-04",
-          "close": 25698.9
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83796.94,
-      "delta": 0.52,
-      "session_date": "2026-12-04",
+      "price": 83367.37,
+      "delta": -0.31,
+      "session_date": "2026-12-03",
       "series": [
+        {
+          "date": "2026-07-24",
+          "close": 76059.77
+        },
         {
           "date": "2026-07-27",
           "close": 76835.78
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-03",
           "close": 83367.37
-        },
-        {
-          "date": "2026-12-04",
-          "close": 83796.94
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64118.75,
-      "delta": 1.33,
-      "session_date": "2026-12-04",
+      "price": 63275.7,
+      "delta": -0.8,
+      "session_date": "2026-12-03",
       "series": [
+        {
+          "date": "2026-07-24",
+          "close": 56693.5
+        },
         {
           "date": "2026-07-27",
           "close": 57087.2
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-03",
           "close": 63275.7
-        },
-        {
-          "date": "2026-12-04",
-          "close": 64118.75
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 15.06,
-    "change": -0.25,
-    "session_date": "2026-12-04",
+    "value": 15.31,
+    "change": -0.79,
+    "session_date": "2026-12-03",
     "series": [
+      {
+        "date": "2026-07-24",
+        "close": 14.03
+      },
       {
         "date": "2026-07-27",
         "close": 12.66
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-03",
         "close": 15.31
-      },
-      {
-        "date": "2026-12-04",
-        "close": 15.06
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 243.8,
-    "range_2sigma": 487.61,
-    "lower_1sigma": 25455.1,
-    "upper_1sigma": 25942.7,
-    "lower_2sigma": 25211.29,
-    "upper_2sigma": 26186.51,
-    "session_date": "2026-12-04",
+    "range_1sigma": 247.36,
+    "range_2sigma": 494.73,
+    "lower_1sigma": 25401.14,
+    "upper_1sigma": 25895.86,
+    "lower_2sigma": 25153.77,
+    "upper_2sigma": 26143.23,
+    "session_date": "2026-12-03",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
-    "lean": "up",
-    "score": 3,
+    "lean": "neutral",
+    "score": 1,
     "reasons": [
-      "20-day EMA 25271 is above 50-day EMA 24549",
-      "Five-session return is +0.36%",
-      "RSI(14) is 62.0, showing positive momentum"
+      "20-day EMA 25226 is above 50-day EMA 24497",
+      "Five-session return is -0.91%",
+      "RSI(14) is 61.4, showing positive momentum"
     ],
-    "ema20": 25271.06,
-    "ema50": 24548.86,
-    "return_5d_pct": 0.36,
-    "rsi14": 62.05,
+    "ema20": 25225.99,
+    "ema50": 24497.29,
+    "return_5d_pct": -0.91,
+    "rsi14": 61.43,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1622,39 +1622,39 @@
   ],
   "news": [
     {
-      "title": "BlackRock's Rieder Says AI Debt Boom Creating Investor 'Nirvana'",
+      "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T20:49:48+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video"
+      "date": "2026-12-04T23:33:45+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
     },
     {
-      "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
+      "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T20:26:23+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video"
+      "date": "2026-12-04T23:19:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair"
     },
     {
-      "title": "HPS Gave Fintech ION Extensions on Over $2 Billion of Loans",
+      "title": "Lamborghini CEO: Why We’re Staying in Italy",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T18:45:27+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/hps-gave-fintech-firm-ion-extensions-on-over-2-billion-of-loans"
+      "date": "2026-12-04T23:16:24+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video"
     },
     {
-      "title": "US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss",
+      "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T17:56:06+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+      "date": "2026-12-04T23:00:54+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video"
     },
     {
-      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
+      "title": "Short Covering Makes Traders Wonder If Rebound Is Doomed to Fail",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T16:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland"
+      "date": "2026-12-04T19:10:11+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/short-covering-makes-traders-wonder-if-rebound-is-doomed-to-fail"
     },
     {
       "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
@@ -1664,18 +1664,18 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment"
     },
     {
-      "title": "R.R. Donnelley Pays $17 Million in SEC Case Over Brazil Unit",
+      "title": "Copper Retreats as AI Jitters, Weak US Jobs Data Hit Markets",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T06:06:44+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit"
+      "date": "2026-12-04T09:08:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/copper-falls-as-wider-market-selloff-ends-bright-start-to-month"
     },
     {
-      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T03:55:57+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-04T05:19:51+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand"
     }
   ],
   "log": {
