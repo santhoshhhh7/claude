@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-04T19:20:17.607318+05:30",
-  "generated_at_utc": "2026-12-04T13:50:17.607318+00:00",
+  "generated_at_ist": "2026-12-04T20:54:03.091299+05:30",
+  "generated_at_utc": "2026-12-04T15:24:03.091299+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-04",
@@ -1622,46 +1622,39 @@
   ],
   "news": [
     {
-      "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+      "title": "BlackRock's Rieder Says AI Debt Boom Creating Investor 'Nirvana'",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T19:10:04+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+      "date": "2026-12-04T20:49:48+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/blackrock-s-rieder-debt-boom-creating-investor-nirvana-video"
     },
     {
-      "title": "Brookfield Nears Deal for Stake in Gulf Eyewear Retailer Eyewa",
+      "title": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T18:44:27+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/brookfield-nears-deal-for-stake-in-gulf-eyewear-retailer-eyewa"
+      "date": "2026-12-04T20:26:23+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-report-puts-hold-on-fed-hikes-blackrock-s-rieder-video"
     },
     {
-      "title": "UK Stock Market Faces Threat as Listed Shares Shrink, Says Shore",
+      "title": "HPS Gave Fintech ION Extensions on Over $2 Billion of Loans",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-04T18:37:20+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-stock-market-faces-threat-as-listed-shares-shrink-says-shore"
+      "date": "2026-12-04T18:45:27+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/hps-gave-fintech-firm-ion-extensions-on-over-2-billion-of-loans"
     },
     {
-      "title": "Colombia Woos Investors Then Proposes to Hit Them With 40% Tax",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-04T18:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax"
-    },
-    {
-      "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-04T18:12:13+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video"
-    },
-    {
-      "title": "Futures Slip on OpenAI Revenue Worries, Payrolls Estimates Miss",
+      "title": "US Stocks Extend Tech-Driven Slide as Payrolls Estimates Miss",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-04T17:56:06+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report"
+    },
+    {
+      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-04T16:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland"
     },
     {
       "title": "FTSE 100 Hits Record as Defensive Market Extends Outperformance",
@@ -1671,7 +1664,14 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment"
     },
     {
-      "title": "Stocks Pare Losses, Bonds Jump on Weak Jobs Data: Markets Wrap",
+      "title": "R.R. Donnelley Pays $17 Million in SEC Case Over Brazil Unit",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-04T06:06:44+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit"
+    },
+    {
+      "title": "Stocks Tumble on Tech Worries, Weak Payrolls Data: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-04T03:55:57+05:30",
