@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-08T05:08:23.416306+05:30",
-  "generated_at_utc": "2026-12-07T23:38:23.416306+00:00",
+  "generated_at_ist": "2026-12-08T05:18:07.419153+05:30",
+  "generated_at_utc": "2026-12-07T23:48:07.419153+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "pre-market",
   "latest_session_date": "2026-12-04",
@@ -1640,6 +1640,13 @@
   ],
   "news": [
     {
+      "title": "Australia Sues China-Linked Rare Earth Firm Investors",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T05:05:22+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors"
+    },
+    {
       "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
       "category": "Global",
       "source": "Bloomberg",
@@ -1668,20 +1675,6 @@
       "link": "https://www.bloomberg.com/news/videos/2026-12-07/big-take-how-bad-was-the-jobs-report-really-video"
     },
     {
-      "title": "Trentmann: 23-Hour Trading May Expand Access, but CFOs Expect Most Trading to Stay in Core Hours",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T04:16:26+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-07/trentmann-cfos-expect-trading-to-stay-in-core-hours-video"
-    },
-    {
-      "title": "Vance Defends His Role in Huang Reinstatement",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T04:02:53+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video"
-    },
-    {
       "title": "Asian Stocks to Drop on Nvidia Woes, Oil Declines: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
@@ -1694,6 +1687,13 @@
       "source": "Bloomberg",
       "date": "2026-12-08T03:00:32+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
+    },
+    {
+      "title": "Lula’s Spending Curbs, Bank and Tech Taxes Disappoint Investors",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-07T20:52:39+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/lula-plans-tighter-spending-caps-as-brazil-debt-rises"
     }
   ],
   "log": {
