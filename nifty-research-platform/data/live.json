@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-07T19:46:25.557456+05:30",
-  "generated_at_utc": "2026-12-07T14:16:25.557456+00:00",
+  "generated_at_ist": "2026-12-07T20:08:10.865041+05:30",
+  "generated_at_utc": "2026-12-07T14:38:10.865041+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-07",
@@ -1640,6 +1640,13 @@
   ],
   "news": [
     {
+      "title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-07T19:50:26+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/saudi-wealth-fund-logistics-champion-to-invest-over-13-billion"
+    },
+    {
       "title": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure",
       "category": "Global",
       "source": "Bloomberg",
@@ -1654,13 +1661,6 @@
       "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows"
     },
     {
-      "title": "Glencore Raises Marketing Profit Goal as Traders Cash In",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-07T16:04:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/glencore-raises-marketing-profit-goal-again-as-traders-cash-in"
-    },
-    {
       "title": "EEX to Expand Trading Hours for Gas Derivatives in February",
       "category": "Global",
       "source": "Bloomberg",
@@ -1668,11 +1668,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-07/eex-to-expand-trading-hours-for-gas-derivatives-from-february"
     },
     {
-      "title": "China Copper Spread Flares Again in Warning of Tight Market",
+      "title": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T10:14:31+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market"
+      "date": "2026-12-07T12:15:03+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 7",
@@ -1689,7 +1689,7 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
     },
     {
-      "title": "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap",
+      "title": "Stocks Drop as Pressure on Nvidia Keeps Mounting: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-07T03:42:43+05:30",
