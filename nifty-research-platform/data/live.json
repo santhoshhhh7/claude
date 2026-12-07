@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-07T20:08:10.865041+05:30",
-  "generated_at_utc": "2026-12-07T14:38:10.865041+00:00",
+  "generated_at_ist": "2026-12-08T05:08:23.416306+05:30",
+  "generated_at_utc": "2026-12-07T23:38:23.416306+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-07",
+  "market_state": "pre-market",
+  "latest_session_date": "2026-12-04",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25921.2,
-      "delta": 0.87,
-      "session_date": "2026-12-07",
+      "price": 25698.9,
+      "delta": 0.2,
+      "session_date": "2026-12-04",
       "series": [
+        {
+          "date": "2026-07-27",
+          "close": 23995.95
+        },
         {
           "date": "2026-07-28",
           "close": 23985.35
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-04",
           "close": 25698.9
-        },
-        {
-          "date": "2026-12-07",
-          "close": 25921.2
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84199.85,
-      "delta": 0.48,
-      "session_date": "2026-12-07",
+      "price": 83796.94,
+      "delta": 0.52,
+      "session_date": "2026-12-04",
       "series": [
+        {
+          "date": "2026-07-27",
+          "close": 76835.78
+        },
         {
           "date": "2026-07-28",
           "close": 76765.92
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-04",
           "close": 83796.94
-        },
-        {
-          "date": "2026-12-07",
-          "close": 84199.85
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64265.6,
-      "delta": 0.23,
-      "session_date": "2026-12-07",
+      "price": 64118.75,
+      "delta": 1.33,
+      "session_date": "2026-12-04",
       "series": [
+        {
+          "date": "2026-07-27",
+          "close": 57087.2
+        },
         {
           "date": "2026-07-28",
           "close": 56755.6
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-04",
           "close": 64118.75
-        },
-        {
-          "date": "2026-12-07",
-          "close": 64265.6
         }
       ],
       "source": "Yahoo Finance",
@@ -1122,9 +1122,13 @@
   },
   "vix": {
     "value": 15.06,
-    "change": 0.0,
-    "session_date": "2026-12-07",
+    "change": -0.25,
+    "session_date": "2026-12-04",
     "series": [
+      {
+        "date": "2026-07-27",
+        "close": 12.66
+      },
       {
         "date": "2026-07-28",
         "close": 12.56
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-04",
         "close": 15.06
-      },
-      {
-        "date": "2026-12-07",
-        "close": 15.06
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 245.91,
-    "range_2sigma": 491.82,
-    "lower_1sigma": 25675.29,
-    "upper_1sigma": 26167.11,
-    "lower_2sigma": 25429.38,
-    "upper_2sigma": 26413.02,
-    "session_date": "2026-12-07",
+    "range_1sigma": 243.8,
+    "range_2sigma": 487.61,
+    "lower_1sigma": 25455.1,
+    "upper_1sigma": 25942.7,
+    "lower_2sigma": 25211.29,
+    "upper_2sigma": 26186.51,
+    "session_date": "2026-12-04",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
-    "lean": "neutral",
-    "score": 1,
+    "lean": "up",
+    "score": 3,
     "reasons": [
-      "20-day EMA 25333 is above 50-day EMA 24607",
-      "Five-session return is -0.88%",
-      "RSI(14) is 64.8, showing positive momentum"
+      "20-day EMA 25271 is above 50-day EMA 24549",
+      "Five-session return is +0.36%",
+      "RSI(14) is 62.0, showing positive momentum"
     ],
-    "ema20": 25333.0,
-    "ema50": 24606.72,
-    "return_5d_pct": -0.88,
-    "rsi14": 64.79,
+    "ema20": 25271.06,
+    "ema50": 24548.86,
+    "return_5d_pct": 0.36,
+    "rsi14": 62.05,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1640,60 +1640,60 @@
   ],
   "news": [
     {
-      "title": "Saudi Wealth Fund Logistics Champion to Invest Over $13 Billion",
+      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T19:50:26+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/saudi-wealth-fund-logistics-champion-to-invest-over-13-billion"
+      "date": "2026-12-08T05:00:12+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path"
     },
     {
-      "title": "Iran-Linked Gas Tankers Struck as US Steps Up Blockade Pressure",
+      "title": "Latest Oil Market News and Analysis for Dec. 8",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T18:27:30+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/iran-linked-gas-tankers-struck-as-us-steps-up-blockade-pressure"
+      "date": "2026-12-08T04:33:28+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8"
     },
     {
-      "title": "Iranian Attacks on Ship-Transfer Hub Fujairah Are a New Hurdle for Oil Flows",
+      "title": "Ecuador Traces Drugs to Containers of President's Family's Company",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T18:16:57+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-07/iranian-attacks-on-ship-transfer-hub-fujairah-are-a-new-hurdle-for-oil-flows"
+      "date": "2026-12-08T04:31:05+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company"
     },
     {
-      "title": "EEX to Expand Trading Hours for Gas Derivatives in February",
+      "title": "Big Take: How Bad Was the Jobs Report, Really?",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T15:52:31+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/eex-to-expand-trading-hours-for-gas-derivatives-from-february"
+      "date": "2026-12-08T04:17:33+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-07/big-take-how-bad-was-the-jobs-report-really-video"
     },
     {
-      "title": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
+      "title": "Trentmann: 23-Hour Trading May Expand Access, but CFOs Expect Most Trading to Stay in Core Hours",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T12:15:03+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian"
+      "date": "2026-12-08T04:16:26+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-07/trentmann-cfos-expect-trading-to-stay-in-core-hours-video"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 7",
+      "title": "Vance Defends His Role in Huang Reinstatement",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T04:33:02+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7"
+      "date": "2026-12-08T04:02:53+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video"
     },
     {
-      "title": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+      "title": "Asian Stocks to Drop on Nvidia Woes, Oil Declines: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T04:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
+      "date": "2026-12-08T03:36:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap"
     },
     {
-      "title": "Stocks Drop as Pressure on Nvidia Keeps Mounting: Markets Wrap",
+      "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-07T03:42:43+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
+      "date": "2026-12-08T03:00:32+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
     }
   ],
   "log": {
