@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-08T20:26:46.609933+05:30",
-  "generated_at_utc": "2026-12-08T14:56:46.609933+00:00",
+  "generated_at_ist": "2026-12-08T20:38:35.732978+05:30",
+  "generated_at_utc": "2026-12-08T15:08:35.732978+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-08",
@@ -1658,6 +1658,20 @@
   ],
   "news": [
     {
+      "title": "Dollar Tree Evolves at 40",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T20:34:58+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video"
+    },
+    {
+      "title": "GFL Environmental’s Dovigi Faces Questioning Under Oath in Secure Probe",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T20:24:18+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe"
+    },
+    {
       "title": "Russia's Oil Exports Rebound With Pacific ESPO Flows Fully Restored",
       "category": "Global",
       "source": "Bloomberg",
@@ -1665,18 +1679,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-08/russia-s-oil-exports-rebound-with-pacific-espo-flows-fully-restored"
     },
     {
-      "title": "AI Boom to Fuel $1.9 Trillion in Debt Through 2029, KBRA Says",
+      "title": "Retail Crowd Sold Stocks at Fastest Pace Since 2017 in November",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T19:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/ai-boom-to-fuel-1-9-trillion-in-debt-through-2029-kbra-says"
-    },
-    {
-      "title": "Saudi Arabia to Resume Oil Loadings From Mediterranean in Days",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T19:29:07+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/saudi-arabia-to-resume-oil-loadings-from-mediterranean-in-days"
+      "date": "2026-12-08T18:59:18+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017"
     },
     {
       "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
@@ -1684,6 +1691,13 @@
       "source": "Bloomberg",
       "date": "2026-12-08T18:27:29+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
+    },
+    {
+      "title": "Junk Bond Investors Call It a Year After Bruising Losses",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T17:04:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses"
     },
     {
       "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
@@ -1698,20 +1712,6 @@
       "source": "Bloomberg",
       "date": "2026-12-08T15:01:46+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-08/gqg-dumps-most-of-its-adani-power-shares-in-1-35-billion-india-sale"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 8",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T04:33:28+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8"
-    },
-    {
-      "title": "Stocks Rise as Nvidia Bounces After Four-Day Slump: Markets Wrap",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T03:36:56+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap"
     }
   ],
   "log": {
