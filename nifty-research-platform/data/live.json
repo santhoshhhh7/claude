@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-08T20:38:35.732978+05:30",
-  "generated_at_utc": "2026-12-08T15:08:35.732978+00:00",
+  "generated_at_ist": "2026-12-09T03:17:21.345718+05:30",
+  "generated_at_utc": "2026-12-08T21:47:21.345718+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-08",
+  "market_state": "pre-market",
+  "latest_session_date": "2026-12-07",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25935.35,
-      "delta": 0.05,
-      "session_date": "2026-12-08",
+      "price": 25921.2,
+      "delta": 0.87,
+      "session_date": "2026-12-07",
       "series": [
+        {
+          "date": "2026-07-28",
+          "close": 23985.35
+        },
         {
           "date": "2026-07-29",
           "close": 24250.2
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-07",
           "close": 25921.2
-        },
-        {
-          "date": "2026-12-08",
-          "close": 25935.35
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84539.02,
-      "delta": 0.07,
-      "session_date": "2026-12-08",
+      "price": 84478.13,
+      "delta": 0.81,
+      "session_date": "2026-12-07",
       "series": [
+        {
+          "date": "2026-07-28",
+          "close": 76765.92
+        },
         {
           "date": "2026-07-29",
           "close": 77654.6
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-07",
           "close": 84478.13
-        },
-        {
-          "date": "2026-12-08",
-          "close": 84539.02
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64155.65,
-      "delta": -0.17,
-      "session_date": "2026-12-08",
+      "price": 64265.6,
+      "delta": 0.23,
+      "session_date": "2026-12-07",
       "series": [
+        {
+          "date": "2026-07-28",
+          "close": 56755.6
+        },
         {
           "date": "2026-07-29",
           "close": 57205.9
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-07",
           "close": 64265.6
-        },
-        {
-          "date": "2026-12-08",
-          "close": 64155.65
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 14.43,
-    "change": -0.53,
-    "session_date": "2026-12-08",
+    "value": 14.96,
+    "change": -0.1,
+    "session_date": "2026-12-07",
     "series": [
+      {
+        "date": "2026-07-28",
+        "close": 12.56
+      },
       {
         "date": "2026-07-29",
         "close": 12.01
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-07",
         "close": 14.96
-      },
-      {
-        "date": "2026-12-08",
-        "close": 14.43
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 235.75,
-    "range_2sigma": 471.51,
-    "lower_1sigma": 25699.6,
-    "upper_1sigma": 26171.1,
-    "lower_2sigma": 25463.84,
-    "upper_2sigma": 26406.86,
-    "session_date": "2026-12-08",
+    "range_1sigma": 244.28,
+    "range_2sigma": 488.56,
+    "lower_1sigma": 25676.92,
+    "upper_1sigma": 26165.48,
+    "lower_2sigma": 25432.64,
+    "upper_2sigma": 26409.76,
+    "session_date": "2026-12-07",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
-    "lean": "up",
-    "score": 3,
+    "lean": "neutral",
+    "score": 1,
     "reasons": [
-      "20-day EMA 25390 is above 50-day EMA 24664",
-      "Five-session return is +0.16%",
-      "RSI(14) is 65.0, showing positive momentum"
+      "20-day EMA 25333 is above 50-day EMA 24607",
+      "Five-session return is -0.88%",
+      "RSI(14) is 64.8, showing positive momentum"
     ],
-    "ema20": 25390.39,
-    "ema50": 24664.12,
-    "return_5d_pct": 0.16,
-    "rsi14": 64.95,
+    "ema20": 25333.0,
+    "ema50": 24606.72,
+    "return_5d_pct": -0.88,
+    "rsi14": 64.79,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1658,60 +1658,60 @@
   ],
   "news": [
     {
-      "title": "Dollar Tree Evolves at 40",
+      "title": "Lululemon Trims Outlook, Turnaround May Take More Time",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T20:34:58+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video"
+      "date": "2026-12-09T03:03:44+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video"
     },
     {
-      "title": "GFL Environmental’s Dovigi Faces Questioning Under Oath in Secure Probe",
+      "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T20:24:18+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe"
+      "date": "2026-12-09T02:56:06+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback"
     },
     {
-      "title": "Russia's Oil Exports Rebound With Pacific ESPO Flows Fully Restored",
+      "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T20:13:19+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/russia-s-oil-exports-rebound-with-pacific-espo-flows-fully-restored"
+      "date": "2026-12-09T02:53:34+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight"
     },
     {
-      "title": "Retail Crowd Sold Stocks at Fastest Pace Since 2017 in November",
+      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T18:59:18+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017"
+      "date": "2026-12-09T01:31:42+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows"
     },
     {
-      "title": "US Stocks Rise as Nvidia Gains After Four Days of Declines",
+      "title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T21:58:05+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992"
+    },
+    {
+      "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-08T19:27:30+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints"
+    },
+    {
+      "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-08T18:27:29+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
     },
     {
-      "title": "Junk Bond Investors Call It a Year After Bruising Losses",
+      "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T17:04:09+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses"
-    },
-    {
-      "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T16:22:03+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks"
-    },
-    {
-      "title": "GQG Dumps Most of Its Adani Power Shares in $1.35 Billion India Sale",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-08T15:01:46+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/gqg-dumps-most-of-its-adani-power-shares-in-1-35-billion-india-sale"
+      "date": "2026-12-08T03:36:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap"
     }
   ],
   "log": {
