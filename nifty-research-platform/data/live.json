@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-09T22:55:09.662679+05:30",
-  "generated_at_utc": "2026-12-09T17:25:09.662679+00:00",
+  "generated_at_ist": "2026-12-09T23:06:36.310221+05:30",
+  "generated_at_utc": "2026-12-09T17:36:36.310221+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-09",
@@ -1676,6 +1676,13 @@
   ],
   "news": [
     {
+      "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-09T22:57:19+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/tax-loophole-at-center-of-us-etf-industry-to-cost-240-billion"
+    },
+    {
       "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
       "category": "Global",
       "source": "Bloomberg",
@@ -1697,13 +1704,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers"
     },
     {
-      "title": "Women's Sports Investors on Growth and Returns",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-09T22:32:02+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-investors-on-growth-and-returns-video"
-    },
-    {
       "title": "UBS Calls for FX Capital Rules Solutions Amid Market Calm",
       "category": "Global",
       "source": "Bloomberg",
@@ -1718,7 +1718,7 @@
       "link": "https://www.bloomberg.com/news/videos/2026-12-09/credit-metrics-are-being-turned-upside-down-puri-says-video"
     },
     {
-      "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
+      "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-09T03:38:46+05:30",
