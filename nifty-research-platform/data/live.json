@@ -1,26 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-09T03:25:35.397689+05:30",
-  "generated_at_utc": "2026-12-08T21:55:35.397689+00:00",
+  "generated_at_ist": "2026-12-09T22:55:09.662679+05:30",
+  "generated_at_utc": "2026-12-09T17:25:09.662679+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "pre-market",
-  "latest_session_date": "2026-12-07",
+  "market_state": "closed",
+  "latest_session_date": "2026-12-09",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25921.2,
-      "delta": 0.87,
-      "session_date": "2026-12-07",
+      "price": 25963.35,
+      "delta": 0.11,
+      "session_date": "2026-12-09",
       "series": [
-        {
-          "date": "2026-07-28",
-          "close": 23985.35
-        },
-        {
-          "date": "2026-07-29",
-          "close": 24250.2
-        },
         {
           "date": "2026-07-30",
           "close": 24317.15
@@ -372,6 +364,14 @@
         {
           "date": "2026-12-07",
           "close": 25921.2
+        },
+        {
+          "date": "2026-12-08",
+          "close": 25935.35
+        },
+        {
+          "date": "2026-12-09",
+          "close": 25963.35
         }
       ],
       "source": "Yahoo Finance",
@@ -380,18 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84478.13,
-      "delta": 0.81,
-      "session_date": "2026-12-07",
+      "price": 84492.79,
+      "delta": 0.1,
+      "session_date": "2026-12-09",
       "series": [
-        {
-          "date": "2026-07-28",
-          "close": 76765.92
-        },
-        {
-          "date": "2026-07-29",
-          "close": 77654.6
-        },
         {
           "date": "2026-07-30",
           "close": 77928.15
@@ -743,6 +735,14 @@
         {
           "date": "2026-12-07",
           "close": 84478.13
+        },
+        {
+          "date": "2026-12-08",
+          "close": 84406.94
+        },
+        {
+          "date": "2026-12-09",
+          "close": 84492.79
         }
       ],
       "source": "Yahoo Finance",
@@ -751,18 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64265.6,
-      "delta": 0.23,
-      "session_date": "2026-12-07",
+      "price": 64295.95,
+      "delta": 0.22,
+      "session_date": "2026-12-09",
       "series": [
-        {
-          "date": "2026-07-28",
-          "close": 56755.6
-        },
-        {
-          "date": "2026-07-29",
-          "close": 57205.9
-        },
         {
           "date": "2026-07-30",
           "close": 57147.5
@@ -1114,6 +1106,14 @@
         {
           "date": "2026-12-07",
           "close": 64265.6
+        },
+        {
+          "date": "2026-12-08",
+          "close": 64155.65
+        },
+        {
+          "date": "2026-12-09",
+          "close": 64295.95
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,18 +1121,10 @@
     }
   },
   "vix": {
-    "value": 14.96,
-    "change": -0.1,
-    "session_date": "2026-12-07",
+    "value": 14.43,
+    "change": 0.0,
+    "session_date": "2026-12-09",
     "series": [
-      {
-        "date": "2026-07-28",
-        "close": 12.56
-      },
-      {
-        "date": "2026-07-29",
-        "close": 12.01
-      },
       {
         "date": "2026-07-30",
         "close": 12.16
@@ -1484,6 +1476,14 @@
       {
         "date": "2026-12-07",
         "close": 14.96
+      },
+      {
+        "date": "2026-12-08",
+        "close": 14.43
+      },
+      {
+        "date": "2026-12-09",
+        "close": 14.43
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 244.28,
-    "range_2sigma": 488.56,
-    "lower_1sigma": 25676.92,
-    "upper_1sigma": 26165.48,
-    "lower_2sigma": 25432.64,
-    "upper_2sigma": 26409.76,
-    "session_date": "2026-12-07",
+    "range_1sigma": 236.01,
+    "range_2sigma": 472.02,
+    "lower_1sigma": 25727.34,
+    "upper_1sigma": 26199.36,
+    "lower_2sigma": 25491.33,
+    "upper_2sigma": 26435.37,
+    "session_date": "2026-12-09",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
-    "lean": "neutral",
-    "score": 1,
+    "lean": "up",
+    "score": 3,
     "reasons": [
-      "20-day EMA 25333 is above 50-day EMA 24607",
-      "Five-session return is -0.88%",
-      "RSI(14) is 64.8, showing positive momentum"
+      "20-day EMA 25445 is above 50-day EMA 24718",
+      "Five-session return is +1.14%",
+      "RSI(14) is 65.3, showing positive momentum"
     ],
-    "ema20": 25333.0,
-    "ema50": 24606.72,
-    "return_5d_pct": -0.88,
-    "rsi14": 64.79,
+    "ema20": 25444.97,
+    "ema50": 24717.91,
+    "return_5d_pct": 1.14,
+    "rsi14": 65.31,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1653,65 +1653,83 @@
         "RSI(14) is 65.0, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-09",
+      "outcome_close": 25963.35,
+      "realized_move_pct": 0.108,
+      "actual_direction": "up",
+      "correct": true
+    },
+    {
+      "input_session_date": "2026-12-09",
+      "input_close": 25963.35,
+      "generated_at_ist": "2026-12-09T22:55:09.662679+05:30",
+      "lean": "up",
+      "reasons": [
+        "20-day EMA 25445 is above 50-day EMA 24718",
+        "Five-session return is +1.14%",
+        "RSI(14) is 65.3, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Lululemon Trims Outlook, Turnaround May Take More Time",
+      "title": "Fed Expected to Raise Rates, Signal 2027 Hikes",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-09T03:03:44+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-08/lululemon-trims-outlook-turnaround-may-take-more-time-video"
+      "date": "2026-12-09T22:50:09+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-09/fed-expected-to-raise-rates-signal-2027-hikes-video"
     },
     {
-      "title": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback",
+      "title": "QRT Stops Payouts on External Stock Tips as Strategy Disappoints",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-09T02:56:06+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback"
+      "date": "2026-12-09T22:37:03+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/qrt-stops-payouts-on-external-stock-tips-as-strategy-disappoints"
     },
     {
-      "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+      "title": "Apollo’s Rowan Sees the Collapse of a ‘Whole Wave’ of Insurers",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-09T02:53:34+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight"
+      "date": "2026-12-09T22:34:11+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/apollo-s-rowan-sees-the-collapse-of-a-whole-wave-of-insurers"
     },
     {
-      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
+      "title": "Women's Sports Investors on Growth and Returns",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-09T01:31:42+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows"
+      "date": "2026-12-09T22:32:02+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-investors-on-growth-and-returns-video"
     },
     {
-      "title": "Canadian Dollar Eyes Longest Quarterly Losing Run Since 1992",
+      "title": "UBS Calls for FX Capital Rules Solutions Amid Market Calm",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T21:58:05+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/canadian-dollar-set-for-longest-quarterly-loss-streak-since-1992"
+      "date": "2026-12-09T20:16:24+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules"
     },
     {
-      "title": "Brazilian Assets Slump on Doubts Lula Plan Can Curb Budget Woes",
+      "title": "Credit Metrics Are Being Turned 'Upside Down,' Puri Says",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T19:27:30+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/brazilian-assets-slump-as-lula-s-fiscal-plan-disappoints"
+      "date": "2026-12-09T18:17:25+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-09/credit-metrics-are-being-turned-upside-down-puri-says-video"
     },
     {
-      "title": "US Stocks Gain as Investors Await Nvidia Filing, Fed Decision",
+      "title": "Stocks Drift Before Fed Decision as Nvidia Climbs: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T18:27:29+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
+      "date": "2026-12-09T03:38:46+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
     },
     {
-      "title": "Stocks Stage Cautious Comeback as Nvidia Whipsaws: Markets Wrap",
+      "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-08T03:36:56+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap"
+      "date": "2026-12-05T03:48:13+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video"
     }
   ],
   "log": {
