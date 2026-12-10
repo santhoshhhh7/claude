@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-11T00:28:10.306732+05:30",
-  "generated_at_utc": "2026-12-10T18:58:10.306732+00:00",
+  "generated_at_ist": "2026-12-11T00:41:53.409677+05:30",
+  "generated_at_utc": "2026-12-10T19:11:53.409677+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "pre-market",
   "latest_session_date": "2026-12-09",
@@ -1676,6 +1676,27 @@
   ],
   "news": [
     {
+      "title": "Nvidia's Huang Returns to Capitol Hill for Closed Hearing",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T00:41:55+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-back-on-capitol-hill-for-closed-hearing-video"
+    },
+    {
+      "title": "Fleming Sees AI Cycle Continuing",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T00:33:59+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/fleming-sees-ai-cycle-continuing-video"
+    },
+    {
+      "title": "Wall Street WhatsApp Retention Rules to Get SEC Overhaul",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T00:27:48+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul"
+    },
+    {
       "title": "Energy Infrastructure’s $100 Trillion Opportunity",
       "category": "Global",
       "source": "Bloomberg",
@@ -1683,39 +1704,18 @@
       "link": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video"
     },
     {
-      "title": "Dollar Surges to 20-Month High as CPI Cements Rate-Hike Bets",
+      "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-10T21:06:41+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/dollar-rallies-to-20-month-high-as-cpi-cements-rate-hike-bets"
+      "date": "2026-12-11T00:17:45+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com"
     },
     {
-      "title": "Repsol, Reliance, ONGC Close to Signing Venezuela Oil Deal",
+      "title": "Nvidia Set to Erase $952 Billion Jump From Huang’s Return as CEO",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-10T19:53:22+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal"
-    },
-    {
-      "title": "Treasuries Erase Post-CPI Losses as Fed Outlook Hits Stocks",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-10T19:14:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/treasuries-slip-as-cpi-data-backs-the-case-for-more-fed-hikes"
-    },
-    {
-      "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-10T18:00:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/bausch-health-is-said-to-make-hostile-vanda-bid-at-64-premium"
-    },
-    {
-      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-10T13:36:57+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment"
+      "date": "2026-12-11T00:17:43+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
     },
     {
       "title": "Soybeans Briefly Rise as Trump Says China Will ‘Buy a Lot More’",
