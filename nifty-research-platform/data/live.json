@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-11T08:52:18.104959+05:30",
-  "generated_at_utc": "2026-12-11T03:22:18.104959+00:00",
+  "generated_at_ist": "2026-12-12T01:40:06.319374+05:30",
+  "generated_at_utc": "2026-12-11T20:10:06.319374+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "pre-market",
+  "market_state": "weekend",
   "latest_session_date": "2026-12-10",
   "indices": {
     "nifty50": {
@@ -1694,60 +1694,60 @@
   ],
   "news": [
     {
-      "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+      "title": "Fed’s Waller Says He Read Trump’s Email, Deleted It",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T08:24:55+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+      "date": "2026-12-12T01:05:49+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-s-waller-says-he-read-trump-s-email-deleted-it"
     },
     {
-      "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+      "title": "Nissan to Invest $1.4 Billion in US Plants",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T08:15:24+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength"
+      "date": "2026-12-12T00:55:04+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video"
     },
     {
-      "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+      "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T08:01:20+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say"
+      "date": "2026-12-12T00:36:58+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says"
     },
     {
-      "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
+      "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T08:00:52+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/india-mutual-fund-investors-turn-to-gold-amid-november-stock-rally"
+      "date": "2026-12-12T00:19:06+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates"
     },
     {
-      "title": "Texas Buys $500 Million of Gold Bars With Rainy Day Fund",
+      "title": "Executive Dialogue: Financing China’s Transition",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T07:41:32+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund"
+      "date": "2026-12-11T23:50:47+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video"
     },
     {
-      "title": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
+      "title": "Le Pen Drops Premier Ouster Threat, Eases French Budget Path",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T21:21:31+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/french-premier-counts-on-le-pen-not-ousting-him-over-budget-move"
+    },
+    {
+      "title": "US Stocks Rally After Thursday’s Rout as Oil Falls, Tech Gains",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T14:41:18+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
+    },
+    {
+      "title": "Nasdaq 100 Leads Gains as Oil Tumble Lifts Bonds: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-11T03:52:23+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
-    },
-    {
-      "title": "Abu Dhabi Fund Set for Windfall on IPO of Huawei’s $12 Billion AI Server Spinoff",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-10T16:24:27+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff"
-    },
-    {
-      "title": "AI Shifts China’s Economic Calculus With Focus on Job Risks",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-10T15:49:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit"
     }
   ],
   "log": {
