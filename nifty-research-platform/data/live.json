@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-11T08:35:22.647207+05:30",
-  "generated_at_utc": "2026-12-11T03:05:22.647207+00:00",
+  "generated_at_ist": "2026-12-11T08:52:18.104959+05:30",
+  "generated_at_utc": "2026-12-11T03:22:18.104959+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "pre-market",
   "latest_session_date": "2026-12-10",
@@ -1694,6 +1694,27 @@
   ],
   "news": [
     {
+      "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T08:24:55+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+    },
+    {
+      "title": "Yen Intervention Seen as Less Effective Amid Dollar Strength",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T08:15:24+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength"
+    },
+    {
+      "title": "China’s Bond Rally Set to Extend After Key Meeting, Analysts Say",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-11T08:01:20+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/china-s-bond-rally-set-to-extend-after-key-meeting-analysts-say"
+    },
+    {
       "title": "India Mutual Fund Investors Turn to Gold Amid November Stock Rally",
       "category": "Global",
       "source": "Bloomberg",
@@ -1708,34 +1729,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund"
     },
     {
-      "title": "Australia Lowers Bond Issuance Plan as Yields Remain Elevated",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-11T07:24:44+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-lowers-bond-issuance-plan-as-yields-remain-elevated"
-    },
-    {
-      "title": "Australia’s Bonds Extend Rally as Stock Slump Spurs Haven Demand",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-11T06:33:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/australia-s-bonds-extend-rally-as-stock-slump-spurs-haven-demand"
-    },
-    {
-      "title": "Japan Stocks Sink as Higher Rate Prospects Hit AI Shares",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-11T05:46:44+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 11",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-11T04:34:47+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11"
-    },
-    {
       "title": "AI Selloff Drags Asian Stocks Lower, Bonds Climb: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
@@ -1748,6 +1741,13 @@
       "source": "Bloomberg",
       "date": "2026-12-10T16:24:27+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-10/abu-dhabi-fund-set-for-windfall-on-ipo-of-huawei-s-12-billion-ai-server-spinoff"
+    },
+    {
+      "title": "AI Shifts China’s Economic Calculus With Focus on Job Risks",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-10T15:49:38+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit"
     }
   ],
   "log": {
