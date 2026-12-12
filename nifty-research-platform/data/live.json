@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-12T01:56:16.995293+05:30",
-  "generated_at_utc": "2026-12-11T20:26:16.995293+00:00",
+  "generated_at_ist": "2026-12-12T08:33:03.481722+05:30",
+  "generated_at_utc": "2026-12-12T03:03:03.481722+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "weekend",
-  "latest_session_date": "2026-12-10",
+  "latest_session_date": "2026-12-11",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25719.45,
-      "delta": -0.94,
-      "session_date": "2026-12-10",
+      "price": 25921.8,
+      "delta": 0.79,
+      "session_date": "2026-12-11",
       "series": [
-        {
-          "date": "2026-07-31",
-          "close": 24383.6
-        },
         {
           "date": "2026-08-03",
           "close": 24774.3
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-10",
           "close": 25719.45
+        },
+        {
+          "date": "2026-12-11",
+          "close": 25921.8
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83839.77,
-      "delta": -0.8,
-      "session_date": "2026-12-10",
+      "price": 84605.19,
+      "delta": 0.91,
+      "session_date": "2026-12-11",
       "series": [
-        {
-          "date": "2026-07-31",
-          "close": 78094.64
-        },
         {
           "date": "2026-08-03",
           "close": 78639.03
@@ -743,6 +739,10 @@
         {
           "date": "2026-12-10",
           "close": 83839.77
+        },
+        {
+          "date": "2026-12-11",
+          "close": 84605.19
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63869.55,
-      "delta": -0.66,
-      "session_date": "2026-12-10",
+      "price": 64552.9,
+      "delta": 1.07,
+      "session_date": "2026-12-11",
       "series": [
-        {
-          "date": "2026-07-31",
-          "close": 57264.85
-        },
         {
           "date": "2026-08-03",
           "close": 58247.95
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-12-10",
           "close": 63869.55
+        },
+        {
+          "date": "2026-12-11",
+          "close": 64552.9
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 14.52,
-    "change": 0.07,
-    "session_date": "2026-12-10",
+    "value": 14.85,
+    "change": 0.33,
+    "session_date": "2026-12-11",
     "series": [
-      {
-        "date": "2026-07-31",
-        "close": 11.76
-      },
       {
         "date": "2026-08-03",
         "close": 11.93
@@ -1484,6 +1480,10 @@
       {
         "date": "2026-12-10",
         "close": 14.52
+      },
+      {
+        "date": "2026-12-11",
+        "close": 14.85
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 235.25,
-    "range_2sigma": 470.5,
-    "lower_1sigma": 25484.2,
-    "upper_1sigma": 25954.7,
-    "lower_2sigma": 25248.95,
-    "upper_2sigma": 26189.95,
-    "session_date": "2026-12-10",
+    "range_1sigma": 242.49,
+    "range_2sigma": 484.98,
+    "lower_1sigma": 25679.31,
+    "upper_1sigma": 26164.29,
+    "lower_2sigma": 25436.82,
+    "upper_2sigma": 26406.78,
+    "session_date": "2026-12-11",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25471 is above 50-day EMA 24760",
-      "Five-session return is +0.28%",
-      "RSI(14) is 59.5, showing positive momentum"
+      "20-day EMA 25514 is above 50-day EMA 24807",
+      "Five-session return is +0.87%",
+      "RSI(14) is 62.5, showing positive momentum"
     ],
-    "ema20": 25471.13,
-    "ema50": 24760.09,
-    "return_5d_pct": 0.28,
-    "rsi14": 59.5,
+    "ema20": 25514.06,
+    "ema50": 24806.58,
+    "return_5d_pct": 0.87,
+    "rsi14": 62.46,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1689,65 +1689,83 @@
         "RSI(14) is 59.5, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-11",
+      "outcome_close": 25921.8,
+      "realized_move_pct": 0.787,
+      "actual_direction": "up",
+      "correct": true
+    },
+    {
+      "input_session_date": "2026-12-11",
+      "input_close": 25921.8,
+      "generated_at_ist": "2026-12-12T08:33:03.481722+05:30",
+      "lean": "up",
+      "reasons": [
+        "20-day EMA 25514 is above 50-day EMA 24807",
+        "Five-session return is +0.87%",
+        "RSI(14) is 62.5, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Fed Starts Reserve Management Buying for First Time Since August",
+      "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T01:49:12+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august"
+      "date": "2026-12-12T06:51:50+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances"
     },
     {
-      "title": "Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies",
+      "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T00:55:34+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/jim-chanos-says-he-s-short-a-lot-of-private-equity-companies"
+      "date": "2026-12-12T06:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"
     },
     {
-      "title": "Nissan to Invest $1.4 Billion in US Plants",
+      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T00:55:04+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/nissan-to-invest-1-4-billion-in-us-plants-video"
+      "date": "2026-12-12T06:18:35+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases"
     },
     {
-      "title": "US Wants More Oil Tankers Through Hormuz, Chris Wright Says",
+      "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T00:36:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/us-wants-more-oil-tankers-going-through-hormuz-energy-boss-says"
+      "date": "2026-12-12T05:42:49+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"
     },
     {
-      "title": "Revlon Wraps Up $1.5 Billion Loan at One of Year’s Highest Rates",
+      "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T00:19:06+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/revlon-wraps-up-1-5-billion-loan-at-one-of-year-s-highest-rates"
+      "date": "2026-12-12T05:06:40+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
     },
     {
-      "title": "Global Bond Rally Rolls on With Help From Oil Price Slump",
+      "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T11:59:47+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids"
+      "date": "2026-12-12T03:54:33+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 11",
+      "title": "Inside Nike’s Basketball Strategy With Karie Conner",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T04:34:47+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11"
+      "date": "2026-12-12T03:42:24+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video"
     },
     {
-      "title": "Tech Stocks Drive Wall Street’s Cautious Rebound: Markets Wrap",
+      "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-11T03:52:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-12T03:28:25+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting"
     }
   ],
   "log": {
