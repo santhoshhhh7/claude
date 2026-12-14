@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-12T08:49:05.594677+05:30",
-  "generated_at_utc": "2026-12-12T03:19:05.594677+00:00",
+  "generated_at_ist": "2026-12-15T01:34:23.085920+05:30",
+  "generated_at_utc": "2026-12-14T20:04:23.085920+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "weekend",
+  "market_state": "pre-market",
   "latest_session_date": "2026-12-11",
   "indices": {
     "nifty50": {
@@ -1712,60 +1712,60 @@
   ],
   "news": [
     {
-      "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+      "title": "Goldman ETF Assets Boom Under Bryon Lake",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T06:51:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances"
+      "date": "2026-12-15T01:32:52+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/goldman-etf-assets-boom-under-bryon-lake-video"
     },
     {
-      "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
+      "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T06:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on"
+      "date": "2026-12-15T00:47:19+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins"
     },
     {
-      "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
+      "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T06:18:35+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases"
+      "date": "2026-12-15T00:29:23+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027"
     },
     {
-      "title": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+      "title": "G20 Summit Brings World Leaders to Trump's Florida Resort",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T05:42:49+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"
+      "date": "2026-12-14T23:53:56+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video"
     },
     {
-      "title": "CMBS Bondholders Suffer 100% Loss in Unprecedented Wipeout",
+      "title": "WTO Trade Barometer Shows Resilience into 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T05:06:40+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/cmbs-bondholders-suffer-100-loss-in-unprecedented-wipeout"
+      "date": "2026-12-14T23:46:42+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/wto-trade-barometer-shows-resilience-into-2027-video"
     },
     {
-      "title": "Chanel CEO Leena Nair: We're Focused on Decades, Not Quarterly Earnings",
+      "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T03:54:33+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/chanel-ceo-is-focused-on-decades-not-quarterly-earnings-video"
+      "date": "2026-12-14T16:43:34+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
     },
     {
-      "title": "Inside Nike’s Basketball Strategy With Karie Conner",
+      "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T03:42:24+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-11/inside-nike-s-basketball-strategy-with-karie-conner-video"
+      "date": "2026-12-14T10:33:38+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce"
     },
     {
-      "title": "SEC to Overhaul Short Seller, Securities Lending Reporting",
+      "title": "US Stocks Drop as Risk-Off Sentiment Prevails: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-12T03:28:25+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-11/sec-moves-to-overhaul-short-seller-securities-lending-reporting"
+      "date": "2026-12-14T03:36:20+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
