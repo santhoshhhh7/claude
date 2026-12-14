@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-15T01:34:23.085920+05:30",
-  "generated_at_utc": "2026-12-14T20:04:23.085920+00:00",
+  "generated_at_ist": "2026-12-15T01:53:00.694164+05:30",
+  "generated_at_utc": "2026-12-14T20:23:00.694164+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "pre-market",
   "latest_session_date": "2026-12-11",
@@ -1712,11 +1712,32 @@
   ],
   "news": [
     {
+      "title": "Senegal’s Faye Enacts 2027 Budget by Decree, Clearing IMF Hurdle",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T01:48:43+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/senegal-s-faye-enacts-2027-budget-by-decree-clearing-imf-hurdle"
+    },
+    {
+      "title": "Pink Floyd, Police, Jay-Z: ‘ETF Albums’ Of The Year",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T01:43:11+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/pink-floyd-police-jay-z-etf-albums-of-the-year-video"
+    },
+    {
       "title": "Goldman ETF Assets Boom Under Bryon Lake",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-15T01:32:52+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-14/goldman-etf-assets-boom-under-bryon-lake-video"
+    },
+    {
+      "title": "ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T01:22:19+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/etf-iq-12-14-2026-video"
     },
     {
       "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
@@ -1726,39 +1747,18 @@
       "link": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins"
     },
     {
-      "title": "RBC Sees Below-Consensus 12% Advance in Canadian Stocks in 2027",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T00:29:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-14/rbc-sees-below-consensus-12-advance-in-canadian-stocks-in-2027"
-    },
-    {
-      "title": "G20 Summit Brings World Leaders to Trump's Florida Resort",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T23:53:56+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/g20-summit-brings-world-leaders-to-trump-s-resort-video"
-    },
-    {
-      "title": "WTO Trade Barometer Shows Resilience into 2027",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T23:46:42+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/wto-trade-barometer-shows-resilience-into-2027-video"
-    },
-    {
-      "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T16:43:34+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
-    },
-    {
       "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-14T10:33:38+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 14",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-14T04:32:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14"
     },
     {
       "title": "US Stocks Drop as Risk-Off Sentiment Prevails: Markets Wrap",
