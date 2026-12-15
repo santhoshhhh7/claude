@@ -1,26 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-15T01:53:00.694164+05:30",
-  "generated_at_utc": "2026-12-14T20:23:00.694164+00:00",
+  "generated_at_ist": "2026-12-15T12:53:34.580129+05:30",
+  "generated_at_utc": "2026-12-15T07:23:34.580129+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "pre-market",
-  "latest_session_date": "2026-12-11",
+  "market_state": "market-hours",
+  "latest_session_date": "2026-12-15",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25921.8,
-      "delta": 0.79,
-      "session_date": "2026-12-11",
+      "price": 25953.85,
+      "delta": 0.09,
+      "session_date": "2026-12-15",
       "series": [
-        {
-          "date": "2026-08-03",
-          "close": 24774.3
-        },
-        {
-          "date": "2026-08-04",
-          "close": 24614.9
-        },
         {
           "date": "2026-08-05",
           "close": 24624.65
@@ -372,6 +364,14 @@
         {
           "date": "2026-12-11",
           "close": 25921.8
+        },
+        {
+          "date": "2026-12-14",
+          "close": 25931.5
+        },
+        {
+          "date": "2026-12-15",
+          "close": 25953.85
         }
       ],
       "source": "Yahoo Finance",
@@ -380,18 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84605.19,
-      "delta": 0.91,
-      "session_date": "2026-12-11",
+      "price": 84615.5,
+      "delta": 0.02,
+      "session_date": "2026-12-15",
       "series": [
-        {
-          "date": "2026-08-03",
-          "close": 78639.03
-        },
-        {
-          "date": "2026-08-04",
-          "close": 78428.95
-        },
         {
           "date": "2026-08-05",
           "close": 78581.0
@@ -743,6 +735,14 @@
         {
           "date": "2026-12-11",
           "close": 84605.19
+        },
+        {
+          "date": "2026-12-14",
+          "close": 84602.55
+        },
+        {
+          "date": "2026-12-15",
+          "close": 84615.5
         }
       ],
       "source": "Yahoo Finance",
@@ -751,18 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64552.9,
-      "delta": 1.07,
-      "session_date": "2026-12-11",
+      "price": 64234.0,
+      "delta": -0.24,
+      "session_date": "2026-12-15",
       "series": [
-        {
-          "date": "2026-08-03",
-          "close": 58247.95
-        },
-        {
-          "date": "2026-08-04",
-          "close": 57907.2
-        },
         {
           "date": "2026-08-05",
           "close": 57739.95
@@ -1114,6 +1106,14 @@
         {
           "date": "2026-12-11",
           "close": 64552.9
+        },
+        {
+          "date": "2026-12-14",
+          "close": 64391.65
+        },
+        {
+          "date": "2026-12-15",
+          "close": 64234.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,18 +1121,10 @@
     }
   },
   "vix": {
-    "value": 14.85,
-    "change": 0.33,
-    "session_date": "2026-12-11",
+    "value": 14.47,
+    "change": -0.5,
+    "session_date": "2026-12-15",
     "series": [
-      {
-        "date": "2026-08-03",
-        "close": 11.93
-      },
-      {
-        "date": "2026-08-04",
-        "close": 12.19
-      },
       {
         "date": "2026-08-05",
         "close": 12.06
@@ -1484,6 +1476,14 @@
       {
         "date": "2026-12-11",
         "close": 14.85
+      },
+      {
+        "date": "2026-12-14",
+        "close": 14.97
+      },
+      {
+        "date": "2026-12-15",
+        "close": 14.47
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 242.49,
-    "range_2sigma": 484.98,
-    "lower_1sigma": 25679.31,
-    "upper_1sigma": 26164.29,
-    "lower_2sigma": 25436.82,
-    "upper_2sigma": 26406.78,
-    "session_date": "2026-12-11",
+    "range_1sigma": 236.58,
+    "range_2sigma": 473.15,
+    "lower_1sigma": 25717.27,
+    "upper_1sigma": 26190.43,
+    "lower_2sigma": 25480.7,
+    "upper_2sigma": 26427.0,
+    "session_date": "2026-12-15",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25514 is above 50-day EMA 24807",
-      "Five-session return is +0.87%",
-      "RSI(14) is 62.5, showing positive momentum"
+      "20-day EMA 25592 is above 50-day EMA 24892",
+      "Five-session return is +0.07%",
+      "RSI(14) is 63.0, showing positive momentum"
     ],
-    "ema20": 25514.06,
-    "ema50": 24806.58,
-    "return_5d_pct": 0.87,
-    "rsi14": 62.46,
+    "ema20": 25591.91,
+    "ema50": 24891.78,
+    "return_5d_pct": 0.07,
+    "rsi14": 62.95,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1707,65 +1707,70 @@
         "RSI(14) is 62.5, showing positive momentum"
       ],
       "algorithm_version": "trend-v2",
-      "resolved": false
+      "resolved": true,
+      "outcome_session_date": "2026-12-14",
+      "outcome_close": 25931.5,
+      "realized_move_pct": 0.037,
+      "actual_direction": "up",
+      "correct": true
     }
   ],
   "news": [
     {
-      "title": "Senegal’s Faye Enacts 2027 Budget by Decree, Clearing IMF Hurdle",
+      "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T12:18:29+05:30",
+      "link": "https://www.bloomberg.com/news/live-blog/2026-12-15/ftse-100-live-updates-oracle-uk-jobs-data-ai-stocks-oil-prices-g20-pound-bonds-what-s-moving-uk-markets-right-now-markets-today-mxocbk22"
+    },
+    {
+      "title": "Korea Stocks Sink as Global Rate-Hike Fears Hit Banks and Tech",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T12:14:43+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/korea-stocks-sink-as-global-rate-hike-fears-hit-banks-and-tech"
+    },
+    {
+      "title": "Indian Push to Mine More Gold Fails as Auctioned Blocks Sit Idle",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T12:05:08+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/indian-mine-gold-auctioned-blocks-pahle-foundation-wgc"
+    },
+    {
+      "title": "World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T11:59:19+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/world-leaders-tech-ceos-attend-g20-dinner-at-mar-a-lago-video"
+    },
+    {
+      "title": "US-Europe Divide May Widen Over Russia Policy: Mancini",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T11:48:33+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-europe-divide-may-widen-over-russia-policy-mancini-video"
+    },
+    {
+      "title": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T03:49:53+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "title": "Senegal President Passes Budget by Decree, Clearing IMF Hurdle",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-15T01:48:43+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-14/senegal-s-faye-enacts-2027-budget-by-decree-clearing-imf-hurdle"
     },
     {
-      "title": "Pink Floyd, Police, Jay-Z: ‘ETF Albums’ Of The Year",
+      "title": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-15T01:43:11+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/pink-floyd-police-jay-z-etf-albums-of-the-year-video"
-    },
-    {
-      "title": "Goldman ETF Assets Boom Under Bryon Lake",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T01:32:52+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/goldman-etf-assets-boom-under-bryon-lake-video"
-    },
-    {
-      "title": "ETF 'Albums of the Year,' 3x Funds Arrive, Goldman's Rise",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T01:22:19+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/etf-iq-12-14-2026-video"
-    },
-    {
-      "title": "Trump, Xi at Odds Over Tariffs as G20 Begins",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T00:47:19+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-14/trump-xi-at-odds-over-tariffs-as-g20-begins"
-    },
-    {
-      "title": "Soy Falls as Traders Watch G20 Summit for US-China Trade Clarity",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T10:33:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 14",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T04:32:04+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14"
-    },
-    {
-      "title": "US Stocks Drop as Risk-Off Sentiment Prevails: Markets Wrap",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-14T03:36:20+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-14T22:47:02+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-14/nigeria-is-deadliest-country-after-ukraine-report-finds-video"
     }
   ],
   "log": {
