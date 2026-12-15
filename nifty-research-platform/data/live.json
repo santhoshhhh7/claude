@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-15T12:53:34.580129+05:30",
-  "generated_at_utc": "2026-12-15T07:23:34.580129+00:00",
+  "generated_at_ist": "2026-12-15T13:06:58.605647+05:30",
+  "generated_at_utc": "2026-12-15T07:36:58.605647+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-15",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25953.85,
-      "delta": 0.09,
+      "price": 25947.65,
+      "delta": 0.06,
       "session_date": "2026-12-15",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-15",
-          "close": 25953.85
+          "close": 25947.65
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 84615.5,
-      "delta": 0.02,
+      "price": 84611.5,
+      "delta": 0.01,
       "session_date": "2026-12-15",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-15",
-          "close": 84615.5
+          "close": 84611.5
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 64234.0,
-      "delta": -0.24,
+      "price": 64181.75,
+      "delta": -0.33,
       "session_date": "2026-12-15",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-15",
-          "close": 64234.0
+          "close": 64181.75
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 14.47,
-    "change": -0.5,
+    "value": 14.39,
+    "change": -0.58,
     "session_date": "2026-12-15",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-15",
-        "close": 14.47
+        "close": 14.39
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 236.58,
-    "range_2sigma": 473.15,
-    "lower_1sigma": 25717.27,
-    "upper_1sigma": 26190.43,
-    "lower_2sigma": 25480.7,
-    "upper_2sigma": 26427.0,
+    "range_1sigma": 235.21,
+    "range_2sigma": 470.42,
+    "lower_1sigma": 25712.44,
+    "upper_1sigma": 26182.86,
+    "lower_2sigma": 25477.23,
+    "upper_2sigma": 26418.07,
     "session_date": "2026-12-15",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "up",
     "score": 3,
     "reasons": [
-      "20-day EMA 25592 is above 50-day EMA 24892",
-      "Five-session return is +0.07%",
-      "RSI(14) is 63.0, showing positive momentum"
+      "20-day EMA 25591 is above 50-day EMA 24892",
+      "Five-session return is +0.05%",
+      "RSI(14) is 62.9, showing positive momentum"
     ],
-    "ema20": 25591.91,
-    "ema50": 24891.78,
-    "return_5d_pct": 0.07,
-    "rsi14": 62.95,
+    "ema20": 25591.32,
+    "ema50": 24891.54,
+    "return_5d_pct": 0.05,
+    "rsi14": 62.86,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1717,6 +1717,27 @@
   ],
   "news": [
     {
+      "title": "Horizons Middle East & Africa 12/15/2026 (Video)",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T13:04:44+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-15/horizons-middle-east-africa-12-15-2026-video"
+    },
+    {
+      "title": "UK Water Firms Get £3.1 Billion Spending Boost Ahead of Reforms",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T12:53:01+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/uk-water-firms-get-3-1-billion-spending-boost-ahead-of-reforms"
+    },
+    {
+      "title": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-15T12:38:05+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion"
+    },
+    {
       "title": "FTSE 100 Live: UK and European Stocks to Miss Out On Oracle-Driven Rebound",
       "category": "Global",
       "source": "Bloomberg",
@@ -1738,32 +1759,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-15/indian-mine-gold-auctioned-blocks-pahle-foundation-wgc"
     },
     {
-      "title": "World Leaders, Tech CEOs Attend G20 Dinner at Mar-a-Lago",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T11:59:19+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-15/world-leaders-tech-ceos-attend-g20-dinner-at-mar-a-lago-video"
-    },
-    {
-      "title": "US-Europe Divide May Widen Over Russia Policy: Mancini",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T11:48:33+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-europe-divide-may-widen-over-russia-policy-mancini-video"
-    },
-    {
       "title": "US Futures Climb After Oracle Beat, Bitcoin Slumps: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-15T03:49:53+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates"
-    },
-    {
-      "title": "Senegal President Passes Budget by Decree, Clearing IMF Hurdle",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-15T01:48:43+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-14/senegal-s-faye-enacts-2027-budget-by-decree-clearing-imf-hurdle"
     },
     {
       "title": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
