@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-16T10:09:57.113263+05:30",
-  "generated_at_utc": "2026-12-16T04:39:57.113263+00:00",
+  "generated_at_ist": "2026-12-16T10:14:13.264746+05:30",
+  "generated_at_utc": "2026-12-16T04:44:13.264746+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "market-hours",
   "latest_session_date": "2026-12-16",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25774.9,
-      "delta": -0.6,
+      "price": 25753.05,
+      "delta": -0.69,
       "session_date": "2026-12-16",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 25774.9
+          "close": 25753.05
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83744.57,
-      "delta": -1.01,
+      "price": 83827.58,
+      "delta": -0.92,
       "session_date": "2026-12-16",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 83744.57
+          "close": 83827.58
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63491.4,
-      "delta": -1.4,
+      "price": 63391.35,
+      "delta": -1.55,
       "session_date": "2026-12-16",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-16",
-          "close": 63491.4
+          "close": 63391.35
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 14.64,
-    "change": -0.33,
+    "value": 14.7,
+    "change": -0.27,
     "session_date": "2026-12-16",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 14.64
+        "close": 14.7
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 237.7,
-    "range_2sigma": 475.41,
-    "lower_1sigma": 25537.2,
-    "upper_1sigma": 26012.6,
-    "lower_2sigma": 25299.49,
-    "upper_2sigma": 26250.31,
+    "range_1sigma": 238.48,
+    "range_2sigma": 476.95,
+    "lower_1sigma": 25514.57,
+    "upper_1sigma": 25991.53,
+    "lower_2sigma": 25276.1,
+    "upper_2sigma": 26230.0,
     "session_date": "2026-12-16",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25575 is above 50-day EMA 24885",
-      "Five-session return is -0.62%",
-      "RSI(14) is 58.7, showing positive momentum"
+      "20-day EMA 25573 is above 50-day EMA 24884",
+      "Five-session return is -0.70%",
+      "RSI(14) is 58.2, showing positive momentum"
     ],
-    "ema20": 25574.86,
-    "ema50": 24884.77,
-    "return_5d_pct": -0.62,
-    "rsi14": 58.74,
+    "ema20": 25572.78,
+    "ema50": 24883.91,
+    "return_5d_pct": -0.7,
+    "rsi14": 58.24,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1784,7 +1784,7 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16"
     },
     {
-      "title": "Asian Stocks Pare Losses After Hitting 8-Month Low: Markets Wrap",
+      "title": "Asian Stocks Bounce Off 8-Month Low, US Futures Up: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-16T03:36:31+05:30",
