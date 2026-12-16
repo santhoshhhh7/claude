@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-16T20:32:02.733090+05:30",
-  "generated_at_utc": "2026-12-16T15:02:02.733090+00:00",
+  "generated_at_ist": "2026-12-17T01:17:33.072003+05:30",
+  "generated_at_utc": "2026-12-16T19:47:33.072003+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-16",
+  "market_state": "pre-market",
+  "latest_session_date": "2026-12-15",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25666.7,
-      "delta": -0.9,
-      "session_date": "2026-12-16",
+      "price": 25900.6,
+      "delta": -0.12,
+      "session_date": "2026-12-15",
       "series": [
+        {
+          "date": "2026-08-05",
+          "close": 24624.65
+        },
         {
           "date": "2026-08-06",
           "close": 24636.0
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-15",
           "close": 25900.6
-        },
-        {
-          "date": "2026-12-16",
-          "close": 25666.7
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83528.36,
-      "delta": -1.1,
-      "session_date": "2026-12-16",
+      "price": 84459.91,
+      "delta": -0.17,
+      "session_date": "2026-12-15",
       "series": [
+        {
+          "date": "2026-08-05",
+          "close": 78581.0
+        },
         {
           "date": "2026-08-06",
           "close": 78954.76
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-15",
           "close": 84459.91
-        },
-        {
-          "date": "2026-12-16",
-          "close": 83528.36
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63250.95,
-      "delta": -1.3,
-      "session_date": "2026-12-16",
+      "price": 64081.75,
+      "delta": -0.48,
+      "session_date": "2026-12-15",
       "series": [
+        {
+          "date": "2026-08-05",
+          "close": 57739.95
+        },
         {
           "date": "2026-08-06",
           "close": 58063.65
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-15",
           "close": 64081.75
-        },
-        {
-          "date": "2026-12-16",
-          "close": 63250.95
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 14.58,
-    "change": 0.33,
-    "session_date": "2026-12-16",
+    "value": 14.25,
+    "change": -0.72,
+    "session_date": "2026-12-15",
     "series": [
+      {
+        "date": "2026-08-05",
+        "close": 12.06
+      },
       {
         "date": "2026-08-06",
         "close": 12.16
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-15",
         "close": 14.25
-      },
-      {
-        "date": "2026-12-16",
-        "close": 14.58
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 235.74,
-    "range_2sigma": 471.47,
-    "lower_1sigma": 25430.96,
-    "upper_1sigma": 25902.44,
-    "lower_2sigma": 25195.23,
-    "upper_2sigma": 26138.17,
-    "session_date": "2026-12-16",
+    "range_1sigma": 232.5,
+    "range_2sigma": 465.0,
+    "lower_1sigma": 25668.1,
+    "upper_1sigma": 26133.1,
+    "lower_2sigma": 25435.6,
+    "upper_2sigma": 26365.6,
+    "session_date": "2026-12-15",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25594 is above 50-day EMA 24918",
-      "Five-session return is -1.14%",
-      "RSI(14) is 56.0, showing positive momentum"
+      "20-day EMA 25587 is above 50-day EMA 24890",
+      "Five-session return is -0.13%",
+      "RSI(14) is 61.8, showing positive momentum"
     ],
-    "ema20": 25594.44,
-    "ema50": 24917.62,
-    "return_5d_pct": -1.14,
-    "rsi14": 55.95,
+    "ema20": 25586.83,
+    "ema50": 24889.7,
+    "return_5d_pct": -0.13,
+    "rsi14": 61.8,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1744,60 +1744,73 @@
       ],
       "algorithm_version": "trend-v2",
       "resolved": false
+    },
+    {
+      "input_session_date": "2026-12-15",
+      "input_close": 25900.6,
+      "generated_at_ist": "2026-12-17T01:17:33.072003+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25587 is above 50-day EMA 24890",
+        "Five-session return is -0.13%",
+        "RSI(14) is 61.8, showing positive momentum"
+      ],
+      "algorithm_version": "trend-v2",
+      "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Trump Woos Central Asian Leaders With Deals and G20 Prestige",
+      "title": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5B",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T19:56:13+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige"
+      "date": "2026-12-17T01:12:36+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/altria-japan-tobacco-sweeten-imperial-bid-to-28-5b-video"
     },
     {
-      "title": "Bloomberg Brief 12/16/2026",
+      "title": "AstraZeneca Finds Obesity Niche With $11B Rhythm Deal",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T19:18:11+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-16/bloomberg-brief-12-16-2026-video"
+      "date": "2026-12-17T00:58:03+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/astrazeneca-finds-obesity-niche-with-11b-rhythm-deal-video"
     },
     {
-      "title": "Somalia Amends Laws to Allow for Closed-List Electoral System",
+      "title": "Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T19:16:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system"
+      "date": "2026-12-17T00:52:11+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/default-rates-up-as-2028-maturity-wall-nears-yoseloff-video"
     },
     {
-      "title": "Tech Stocks Lead US Market Rebound as Anthropic Shares Rally",
+      "title": "Defense Spending Bill Faces 'Tough Road' to Passage, Says Rep. Mike Flood",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T18:27:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade"
+      "date": "2026-12-17T00:51:41+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/ndaa-faces-tough-road-to-passage-says-rep-mike-flood-video"
     },
     {
-      "title": "Rolex and Gold Gifts for Trump Draw Swiss Lawmakers’ Rebuke",
+      "title": "Shrinking Number of Targets In The ‘Deals Oil Patch’",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T18:00:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/rolex-and-gold-gifts-for-trump-prompt-rebuke-by-swiss-lawmakers"
+      "date": "2026-12-17T00:47:21+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-16/shrinking-number-of-targets-in-the-deals-oil-patch-video"
     },
     {
-      "title": "French Stocks, Bonds Lure Bargain Hunters Looking for Bounce",
+      "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T12:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce"
+      "date": "2026-12-16T22:30:12+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 16",
+      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-16T04:31:19+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16"
+      "date": "2026-12-16T08:52:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports"
     },
     {
-      "title": "US Stocks Rise With Tech Higher; Dollar Advances: Markets Wrap",
+      "title": "US Stocks Extend Gains; Treasuries Decline: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-16T03:36:31+05:30",
