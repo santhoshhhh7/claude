@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-17T16:14:55.172432+05:30",
-  "generated_at_utc": "2026-12-17T10:44:55.172432+00:00",
+  "generated_at_ist": "2026-12-17T21:48:13.013061+05:30",
+  "generated_at_utc": "2026-12-17T16:18:13.013061+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-17",
@@ -1784,32 +1784,39 @@
   ],
   "news": [
     {
-      "title": "The Bond Market’s Long Winter May Be Ending",
+      "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T16:14:49+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending"
+      "date": "2026-12-17T21:10:31+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high"
     },
     {
-      "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
+      "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB’s Books",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T16:04:02+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india"
+      "date": "2026-12-17T20:55:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books"
     },
     {
-      "title": "South Africa to Impose Import Control on Steel Products",
+      "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T15:42:26+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-africa-to-impose-import-control-on-steel-products"
+      "date": "2026-12-17T20:53:36+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video"
     },
     {
-      "title": "Buyout Bankers Limp Toward 2027 With Forecasts Fading for LBOs",
+      "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T15:40:44+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos"
+      "date": "2026-12-17T20:00:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached"
+    },
+    {
+      "title": "Ukraine Central Bank Faces Growing Exodus After Governor Quits",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-17T18:30:36+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit"
     },
     {
       "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
@@ -1819,25 +1826,18 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand"
     },
     {
-      "title": "Southeast Asia Stocks Enter Bear Market on Chip Curbs, Dollar",
+      "title": "Latest Oil Market News and Analysis for Dec. 17",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T06:38:40+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar"
+      "date": "2026-12-17T04:31:30+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17"
     },
     {
-      "title": "Gold Rises as Dollar’s Rally Stalls With Focus on Fed Rate Path",
+      "title": "Stocks Soar With Tech Higher as Treasuries Decline: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T05:24:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength"
-    },
-    {
-      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-16T22:56:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
+      "date": "2026-12-17T03:43:27+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap"
     }
   ],
   "log": {
