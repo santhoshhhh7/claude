@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-17T16:07:14.820185+05:30",
-  "generated_at_utc": "2026-12-17T10:37:14.820185+00:00",
+  "generated_at_ist": "2026-12-17T16:14:55.172432+05:30",
+  "generated_at_utc": "2026-12-17T10:44:55.172432+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-17",
@@ -1784,6 +1784,20 @@
   ],
   "news": [
     {
+      "title": "The Bond Market’s Long Winter May Be Ending",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-17T16:14:49+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/the-bond-market-s-long-winter-may-be-ending"
+    },
+    {
+      "title": "Temasek-Backed UST Global Said to Weigh $1 Billion IPO in India",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-17T16:04:02+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/temasek-backed-ust-global-said-to-weigh-1-billion-ipo-in-india"
+    },
+    {
       "title": "South Africa to Impose Import Control on Steel Products",
       "category": "Global",
       "source": "Bloomberg",
@@ -1798,25 +1812,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos"
     },
     {
-      "title": "UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-17T13:06:06+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/ubs-funds-arm-wins-70-billion-mandate-from-scottish-widows"
-    },
-    {
       "title": "Treasuries Drop as Haven Demand Wanes and Stocks Climb",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-17T11:23:45+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand"
-    },
-    {
-      "title": "Copper Jumps as Bearish Traders Take Profit After Heavy Selloff",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-17T08:41:25+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand"
     },
     {
       "title": "Southeast Asia Stocks Enter Bear Market on Chip Curbs, Dollar",
@@ -1833,11 +1833,11 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength"
     },
     {
-      "title": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap",
+      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-17T03:43:27+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap"
+      "date": "2026-12-16T22:56:50+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong"
     }
   ],
   "log": {
