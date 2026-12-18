@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-18T15:34:57.779661+05:30",
-  "generated_at_utc": "2026-12-18T10:04:57.779661+00:00",
+  "generated_at_ist": "2026-12-18T15:47:40.910979+05:30",
+  "generated_at_utc": "2026-12-18T10:17:40.910979+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-18",
@@ -9,8 +9,8 @@
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25808.05,
-      "delta": 0.58,
+      "price": 25728.55,
+      "delta": 0.27,
       "session_date": "2026-12-18",
       "series": [
         {
@@ -371,7 +371,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 25808.05
+          "close": 25728.55
         }
       ],
       "source": "Yahoo Finance",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83586.55,
-      "delta": 0.0,
+      "price": 83375.62,
+      "delta": -0.25,
       "session_date": "2026-12-18",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 83586.55
+          "close": 83375.62
         }
       ],
       "source": "Yahoo Finance",
@@ -751,8 +751,8 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63981.4,
-      "delta": 0.63,
+      "price": 63909.6,
+      "delta": 0.52,
       "session_date": "2026-12-18",
       "series": [
         {
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 63981.4
+          "close": 63909.6
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 13.4,
-    "change": -0.76,
+    "value": 13.41,
+    "change": -0.75,
     "session_date": "2026-12-18",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 13.4
+        "close": 13.41
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 217.85,
-    "range_2sigma": 435.7,
-    "lower_1sigma": 25590.2,
-    "upper_1sigma": 26025.9,
-    "lower_2sigma": 25372.35,
-    "upper_2sigma": 26243.75,
+    "range_1sigma": 217.34,
+    "range_2sigma": 434.68,
+    "lower_1sigma": 25511.21,
+    "upper_1sigma": 25945.89,
+    "lower_2sigma": 25293.87,
+    "upper_2sigma": 26163.23,
     "session_date": "2026-12-18",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1504,14 +1504,14 @@
     "lean": "neutral",
     "score": 1,
     "reasons": [
-      "20-day EMA 25620 is above 50-day EMA 24977",
-      "Five-session return is -0.44%",
-      "RSI(14) is 58.7, showing positive momentum"
+      "20-day EMA 25613 is above 50-day EMA 24974",
+      "Five-session return is -0.75%",
+      "RSI(14) is 57.2, showing positive momentum"
     ],
-    "ema20": 25620.46,
-    "ema50": 24977.23,
-    "return_5d_pct": -0.44,
-    "rsi14": 58.65,
+    "ema20": 25612.88,
+    "ema50": 24974.11,
+    "return_5d_pct": -0.75,
+    "rsi14": 57.16,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1802,6 +1802,20 @@
   ],
   "news": [
     {
+      "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-18T15:30:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says"
+    },
+    {
+      "title": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-18T15:26:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year"
+    },
+    {
       "title": "UBS CIO on How to Build More Diversified 2027 Portfolio",
       "category": "Global",
       "source": "Bloomberg",
@@ -1814,20 +1828,6 @@
       "source": "Bloomberg",
       "date": "2026-12-18T15:00:30+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"
-    },
-    {
-      "title": "Brasília em Off",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-18T14:55:37+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/brasilia-em-off-video"
-    },
-    {
-      "title": "Abu Dhabi Bets on Guggenheim to Boost Its Global Standing",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-18T14:54:24+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video"
     },
     {
       "title": "Singapore’s Senoko to Expand Power Plant as Demand Grows",
