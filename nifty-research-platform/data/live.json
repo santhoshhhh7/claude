@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-18T15:47:40.910979+05:30",
-  "generated_at_utc": "2026-12-18T10:17:40.910979+00:00",
+  "generated_at_ist": "2026-12-18T21:35:04.684053+05:30",
+  "generated_at_utc": "2026-12-18T16:05:04.684053+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-18",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83375.62,
-      "delta": -0.25,
+      "price": 83912.12,
+      "delta": 0.39,
       "session_date": "2026-12-18",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-18",
-          "close": 83375.62
+          "close": 83912.12
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,8 +1121,8 @@
     }
   },
   "vix": {
-    "value": 13.41,
-    "change": -0.75,
+    "value": 13.39,
+    "change": -0.77,
     "session_date": "2026-12-18",
     "series": [
       {
@@ -1483,7 +1483,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 13.41
+        "close": 13.39
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 217.34,
-    "range_2sigma": 434.68,
-    "lower_1sigma": 25511.21,
-    "upper_1sigma": 25945.89,
-    "lower_2sigma": 25293.87,
-    "upper_2sigma": 26163.23,
+    "range_1sigma": 217.02,
+    "range_2sigma": 434.04,
+    "lower_1sigma": 25511.53,
+    "upper_1sigma": 25945.57,
+    "lower_2sigma": 25294.51,
+    "upper_2sigma": 26162.59,
     "session_date": "2026-12-18",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
@@ -1802,46 +1802,39 @@
   ],
   "news": [
     {
-      "title": "ECB Isn’t Necessarily Finished With Rate Hikes, Kazimir Says",
+      "title": "Novo Wins Approval for Stronger Obesity Shot",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-18T15:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says"
+      "date": "2026-12-18T21:29:50+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/novo-wins-approval-for-stronger-obesity-shot-video"
     },
     {
-      "title": "Zambia’s Currency Gives Up 27% Gain in Topsy-Turvy Year",
+      "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-18T15:26:15+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year"
+      "date": "2026-12-18T21:20:10+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels"
     },
     {
-      "title": "UBS CIO on How to Build More Diversified 2027 Portfolio",
+      "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-18T15:25:40+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/ubs-cio-on-how-to-build-more-diversified-2027-portfolio-video"
+      "date": "2026-12-18T21:17:04+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video"
     },
     {
-      "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
+      "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-18T15:00:30+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video"
+      "date": "2026-12-18T21:02:29+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off"
     },
     {
-      "title": "Singapore’s Senoko to Expand Power Plant as Demand Grows",
+      "title": "US Stocks Rise as Bank Shares Rebound; Tech Takes a Breather",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-18T09:08:26+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-s-senoko-plans-power-plant-expansion-as-demand-grows"
-    },
-    {
-      "title": "Gold Slides as Investors Eye Dollar Rally, Monetary Tightening",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-18T05:30:50+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns"
+      "date": "2026-12-18T18:34:10+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 18",
@@ -1851,11 +1844,18 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18"
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+      "title": "US Stocks Extend Gains as Traders Look Past Micron: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-18T03:49:55+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates"
+    },
+    {
+      "title": "New York or Nowhere CEO and Founder on Growth Strategy",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-18T03:41:03+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video"
     }
   ],
   "log": {
