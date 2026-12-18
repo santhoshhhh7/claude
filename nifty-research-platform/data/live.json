@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-18T21:35:04.684053+05:30",
-  "generated_at_utc": "2026-12-18T16:05:04.684053+00:00",
+  "generated_at_ist": "2026-12-18T21:43:18.959326+05:30",
+  "generated_at_utc": "2026-12-18T16:13:18.959326+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-18",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 13.39,
-    "change": -0.77,
-    "session_date": "2026-12-18",
+    "value": 14.16,
+    "change": -0.42,
+    "session_date": "2026-12-17",
     "series": [
+      {
+        "date": "2026-08-07",
+        "close": 12.16
+      },
       {
         "date": "2026-08-10",
         "close": 12.25
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-17",
         "close": 14.16
-      },
-      {
-        "date": "2026-12-18",
-        "close": 13.39
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,12 +1491,12 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 217.02,
-    "range_2sigma": 434.04,
-    "lower_1sigma": 25511.53,
-    "upper_1sigma": 25945.57,
-    "lower_2sigma": 25294.51,
-    "upper_2sigma": 26162.59,
+    "range_1sigma": 229.5,
+    "range_2sigma": 459.0,
+    "lower_1sigma": 25499.05,
+    "upper_1sigma": 25958.05,
+    "lower_2sigma": 25269.55,
+    "upper_2sigma": 26187.55,
     "session_date": "2026-12-18",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
