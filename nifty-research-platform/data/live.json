@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-21T16:45:20.444021+05:30",
-  "generated_at_utc": "2026-12-21T11:15:20.444021+00:00",
+  "generated_at_ist": "2026-12-21T16:59:19.979919+05:30",
+  "generated_at_utc": "2026-12-21T11:29:19.979919+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-21",
@@ -1820,6 +1820,13 @@
   ],
   "news": [
     {
+      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-21T16:41:57+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low"
+    },
+    {
       "title": "Royal Caribbean Looks To Conquer Land After Wins At Sea",
       "category": "Global",
       "source": "Bloomberg",
@@ -1853,13 +1860,6 @@
       "source": "Bloomberg",
       "date": "2026-12-21T13:17:47+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares"
-    },
-    {
-      "title": "Anwar Replaces Zahid as Deputy, Says Malaysia Government Solid",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-21T07:20:57+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government"
     },
     {
       "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
