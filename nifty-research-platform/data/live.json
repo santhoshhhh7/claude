@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-21T16:59:19.979919+05:30",
-  "generated_at_utc": "2026-12-21T11:29:19.979919+00:00",
+  "generated_at_ist": "2026-12-22T01:11:18.961597+05:30",
+  "generated_at_utc": "2026-12-21T19:41:18.961597+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-21",
+  "market_state": "pre-market",
+  "latest_session_date": "2026-12-18",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25562.55,
-      "delta": -0.65,
-      "session_date": "2026-12-21",
+      "price": 25728.55,
+      "delta": 0.27,
+      "session_date": "2026-12-18",
       "series": [
+        {
+          "date": "2026-08-10",
+          "close": 24583.8
+        },
         {
           "date": "2026-08-11",
           "close": 24471.7
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-18",
           "close": 25728.55
-        },
-        {
-          "date": "2026-12-21",
-          "close": 25562.55
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83165.62,
-      "delta": -0.58,
-      "session_date": "2026-12-21",
+      "price": 83654.4,
+      "delta": 0.08,
+      "session_date": "2026-12-18",
       "series": [
+        {
+          "date": "2026-08-10",
+          "close": 78542.44
+        },
         {
           "date": "2026-08-11",
           "close": 78154.25
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-18",
           "close": 83654.4
-        },
-        {
-          "date": "2026-12-21",
-          "close": 83165.62
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 62906.95,
-      "delta": -1.57,
-      "session_date": "2026-12-21",
+      "price": 63909.6,
+      "delta": 0.52,
+      "session_date": "2026-12-18",
       "series": [
+        {
+          "date": "2026-08-10",
+          "close": 57686.95
+        },
         {
           "date": "2026-08-11",
           "close": 57446.25
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-18",
           "close": 63909.6
-        },
-        {
-          "date": "2026-12-21",
-          "close": 62906.95
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 13.61,
-    "change": 0.22,
-    "session_date": "2026-12-21",
+    "value": 13.39,
+    "change": -0.77,
+    "session_date": "2026-12-18",
     "series": [
+      {
+        "date": "2026-08-10",
+        "close": 12.25
+      },
       {
         "date": "2026-08-11",
         "close": 11.86
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-18",
         "close": 13.39
-      },
-      {
-        "date": "2026-12-21",
-        "close": 13.61
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 219.16,
-    "range_2sigma": 438.32,
-    "lower_1sigma": 25343.39,
-    "upper_1sigma": 25781.71,
-    "lower_2sigma": 25124.23,
-    "upper_2sigma": 26000.87,
-    "session_date": "2026-12-21",
+    "range_1sigma": 217.02,
+    "range_2sigma": 434.04,
+    "lower_1sigma": 25511.53,
+    "upper_1sigma": 25945.57,
+    "lower_2sigma": 25294.51,
+    "upper_2sigma": 26162.59,
+    "session_date": "2026-12-18",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
-    "score": 0,
+    "score": 1,
     "reasons": [
-      "20-day EMA 25608 is above 50-day EMA 24996",
-      "Five-session return is -1.42%",
-      "RSI(14) is neutral at 52.9"
+      "20-day EMA 25613 is above 50-day EMA 24974",
+      "Five-session return is -0.75%",
+      "RSI(14) is 57.2, showing positive momentum"
     ],
-    "ema20": 25608.09,
-    "ema50": 24995.8,
-    "return_5d_pct": -1.42,
-    "rsi14": 52.89,
+    "ema20": 25612.88,
+    "ema50": 24974.11,
+    "return_5d_pct": -0.75,
+    "rsi14": 57.16,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1820,56 +1820,56 @@
   ],
   "news": [
     {
-      "title": "Refinery Attacks Force Russia to Cut Oil Output to 23-Year Low",
+      "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T16:41:57+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low"
+      "date": "2026-12-22T01:05:08+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng"
     },
     {
-      "title": "Royal Caribbean Looks To Conquer Land After Wins At Sea",
+      "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T16:30:37+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea"
+      "date": "2026-12-22T00:52:13+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally"
     },
     {
-      "title": "Sun International Shares Tumble After CEO Bengtsson Resigns",
+      "title": "America’s Measles Outbreak Was Preventable",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T16:24:22+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/sun-international-shares-tumble-after-ceo-bengtsson-resigns"
+      "date": "2026-12-21T23:48:39+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-21/opinion-this-measles-outbreak-was-preventable-video"
     },
     {
-      "title": "Cash Was the Place to Be for Bond Investors Again This Year",
+      "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T16:23:40+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/cash-was-the-place-to-be-for-bond-investors-again-this-year"
+      "date": "2026-12-21T23:19:26+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
     },
     {
-      "title": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
+      "title": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T16:19:46+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/bond-buyers-fear-a-hangover-as-sweetened-deals-spread-beyond-ai"
+      "date": "2026-12-21T19:18:08+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes"
     },
     {
-      "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
+      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T13:17:47+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares"
+      "date": "2026-12-21T18:45:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
     },
     {
-      "title": "Gold Steadies as Dollar Weakens Ahead of US Inflation Data",
+      "title": "Copper Advances on Weakening Dollar and Supply Disruptions",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T05:14:11+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data"
+      "date": "2026-12-21T08:05:38+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions"
     },
     {
-      "title": "Stocks Rise as Optimism for Year-End Rally Grows: Markets Wrap",
+      "title": "S&P 500 Eyes Best Four-Day Gain Since April 2025: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-21T03:34:44+05:30",
