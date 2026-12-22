@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-22T16:28:25.723448+05:30",
-  "generated_at_utc": "2026-12-22T10:58:25.723448+00:00",
+  "generated_at_ist": "2026-12-22T22:55:05.430202+05:30",
+  "generated_at_utc": "2026-12-22T17:25:05.430202+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-22",
@@ -1838,56 +1838,56 @@
   ],
   "news": [
     {
-      "title": "Indonesia Has Now Seized 7 Million Hectares in Forestry Grab",
+      "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T16:09:42+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab"
+      "date": "2026-12-22T22:19:20+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch"
     },
     {
-      "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
+      "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T15:38:49+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027"
+      "date": "2026-12-22T22:14:27+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul"
     },
     {
-      "title": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
+      "title": "Why Gold Could Rebound in 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T15:28:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows"
+      "date": "2026-12-22T22:11:44+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video"
     },
     {
-      "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
+      "title": "Bank Stocks Face Risks in 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T15:21:19+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video"
+      "date": "2026-12-22T21:52:49+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/bank-stocks-face-risks-in-2027-video"
     },
     {
-      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "title": "Mahajan of Edward Jones Sees No Recession on the Horizon",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-22T21:45:54+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video"
+    },
+    {
+      "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-22T15:09:35+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
     },
     {
-      "title": "Reckitt Shares Slump as China Slowdown Triggers Outlook Cut",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-22T12:46:15+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china"
-    },
-    {
-      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
+      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-22T05:15:50+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
     },
     {
-      "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
+      "title": "Stocks Hit by US Chip Curbs and Nvidia’s Downgrade: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-22T03:36:56+05:30",
