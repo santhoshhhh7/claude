@@ -1,26 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-22T01:17:39.495993+05:30",
-  "generated_at_utc": "2026-12-21T19:47:39.495993+00:00",
+  "generated_at_ist": "2026-12-22T16:20:43.559779+05:30",
+  "generated_at_utc": "2026-12-22T10:50:43.559779+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "pre-market",
-  "latest_session_date": "2026-12-18",
+  "market_state": "closed",
+  "latest_session_date": "2026-12-22",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25728.55,
-      "delta": 0.27,
-      "session_date": "2026-12-18",
+      "price": 25465.2,
+      "delta": -0.38,
+      "session_date": "2026-12-22",
       "series": [
-        {
-          "date": "2026-08-10",
-          "close": 24583.8
-        },
-        {
-          "date": "2026-08-11",
-          "close": 24471.7
-        },
         {
           "date": "2026-08-12",
           "close": 24435.95
@@ -372,6 +364,14 @@
         {
           "date": "2026-12-18",
           "close": 25728.55
+        },
+        {
+          "date": "2026-12-21",
+          "close": 25562.55
+        },
+        {
+          "date": "2026-12-22",
+          "close": 25465.2
         }
       ],
       "source": "Yahoo Finance",
@@ -380,18 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 83654.4,
-      "delta": 0.08,
-      "session_date": "2026-12-18",
+      "price": 82831.56,
+      "delta": -0.54,
+      "session_date": "2026-12-22",
       "series": [
-        {
-          "date": "2026-08-10",
-          "close": 78542.44
-        },
-        {
-          "date": "2026-08-11",
-          "close": 78154.25
-        },
         {
           "date": "2026-08-12",
           "close": 77966.35
@@ -743,6 +735,14 @@
         {
           "date": "2026-12-18",
           "close": 83654.4
+        },
+        {
+          "date": "2026-12-21",
+          "close": 83277.82
+        },
+        {
+          "date": "2026-12-22",
+          "close": 82831.56
         }
       ],
       "source": "Yahoo Finance",
@@ -751,18 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63909.6,
-      "delta": 0.52,
-      "session_date": "2026-12-18",
+      "price": 62739.0,
+      "delta": -0.27,
+      "session_date": "2026-12-22",
       "series": [
-        {
-          "date": "2026-08-10",
-          "close": 57686.95
-        },
-        {
-          "date": "2026-08-11",
-          "close": 57446.25
-        },
         {
           "date": "2026-08-12",
           "close": 57885.85
@@ -1114,6 +1106,14 @@
         {
           "date": "2026-12-18",
           "close": 63909.6
+        },
+        {
+          "date": "2026-12-21",
+          "close": 62906.95
+        },
+        {
+          "date": "2026-12-22",
+          "close": 62739.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,18 +1121,10 @@
     }
   },
   "vix": {
-    "value": 13.39,
-    "change": -0.77,
-    "session_date": "2026-12-18",
+    "value": 13.38,
+    "change": -0.24,
+    "session_date": "2026-12-22",
     "series": [
-      {
-        "date": "2026-08-10",
-        "close": 12.25
-      },
-      {
-        "date": "2026-08-11",
-        "close": 11.86
-      },
       {
         "date": "2026-08-12",
         "close": 11.69
@@ -1484,6 +1476,14 @@
       {
         "date": "2026-12-18",
         "close": 13.39
+      },
+      {
+        "date": "2026-12-21",
+        "close": 13.62
+      },
+      {
+        "date": "2026-12-22",
+        "close": 13.38
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 217.02,
-    "range_2sigma": 434.04,
-    "lower_1sigma": 25511.53,
-    "upper_1sigma": 25945.57,
-    "lower_2sigma": 25294.51,
-    "upper_2sigma": 26162.59,
-    "session_date": "2026-12-18",
+    "range_1sigma": 214.64,
+    "range_2sigma": 429.27,
+    "lower_1sigma": 25250.56,
+    "upper_1sigma": 25679.84,
+    "lower_2sigma": 25035.93,
+    "upper_2sigma": 25894.47,
+    "session_date": "2026-12-22",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
-    "score": 1,
+    "score": 0,
     "reasons": [
-      "20-day EMA 25613 is above 50-day EMA 24974",
-      "Five-session return is -0.75%",
-      "RSI(14) is 57.2, showing positive momentum"
+      "20-day EMA 25594 is above 50-day EMA 25013",
+      "Five-session return is -1.68%",
+      "RSI(14) is neutral at 50.5"
     ],
-    "ema20": 25612.88,
-    "ema50": 24974.11,
-    "return_5d_pct": -0.75,
-    "rsi14": 57.16,
+    "ema20": 25594.49,
+    "ema50": 25013.31,
+    "return_5d_pct": -1.68,
+    "rsi14": 50.5,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1815,65 +1815,83 @@
         "RSI(14) is neutral at 52.9"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-22",
+      "outcome_close": 25465.2,
+      "realized_move_pct": -0.381,
+      "actual_direction": "down",
+      "correct": null
+    },
+    {
+      "input_session_date": "2026-12-22",
+      "input_close": 25465.2,
+      "generated_at_ist": "2026-12-22T16:20:43.559779+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25594 is above 50-day EMA 25013",
+        "Five-session return is -1.68%",
+        "RSI(14) is neutral at 50.5"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "China in Talks to Help $20 Billion Financing for Argentina LNG",
+      "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T01:05:08+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/china-in-talks-to-help-20-billion-financing-for-argentina-lng"
+      "date": "2026-12-22T15:38:49+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027"
     },
     {
-      "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+      "title": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-22T00:52:13+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/morgan-stanley-s-wilson-says-path-clear-for-robust-s-p-500-rally"
+      "date": "2026-12-22T15:28:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows"
     },
     {
-      "title": "America’s Measles Outbreak Was Preventable",
+      "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T23:48:39+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-21/opinion-this-measles-outbreak-was-preventable-video"
+      "date": "2026-12-22T15:21:19+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video"
     },
     {
-      "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
+      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T23:19:26+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges"
+      "date": "2026-12-22T15:09:35+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules"
     },
     {
-      "title": "S&P 500 Eyes Best Four-Day Rally Since 2025 as Tech Fuels Gains",
+      "title": "Reckitt Shares Slump as China Slowdown Triggers Outlook Cut",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T19:18:08+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes"
+      "date": "2026-12-22T12:46:15+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china"
     },
     {
-      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Climb Higher",
+      "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T18:45:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
+      "date": "2026-12-22T05:15:50+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
     },
     {
-      "title": "Copper Advances on Weakening Dollar and Supply Disruptions",
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T08:05:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/copper-extends-rebound-on-weaker-dollar-and-supply-disruptions"
+      "date": "2026-12-22T04:32:32+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22"
     },
     {
-      "title": "S&P 500 Eyes Best Four-Day Gain Since April 2025: Markets Wrap",
+      "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-21T03:34:44+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-22T03:36:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
