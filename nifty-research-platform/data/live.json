@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-22T16:20:43.559779+05:30",
-  "generated_at_utc": "2026-12-22T10:50:43.559779+00:00",
+  "generated_at_ist": "2026-12-22T16:28:25.723448+05:30",
+  "generated_at_utc": "2026-12-22T10:58:25.723448+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-22",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82831.56,
-      "delta": -0.54,
+      "price": 82756.25,
+      "delta": -0.63,
       "session_date": "2026-12-22",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-22",
-          "close": 82831.56
+          "close": 82756.25
         }
       ],
       "source": "Yahoo Finance",
@@ -1838,6 +1838,13 @@
   ],
   "news": [
     {
+      "title": "Indonesia Has Now Seized 7 Million Hectares in Forestry Grab",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-22T16:09:42+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab"
+    },
+    {
       "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
       "category": "Global",
       "source": "Bloomberg",
@@ -1878,13 +1885,6 @@
       "source": "Bloomberg",
       "date": "2026-12-22T05:15:50+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 22",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-22T04:32:32+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22"
     },
     {
       "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
