@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-23T22:33:18.462686+05:30",
-  "generated_at_utc": "2026-12-23T17:03:18.462686+00:00",
+  "generated_at_ist": "2026-12-23T22:43:41.747257+05:30",
+  "generated_at_utc": "2026-12-23T17:13:41.747257+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-23",
@@ -1856,25 +1856,18 @@
   ],
   "news": [
     {
+      "title": "What Makes A \"Nollywood\" Film?",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-23T22:39:52+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video"
+    },
+    {
       "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-23T21:41:46+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida"
-    },
-    {
-      "title": "Private Credit Lenders Brace for More Defaults",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-23T21:35:38+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-23/private-credit-lenders-brace-for-more-defaults-video"
-    },
-    {
-      "title": "College Sports: Who Makes the Rules Now, the NCAA or the Courts?",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-23T21:30:10+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-23/ncaa-fights-courts-for-more-control-over-athletes-video"
     },
     {
       "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
@@ -1903,6 +1896,13 @@
       "source": "Bloomberg",
       "date": "2026-12-23T13:52:36+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil"
+    },
+    {
+      "title": "Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-23T09:56:32+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade"
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 23",
