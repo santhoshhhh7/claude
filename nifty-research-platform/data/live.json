@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-23T16:28:20.458467+05:30",
-  "generated_at_utc": "2026-12-23T10:58:20.458467+00:00",
+  "generated_at_ist": "2026-12-23T16:38:36.361947+05:30",
+  "generated_at_utc": "2026-12-23T11:08:36.361947+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-23",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82965.33,
-      "delta": -0.38,
+      "price": 82815.05,
+      "delta": -0.56,
       "session_date": "2026-12-23",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-23",
-          "close": 82965.33
+          "close": 82815.05
         }
       ],
       "source": "Yahoo Finance",
@@ -1905,7 +1905,7 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks"
     },
     {
-      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
+      "title": "US Stock Futures Edge Up Ahead of Inflation Report: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-23T03:35:38+05:30",
