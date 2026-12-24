@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-24T16:27:49.252232+05:30",
-  "generated_at_utc": "2026-12-24T10:57:49.252232+00:00",
+  "generated_at_ist": "2026-12-24T16:39:32.081983+05:30",
+  "generated_at_utc": "2026-12-24T11:09:32.081983+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-24",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82141.19,
-      "delta": -0.99,
+      "price": 82179.2,
+      "delta": -0.95,
       "session_date": "2026-12-24",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 82141.19
+          "close": 82179.2
         }
       ],
       "source": "Yahoo Finance",
@@ -1874,6 +1874,13 @@
   ],
   "news": [
     {
+      "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-24T16:34:03+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge"
+    },
+    {
       "title": "Big Short’s Michael Burry Places a Bet on British Housing Market",
       "category": "Global",
       "source": "Bloomberg",
@@ -1886,6 +1893,13 @@
       "source": "Bloomberg",
       "date": "2026-12-24T16:01:50+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone"
+    },
+    {
+      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-24T16:01:09+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
     },
     {
       "title": "Pablo Torre: How Investigative Reporting is an Investment",
@@ -1914,20 +1928,6 @@
       "source": "Bloomberg",
       "date": "2026-12-24T07:00:00+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-24T04:40:41+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
-    },
-    {
-      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-24T03:53:07+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
