@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-24T16:39:32.081983+05:30",
-  "generated_at_utc": "2026-12-24T11:09:32.081983+00:00",
+  "generated_at_ist": "2026-12-24T22:33:44.277867+05:30",
+  "generated_at_utc": "2026-12-24T17:03:44.277867+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-24",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82179.2,
-      "delta": -0.95,
+      "price": 82141.19,
+      "delta": -0.99,
       "session_date": "2026-12-24",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 82179.2
+          "close": 82141.19
         }
       ],
       "source": "Yahoo Finance",
@@ -1874,60 +1874,60 @@
   ],
   "news": [
     {
-      "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
+      "title": "Stocks edge higher following US-China trade truce extension",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T16:34:03+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge"
+      "date": "2026-12-24T21:46:58+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
     },
     {
-      "title": "Big Short’s Michael Burry Places a Bet on British Housing Market",
+      "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T16:02:04+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market"
+      "date": "2026-12-24T21:24:45+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video"
     },
     {
-      "title": "Odd Lots: Why Sports Fans Tell Pablo Torre to Leave Their Team Alone",
+      "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T16:01:50+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone"
+      "date": "2026-12-24T21:11:47+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video"
     },
     {
-      "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+      "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T16:01:09+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended"
+      "date": "2026-12-24T20:48:18+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze"
     },
     {
-      "title": "Pablo Torre: How Investigative Reporting is an Investment",
+      "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T15:36:14+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/pablo-torre-how-investigative-reporting-is-an-investment"
+      "date": "2026-12-24T10:58:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output"
     },
     {
-      "title": "Imperial Investor: Takeover Bid Too Low",
+      "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T15:16:27+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/imperial-investor-takeover-bid-too-low-video"
+      "date": "2026-12-24T05:36:52+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path"
     },
     {
-      "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T13:08:19+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023"
+      "date": "2026-12-24T04:40:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
     },
     {
-      "title": "Carlsberg India Shares Pop 18% on Debut In Boost for Peer IPOs",
+      "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-24T07:00:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos"
+      "date": "2026-12-24T03:53:07+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
