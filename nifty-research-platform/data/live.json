@@ -1,26 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-23T22:43:41.747257+05:30",
-  "generated_at_utc": "2026-12-23T17:13:41.747257+00:00",
+  "generated_at_ist": "2026-12-24T16:27:49.252232+05:30",
+  "generated_at_utc": "2026-12-24T10:57:49.252232+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
-  "latest_session_date": "2026-12-23",
+  "latest_session_date": "2026-12-24",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25526.0,
-      "delta": -0.14,
-      "session_date": "2026-12-23",
+      "price": 25280.4,
+      "delta": -0.96,
+      "session_date": "2026-12-24",
       "series": [
-        {
-          "date": "2026-08-12",
-          "close": 24435.95
-        },
-        {
-          "date": "2026-08-13",
-          "close": 24395.85
-        },
         {
           "date": "2026-08-14",
           "close": 24366.0
@@ -370,8 +362,16 @@
           "close": 25562.55
         },
         {
+          "date": "2026-12-22",
+          "close": 25465.2
+        },
+        {
           "date": "2026-12-23",
           "close": 25526.0
+        },
+        {
+          "date": "2026-12-24",
+          "close": 25280.4
         }
       ],
       "source": "Yahoo Finance",
@@ -380,18 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82815.05,
-      "delta": -0.56,
-      "session_date": "2026-12-23",
+      "price": 82141.19,
+      "delta": -0.99,
+      "session_date": "2026-12-24",
       "series": [
-        {
-          "date": "2026-08-12",
-          "close": 77966.35
-        },
-        {
-          "date": "2026-08-13",
-          "close": 78079.96
-        },
         {
           "date": "2026-08-14",
           "close": 78009.25
@@ -741,8 +733,16 @@
           "close": 83277.82
         },
         {
+          "date": "2026-12-22",
+          "close": 82831.56
+        },
+        {
           "date": "2026-12-23",
-          "close": 82815.05
+          "close": 82965.33
+        },
+        {
+          "date": "2026-12-24",
+          "close": 82141.19
         }
       ],
       "source": "Yahoo Finance",
@@ -751,18 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 62990.5,
-      "delta": 0.13,
-      "session_date": "2026-12-23",
+      "price": 62977.1,
+      "delta": -0.02,
+      "session_date": "2026-12-24",
       "series": [
-        {
-          "date": "2026-08-12",
-          "close": 57885.85
-        },
-        {
-          "date": "2026-08-13",
-          "close": 57635.25
-        },
         {
           "date": "2026-08-14",
           "close": 57491.1
@@ -1112,8 +1104,16 @@
           "close": 62906.95
         },
         {
+          "date": "2026-12-22",
+          "close": 62739.0
+        },
+        {
           "date": "2026-12-23",
           "close": 62990.5
+        },
+        {
+          "date": "2026-12-24",
+          "close": 62977.1
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,18 +1121,10 @@
     }
   },
   "vix": {
-    "value": 13.07,
-    "change": -0.55,
-    "session_date": "2026-12-23",
+    "value": 12.65,
+    "change": -0.42,
+    "session_date": "2026-12-24",
     "series": [
-      {
-        "date": "2026-08-12",
-        "close": 11.69
-      },
-      {
-        "date": "2026-08-13",
-        "close": 11.42
-      },
       {
         "date": "2026-08-14",
         "close": 11.31
@@ -1482,8 +1474,16 @@
         "close": 13.62
       },
       {
+        "date": "2026-12-22",
+        "close": 13.38
+      },
+      {
         "date": "2026-12-23",
         "close": 13.07
+      },
+      {
+        "date": "2026-12-24",
+        "close": 12.65
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 210.16,
-    "range_2sigma": 420.33,
-    "lower_1sigma": 25315.84,
-    "upper_1sigma": 25736.16,
-    "lower_2sigma": 25105.67,
-    "upper_2sigma": 25946.33,
-    "session_date": "2026-12-23",
+    "range_1sigma": 201.45,
+    "range_2sigma": 402.91,
+    "lower_1sigma": 25078.95,
+    "upper_1sigma": 25481.85,
+    "lower_2sigma": 24877.49,
+    "upper_2sigma": 25683.31,
+    "session_date": "2026-12-24",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 0,
     "reasons": [
-      "20-day EMA 25600 is above 50-day EMA 25016",
-      "Five-session return is -1.45%",
-      "RSI(14) is neutral at 52.0"
+      "20-day EMA 25559 is above 50-day EMA 25040",
+      "Five-session return is -1.48%",
+      "RSI(14) is neutral at 46.1"
     ],
-    "ema20": 25600.28,
-    "ema50": 25015.69,
-    "return_5d_pct": -1.45,
-    "rsi14": 51.96,
+    "ema20": 25558.7,
+    "ema50": 25039.78,
+    "return_5d_pct": -1.48,
+    "rsi14": 46.05,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1851,65 +1851,83 @@
         "RSI(14) is neutral at 52.0"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-24",
+      "outcome_close": 25280.4,
+      "realized_move_pct": -0.962,
+      "actual_direction": "down",
+      "correct": null
+    },
+    {
+      "input_session_date": "2026-12-24",
+      "input_close": 25280.4,
+      "generated_at_ist": "2026-12-24T16:27:49.252232+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25559 is above 50-day EMA 25040",
+        "Five-session return is -1.48%",
+        "RSI(14) is neutral at 46.1"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "What Makes A \"Nollywood\" Film?",
+      "title": "Big Short’s Michael Burry Places a Bet on British Housing Market",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T22:39:52+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video"
+      "date": "2026-12-24T16:02:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market"
     },
     {
-      "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
+      "title": "Odd Lots: Why Sports Fans Tell Pablo Torre to Leave Their Team Alone",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T21:41:46+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/insurer-santa-lucia-is-said-in-talks-to-buy-elliott-s-medvida"
+      "date": "2026-12-24T16:01:50+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone"
     },
     {
-      "title": "US New-Home Sales Drop to Lowest Level Since September 2022",
+      "title": "Pablo Torre: How Investigative Reporting is an Investment",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T20:33:27+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022"
+      "date": "2026-12-24T15:36:14+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/pablo-torre-how-investigative-reporting-is-an-investment"
     },
     {
-      "title": "Radiant World Boss Fails to Lift Asset Freeze in Fraud Claim",
+      "title": "Imperial Investor: Takeover Bid Too Low",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T19:58:38+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim"
+      "date": "2026-12-24T15:16:27+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/imperial-investor-takeover-bid-too-low-video"
     },
     {
-      "title": "Altria, JT Lift Imperial Offer to £30 Billion in ‘Final’ Bid",
+      "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T19:01:43+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final"
+      "date": "2026-12-24T13:08:19+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023"
     },
     {
-      "title": "European Stocks Extend Gains as Oil’s Pullback Boosts Cyclicals",
+      "title": "Carlsberg India Shares Pop 18% on Debut In Boost for Peer IPOs",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T13:52:36+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil"
+      "date": "2026-12-24T07:00:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos"
     },
     {
-      "title": "Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T09:56:32+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade"
+      "date": "2026-12-24T04:40:41+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-23T04:32:40+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23"
+      "date": "2026-12-24T03:53:07+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
