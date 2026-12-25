@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-25T16:48:23.222662+05:30",
-  "generated_at_utc": "2026-12-25T11:18:23.222662+00:00",
+  "generated_at_ist": "2026-12-25T22:35:38.572960+05:30",
+  "generated_at_utc": "2026-12-25T17:05:38.572960+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "after-hours-awaiting-close",
   "latest_session_date": "2026-12-24",
@@ -1888,13 +1888,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide"
     },
     {
-      "title": "Stubb Says Finland Shot Down a Likely Russian Missile This Week",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-25T16:28:42+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week"
-    },
-    {
       "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
       "category": "Global",
       "source": "Bloomberg",
@@ -1921,6 +1914,13 @@
       "source": "Bloomberg",
       "date": "2026-12-25T14:30:00+05:30",
       "link": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast"
+    },
+    {
+      "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-25T13:34:38+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan"
     }
   ],
   "log": {
