@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-29T02:08:44.681503+05:30",
-  "generated_at_utc": "2026-12-28T20:38:44.681503+00:00",
+  "generated_at_ist": "2026-12-29T02:17:51.744667+05:30",
+  "generated_at_utc": "2026-12-28T20:47:51.744667+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "pre-market",
   "latest_session_date": "2026-12-24",
@@ -1892,6 +1892,13 @@
   ],
   "news": [
     {
+      "title": "World is in a transitional moment: NASDAQ’s Friedman",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-29T02:09:35+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video"
+    },
+    {
       "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
       "category": "Global",
       "source": "Bloomberg",
@@ -1904,13 +1911,6 @@
       "source": "Bloomberg",
       "date": "2026-12-29T00:04:01+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video"
-    },
-    {
-      "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-28T23:43:39+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash"
     },
     {
       "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
