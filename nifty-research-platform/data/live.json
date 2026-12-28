@@ -1,18 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-28T18:16:47.155346+05:30",
-  "generated_at_utc": "2026-12-28T12:46:47.155346+00:00",
+  "generated_at_ist": "2026-12-29T02:08:44.681503+05:30",
+  "generated_at_utc": "2026-12-28T20:38:44.681503+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "closed",
-  "latest_session_date": "2026-12-28",
+  "market_state": "pre-market",
+  "latest_session_date": "2026-12-24",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25390.65,
-      "delta": 0.44,
-      "session_date": "2026-12-28",
+      "price": 25280.4,
+      "delta": -0.96,
+      "session_date": "2026-12-24",
       "series": [
+        {
+          "date": "2026-08-14",
+          "close": 24366.0
+        },
         {
           "date": "2026-08-17",
           "close": 24287.65
@@ -368,10 +372,6 @@
         {
           "date": "2026-12-24",
           "close": 25280.4
-        },
-        {
-          "date": "2026-12-28",
-          "close": 25390.65
         }
       ],
       "source": "Yahoo Finance",
@@ -380,10 +380,14 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82479.22,
-      "delta": 0.37,
-      "session_date": "2026-12-28",
+      "price": 82179.2,
+      "delta": -0.95,
+      "session_date": "2026-12-24",
       "series": [
+        {
+          "date": "2026-08-14",
+          "close": 78009.25
+        },
         {
           "date": "2026-08-17",
           "close": 77728.16
@@ -739,10 +743,6 @@
         {
           "date": "2026-12-24",
           "close": 82179.2
-        },
-        {
-          "date": "2026-12-28",
-          "close": 82479.22
         }
       ],
       "source": "Yahoo Finance",
@@ -751,10 +751,14 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 63391.75,
-      "delta": 0.66,
-      "session_date": "2026-12-28",
+      "price": 62977.1,
+      "delta": -0.02,
+      "session_date": "2026-12-24",
       "series": [
+        {
+          "date": "2026-08-14",
+          "close": 57491.1
+        },
         {
           "date": "2026-08-17",
           "close": 57497.8
@@ -1110,10 +1114,6 @@
         {
           "date": "2026-12-24",
           "close": 62977.1
-        },
-        {
-          "date": "2026-12-28",
-          "close": 63391.75
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,10 +1121,14 @@
     }
   },
   "vix": {
-    "value": 12.94,
-    "change": 0.28,
-    "session_date": "2026-12-28",
+    "value": 12.66,
+    "change": -0.41,
+    "session_date": "2026-12-24",
     "series": [
+      {
+        "date": "2026-08-14",
+        "close": 11.31
+      },
       {
         "date": "2026-08-17",
         "close": 11.33
@@ -1480,10 +1484,6 @@
       {
         "date": "2026-12-24",
         "close": 12.66
-      },
-      {
-        "date": "2026-12-28",
-        "close": 12.94
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 206.97,
-    "range_2sigma": 413.94,
-    "lower_1sigma": 25183.68,
-    "upper_1sigma": 25597.62,
-    "lower_2sigma": 24976.71,
-    "upper_2sigma": 25804.59,
-    "session_date": "2026-12-28",
+    "range_1sigma": 201.61,
+    "range_2sigma": 403.22,
+    "lower_1sigma": 25078.79,
+    "upper_1sigma": 25482.01,
+    "lower_2sigma": 24877.18,
+    "upper_2sigma": 25683.62,
+    "session_date": "2026-12-24",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 0,
     "reasons": [
-      "20-day EMA 25543 is above 50-day EMA 25052",
-      "Five-session return is -1.31%",
-      "RSI(14) is neutral at 48.9"
+      "20-day EMA 25559 is above 50-day EMA 25040",
+      "Five-session return is -1.48%",
+      "RSI(14) is neutral at 46.1"
     ],
-    "ema20": 25542.7,
-    "ema50": 25051.87,
-    "return_5d_pct": -1.31,
-    "rsi14": 48.87,
+    "ema20": 25558.7,
+    "ema50": 25039.78,
+    "return_5d_pct": -1.48,
+    "rsi14": 46.05,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1892,60 +1892,60 @@
   ],
   "news": [
     {
-      "title": "US Launches ‘Precision Strike’ on Cuban Shipyard",
+      "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T18:08:51+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-launches-precision-strike-on-cuban-shipyard-video"
+      "date": "2026-12-29T00:28:41+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video"
     },
     {
-      "title": "South Africa Condemns US Attack on Cuba, Calls for UN Meeting",
+      "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T17:47:24+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/south-africa-condemns-us-attack-on-cuba-calls-for-un-meeting"
+      "date": "2026-12-29T00:04:01+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video"
     },
     {
-      "title": "Charley Ellis on Investing Errors",
+      "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T17:31:24+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/charley-ellis-on-investing-errors-video"
+      "date": "2026-12-28T23:43:39+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash"
     },
     {
-      "title": "Banco Guayaquil Braces for Loan Losses as El Niño Pounds Ecuador",
+      "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T17:30:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/banco-guayaquil-braces-for-loan-losses-as-el-nino-pounds-ecuador"
+      "date": "2026-12-28T20:28:45+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
     },
     {
-      "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
+      "title": "US Stocks Trim Drop as Trump Won’t Veto Curbs on Chip Exports",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-28T15:07:00+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"
     },
     {
-      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+      "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-28T05:36:55+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions"
+    },
+    {
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-28T04:35:58+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28"
+    },
+    {
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-28T03:34:48+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap"
-    },
-    {
-      "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-22T21:07:16+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video"
-    },
-    {
-      "title": "S&P 500 Set for Longest Winning Run Since October",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-21T22:39:17+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-21/bloomberg-surveillance-12-21-2026-video"
     }
   ],
   "log": {
