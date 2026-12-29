@@ -1,26 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-29T02:17:51.744667+05:30",
-  "generated_at_utc": "2026-12-28T20:47:51.744667+00:00",
+  "generated_at_ist": "2026-12-29T17:13:20.570421+05:30",
+  "generated_at_utc": "2026-12-29T11:43:20.570421+00:00",
   "market_hours_ist": "09:15-15:30",
-  "market_state": "pre-market",
-  "latest_session_date": "2026-12-24",
+  "market_state": "closed",
+  "latest_session_date": "2026-12-29",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25280.4,
-      "delta": -0.96,
-      "session_date": "2026-12-24",
+      "price": 25274.85,
+      "delta": -0.46,
+      "session_date": "2026-12-29",
       "series": [
-        {
-          "date": "2026-08-14",
-          "close": 24366.0
-        },
-        {
-          "date": "2026-08-17",
-          "close": 24287.65
-        },
         {
           "date": "2026-08-18",
           "close": 24154.9
@@ -372,6 +364,14 @@
         {
           "date": "2026-12-24",
           "close": 25280.4
+        },
+        {
+          "date": "2026-12-28",
+          "close": 25390.65
+        },
+        {
+          "date": "2026-12-29",
+          "close": 25274.85
         }
       ],
       "source": "Yahoo Finance",
@@ -380,18 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82179.2,
-      "delta": -0.95,
-      "session_date": "2026-12-24",
+      "price": 82181.98,
+      "delta": -0.41,
+      "session_date": "2026-12-29",
       "series": [
-        {
-          "date": "2026-08-14",
-          "close": 78009.25
-        },
-        {
-          "date": "2026-08-17",
-          "close": 77728.16
-        },
         {
           "date": "2026-08-18",
           "close": 77235.46
@@ -743,6 +735,14 @@
         {
           "date": "2026-12-24",
           "close": 82179.2
+        },
+        {
+          "date": "2026-12-28",
+          "close": 82519.08
+        },
+        {
+          "date": "2026-12-29",
+          "close": 82181.98
         }
       ],
       "source": "Yahoo Finance",
@@ -751,18 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 62977.1,
-      "delta": -0.02,
-      "session_date": "2026-12-24",
+      "price": 62849.75,
+      "delta": -0.86,
+      "session_date": "2026-12-29",
       "series": [
-        {
-          "date": "2026-08-14",
-          "close": 57491.1
-        },
-        {
-          "date": "2026-08-17",
-          "close": 57497.8
-        },
         {
           "date": "2026-08-18",
           "close": 57262.4
@@ -1114,6 +1106,14 @@
         {
           "date": "2026-12-24",
           "close": 62977.1
+        },
+        {
+          "date": "2026-12-28",
+          "close": 63391.75
+        },
+        {
+          "date": "2026-12-29",
+          "close": 62849.75
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,18 +1121,10 @@
     }
   },
   "vix": {
-    "value": 12.66,
-    "change": -0.41,
-    "session_date": "2026-12-24",
+    "value": 13.1,
+    "change": 0.15,
+    "session_date": "2026-12-29",
     "series": [
-      {
-        "date": "2026-08-14",
-        "close": 11.31
-      },
-      {
-        "date": "2026-08-17",
-        "close": 11.33
-      },
       {
         "date": "2026-08-18",
         "close": 11.39
@@ -1484,6 +1476,14 @@
       {
         "date": "2026-12-24",
         "close": 12.66
+      },
+      {
+        "date": "2026-12-28",
+        "close": 12.95
+      },
+      {
+        "date": "2026-12-29",
+        "close": 13.1
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 201.61,
-    "range_2sigma": 403.22,
-    "lower_1sigma": 25078.79,
-    "upper_1sigma": 25482.01,
-    "lower_2sigma": 24877.18,
-    "upper_2sigma": 25683.62,
-    "session_date": "2026-12-24",
+    "range_1sigma": 208.57,
+    "range_2sigma": 417.15,
+    "lower_1sigma": 25066.28,
+    "upper_1sigma": 25483.42,
+    "lower_2sigma": 24857.7,
+    "upper_2sigma": 25692.0,
+    "session_date": "2026-12-29",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 0,
     "reasons": [
-      "20-day EMA 25559 is above 50-day EMA 25040",
-      "Five-session return is -1.48%",
-      "RSI(14) is neutral at 46.1"
+      "20-day EMA 25517 is above 50-day EMA 25058",
+      "Five-session return is -1.13%",
+      "RSI(14) is neutral at 46.2"
     ],
-    "ema20": 25558.7,
-    "ema50": 25039.78,
-    "return_5d_pct": -1.48,
-    "rsi14": 46.05,
+    "ema20": 25517.22,
+    "ema50": 25058.06,
+    "return_5d_pct": -1.13,
+    "rsi14": 46.16,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1887,65 +1887,83 @@
         "RSI(14) is neutral at 48.9"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-29",
+      "outcome_close": 25274.85,
+      "realized_move_pct": -0.456,
+      "actual_direction": "down",
+      "correct": null
+    },
+    {
+      "input_session_date": "2026-12-29",
+      "input_close": 25274.85,
+      "generated_at_ist": "2026-12-29T17:13:20.570421+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25517 is above 50-day EMA 25058",
+        "Five-session return is -1.13%",
+        "RSI(14) is neutral at 46.2"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "World is in a transitional moment: NASDAQ’s Friedman",
+      "title": "Nor’easter Knocks Out Power to 650,000 as Another US Storm Looms",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T02:09:35+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video"
+      "date": "2026-12-29T17:01:28+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/nor-easter-knocks-out-power-to-650-000-as-another-us-storm-looms"
     },
     {
-      "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
+      "title": "Subway, Wendy’s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T00:28:41+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video"
+      "date": "2026-12-29T17:00:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026"
     },
     {
-      "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
+      "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T00:04:01+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video"
+      "date": "2026-12-29T16:52:59+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show"
     },
     {
-      "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+      "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T20:28:45+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
+      "date": "2026-12-29T16:51:20+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water"
     },
     {
-      "title": "US Stocks Trim Drop as Trump Won’t Veto Curbs on Chip Exports",
+      "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T15:07:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment"
+      "date": "2026-12-29T16:06:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices"
     },
     {
-      "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
+      "title": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T05:36:55+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions"
+      "date": "2026-12-29T14:11:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "title": "Treasuries Fall as Cuba Attack Fuels Fiscal, Inflation Fears",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T04:35:58+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28"
+      "date": "2026-12-29T09:28:23+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears"
     },
     {
-      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-28T03:34:48+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap"
+      "date": "2026-12-29T03:47:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
