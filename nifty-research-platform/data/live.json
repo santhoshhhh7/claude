@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-29T17:28:33.590450+05:30",
-  "generated_at_utc": "2026-12-29T11:58:33.590450+00:00",
+  "generated_at_ist": "2026-12-29T23:14:36.794069+05:30",
+  "generated_at_utc": "2026-12-29T17:44:36.794069+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-29",
@@ -1910,56 +1910,56 @@
   ],
   "news": [
     {
-      "title": "Fortress-Owned Poundstretcher Insolvency Filing Risks UK Jobs",
+      "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T17:24:17+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/fortress-owned-poundstretcher-insolvency-filing-risks-uk-jobs"
+      "date": "2026-12-29T22:56:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge"
     },
     {
-      "title": "Subway, Wendy’s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
+      "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T17:00:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026"
+      "date": "2026-12-29T22:41:52+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027"
     },
     {
-      "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+      "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T16:52:59+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show"
+      "date": "2026-12-29T22:40:29+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike"
     },
     {
-      "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
+      "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T16:51:20+05:30",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water"
+      "date": "2026-12-29T22:09:16+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video"
     },
     {
-      "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
+      "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T16:06:56+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices"
+      "date": "2026-12-29T19:11:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
     },
     {
-      "title": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
+      "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-29T16:01:20+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades"
+    },
+    {
+      "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-29T14:11:14+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves"
     },
     {
-      "title": "Treasuries Fall as Cuba Attack Fuels Fiscal, Inflation Fears",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-29T09:28:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears"
-    },
-    {
-      "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
       "date": "2026-12-29T03:47:00+05:30",
