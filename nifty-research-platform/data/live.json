@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-29T23:26:06.486401+05:30",
-  "generated_at_utc": "2026-12-29T17:56:06.486401+00:00",
+  "generated_at_ist": "2026-12-30T16:48:59.864511+05:30",
+  "generated_at_utc": "2026-12-30T11:18:59.864511+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
-  "latest_session_date": "2026-12-29",
+  "latest_session_date": "2026-12-30",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25274.85,
-      "delta": -0.46,
-      "session_date": "2026-12-29",
+      "price": 25078.65,
+      "delta": -0.78,
+      "session_date": "2026-12-30",
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 24154.9
-        },
         {
           "date": "2026-08-19",
           "close": 24078.3
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-29",
           "close": 25274.85
+        },
+        {
+          "date": "2026-12-30",
+          "close": 25078.65
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 81906.22,
-      "delta": -0.74,
-      "session_date": "2026-12-29",
+      "price": 81642.69,
+      "delta": -0.66,
+      "session_date": "2026-12-30",
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 77235.46
-        },
         {
           "date": "2026-08-19",
           "close": 76909.68
@@ -742,7 +738,11 @@
         },
         {
           "date": "2026-12-29",
-          "close": 81906.22
+          "close": 82181.98
+        },
+        {
+          "date": "2026-12-30",
+          "close": 81642.69
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 62849.75,
-      "delta": -0.86,
-      "session_date": "2026-12-29",
+      "price": 62653.45,
+      "delta": -0.31,
+      "session_date": "2026-12-30",
       "series": [
-        {
-          "date": "2026-08-18",
-          "close": 57262.4
-        },
         {
           "date": "2026-08-19",
           "close": 57239.75
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-12-29",
           "close": 62849.75
+        },
+        {
+          "date": "2026-12-30",
+          "close": 62653.45
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 13.1,
-    "change": 0.15,
-    "session_date": "2026-12-29",
+    "value": 13.39,
+    "change": 0.29,
+    "session_date": "2026-12-30",
     "series": [
-      {
-        "date": "2026-08-18",
-        "close": 11.39
-      },
       {
         "date": "2026-08-19",
         "close": 11.32
@@ -1484,6 +1480,10 @@
       {
         "date": "2026-12-29",
         "close": 13.1
+      },
+      {
+        "date": "2026-12-30",
+        "close": 13.39
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 208.57,
-    "range_2sigma": 417.15,
-    "lower_1sigma": 25066.28,
-    "upper_1sigma": 25483.42,
-    "lower_2sigma": 24857.7,
-    "upper_2sigma": 25692.0,
-    "session_date": "2026-12-29",
+    "range_1sigma": 211.54,
+    "range_2sigma": 423.07,
+    "lower_1sigma": 24867.11,
+    "upper_1sigma": 25290.19,
+    "lower_2sigma": 24655.58,
+    "upper_2sigma": 25501.72,
+    "session_date": "2026-12-30",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
-    "score": 0,
+    "score": -1,
     "reasons": [
-      "20-day EMA 25517 is above 50-day EMA 25058",
-      "Five-session return is -1.13%",
-      "RSI(14) is neutral at 46.2"
+      "20-day EMA 25475 is above 50-day EMA 25056",
+      "Five-session return is -1.52%",
+      "RSI(14) is 41.9, showing negative momentum"
     ],
-    "ema20": 25517.22,
-    "ema50": 25058.06,
-    "return_5d_pct": -1.13,
-    "rsi14": 46.16,
+    "ema20": 25475.47,
+    "ema50": 25056.19,
+    "return_5d_pct": -1.52,
+    "rsi14": 41.91,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1905,65 +1905,83 @@
         "RSI(14) is neutral at 46.2"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2026-12-30",
+      "outcome_close": 25078.65,
+      "realized_move_pct": -0.776,
+      "actual_direction": "down",
+      "correct": null
+    },
+    {
+      "input_session_date": "2026-12-30",
+      "input_close": 25078.65,
+      "generated_at_ist": "2026-12-30T16:48:59.864511+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25475 is above 50-day EMA 25056",
+        "Five-session return is -1.52%",
+        "RSI(14) is 41.9, showing negative momentum"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+      "title": "How Wealthy Investors Protect Their Money From Calls to Tax the Rich",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T23:12:24+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january"
+      "date": "2026-12-30T16:30:28+05:30",
+      "link": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich"
     },
     {
-      "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+      "title": "All the Reasons the Dollar Kept Its Crown in 2026",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T22:56:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge"
+      "date": "2026-12-30T16:09:57+05:30",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-30/all-the-reasons-the-dollar-kept-its-crown-in-2026"
     },
     {
-      "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T22:41:52+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027"
+      "date": "2026-12-30T15:30:32+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal"
     },
     {
-      "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+      "title": "Indonesia Brokerage CEO Detained in Widening Crackdown on Stock Manipulation",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T22:40:29+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike"
+      "date": "2026-12-30T15:15:34+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/indonesia-brokerage-ceo-detained-in-widening-crackdown-on-stock-manipulation"
     },
     {
-      "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
+      "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T19:11:04+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
+      "date": "2026-12-30T12:49:51+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets"
     },
     {
-      "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+      "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T16:01:20+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades"
+      "date": "2026-12-30T11:07:19+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention"
     },
     {
-      "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
+      "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T14:11:14+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves"
+      "date": "2026-12-30T05:27:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains"
     },
     {
-      "title": "S&P 500 Falls on Google Breach as Bond Yields Rise: Markets Wrap",
+      "title": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-29T03:47:00+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-30T03:50:55+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
     }
   ],
   "log": {
