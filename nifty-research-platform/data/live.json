@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-30T22:58:38.376485+05:30",
-  "generated_at_utc": "2026-12-30T17:28:38.376485+00:00",
+  "generated_at_ist": "2026-12-30T23:09:10.652812+05:30",
+  "generated_at_utc": "2026-12-30T17:39:10.652812+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-30",
@@ -1928,6 +1928,13 @@
   ],
   "news": [
     {
+      "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-30T23:00:51+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video"
+    },
+    {
       "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
       "category": "Global",
       "source": "Bloomberg",
@@ -1947,13 +1954,6 @@
       "source": "Bloomberg",
       "date": "2026-12-30T22:11:19+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video"
-    },
-    {
-      "title": "Malaysia’s UMNO Delays Decision on Future in Anwar Government",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-30T22:05:43+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/malaysia-s-umno-delays-decision-on-future-in-anwar-government"
     },
     {
       "title": "Stocks Extend Losses as Tech Drops on Mounting AI-Related Worry",
