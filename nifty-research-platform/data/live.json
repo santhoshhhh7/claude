@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-31T23:13:32.032526+05:30",
-  "generated_at_utc": "2026-12-31T17:43:32.032526+00:00",
+  "generated_at_ist": "2026-12-31T23:21:32.317482+05:30",
+  "generated_at_utc": "2026-12-31T17:51:32.317482+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-31",
@@ -1946,6 +1946,13 @@
   ],
   "news": [
     {
+      "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-31T23:13:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading"
+    },
+    {
       "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
       "category": "Global",
       "source": "Bloomberg",
@@ -1979,13 +1986,6 @@
       "source": "Bloomberg",
       "date": "2026-12-31T22:13:12+05:30",
       "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
-    },
-    {
-      "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-31T21:54:24+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video"
     },
     {
       "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
