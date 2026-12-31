@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-31T17:08:56.157500+05:30",
-  "generated_at_utc": "2026-12-31T11:38:56.157500+00:00",
+  "generated_at_ist": "2026-12-31T17:23:58.652849+05:30",
+  "generated_at_utc": "2026-12-31T11:53:58.652849+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2026-12-31",
@@ -1967,13 +1967,6 @@
       "link": "https://www.bloomberg.com/news/articles/2026-12-31/europe-is-importing-lng-at-record-levels-to-ease-supply-concerns"
     },
     {
-      "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-31T14:00:23+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk"
-    },
-    {
       "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
       "category": "Global",
       "source": "Bloomberg",
@@ -1986,6 +1979,13 @@
       "source": "Bloomberg",
       "date": "2026-12-31T11:00:56+05:30",
       "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains"
+    },
+    {
+      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2026-12-31T05:52:11+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite"
     },
     {
       "title": "Oil Braces for 2027 Surplus as Year Ends With Renewed Iran Risk",
