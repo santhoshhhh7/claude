@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2027-01-01T17:22:54.843803+05:30",
-  "generated_at_utc": "2027-01-01T11:52:54.843803+00:00",
+  "generated_at_ist": "2027-01-01T17:37:08.364417+05:30",
+  "generated_at_utc": "2027-01-01T12:07:08.364417+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2027-01-01",
@@ -380,8 +380,8 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82154.55,
-      "delta": -0.12,
+      "price": 82228.83,
+      "delta": -0.02,
       "session_date": "2027-01-01",
       "series": [
         {
@@ -742,7 +742,7 @@
         },
         {
           "date": "2027-01-01",
-          "close": 82154.55
+          "close": 82228.83
         }
       ],
       "source": "Yahoo Finance",
