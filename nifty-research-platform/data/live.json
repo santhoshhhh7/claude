@@ -1,22 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2026-12-31T23:21:32.317482+05:30",
-  "generated_at_utc": "2026-12-31T17:51:32.317482+00:00",
+  "generated_at_ist": "2027-01-01T17:22:54.843803+05:30",
+  "generated_at_utc": "2027-01-01T11:52:54.843803+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
-  "latest_session_date": "2026-12-31",
+  "latest_session_date": "2027-01-01",
   "indices": {
     "nifty50": {
       "name": "Nifty 50",
       "ticker": "^NSEI",
-      "price": 25309.9,
-      "delta": 0.92,
-      "session_date": "2026-12-31",
+      "price": 25275.5,
+      "delta": -0.14,
+      "session_date": "2027-01-01",
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 24231.85
-        },
         {
           "date": "2026-08-21",
           "close": 24252.0
@@ -372,6 +368,10 @@
         {
           "date": "2026-12-31",
           "close": 25309.9
+        },
+        {
+          "date": "2027-01-01",
+          "close": 25275.5
         }
       ],
       "source": "Yahoo Finance",
@@ -380,14 +380,10 @@
     "sensex": {
       "name": "Sensex",
       "ticker": "^BSESN",
-      "price": 82115.24,
-      "delta": 0.7,
-      "session_date": "2026-12-31",
+      "price": 82154.55,
+      "delta": -0.12,
+      "session_date": "2027-01-01",
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 77537.72
-        },
         {
           "date": "2026-08-21",
           "close": 77540.83
@@ -742,7 +738,11 @@
         },
         {
           "date": "2026-12-31",
-          "close": 82115.24
+          "close": 82249.19
+        },
+        {
+          "date": "2027-01-01",
+          "close": 82154.55
         }
       ],
       "source": "Yahoo Finance",
@@ -751,14 +751,10 @@
     "banknifty": {
       "name": "Bank Nifty",
       "ticker": "^NSEBANK",
-      "price": 62959.55,
-      "delta": 0.49,
-      "session_date": "2026-12-31",
+      "price": 62838.0,
+      "delta": -0.19,
+      "session_date": "2027-01-01",
       "series": [
-        {
-          "date": "2026-08-20",
-          "close": 57495.9
-        },
         {
           "date": "2026-08-21",
           "close": 57761.95
@@ -1114,6 +1110,10 @@
         {
           "date": "2026-12-31",
           "close": 62959.55
+        },
+        {
+          "date": "2027-01-01",
+          "close": 62838.0
         }
       ],
       "source": "Yahoo Finance",
@@ -1121,14 +1121,10 @@
     }
   },
   "vix": {
-    "value": 13.39,
-    "change": 0.0,
-    "session_date": "2026-12-31",
+    "value": 13.36,
+    "change": -0.01,
+    "session_date": "2027-01-01",
     "series": [
-      {
-        "date": "2026-08-20",
-        "close": 10.76
-      },
       {
         "date": "2026-08-21",
         "close": 11.2
@@ -1483,7 +1479,11 @@
       },
       {
         "date": "2026-12-31",
-        "close": 13.39
+        "close": 13.37
+      },
+      {
+        "date": "2027-01-01",
+        "close": 13.36
       }
     ],
     "source": "Yahoo Finance",
@@ -1491,27 +1491,27 @@
     "stale": false
   },
   "vix_range": {
-    "range_1sigma": 213.49,
-    "range_2sigma": 426.97,
-    "lower_1sigma": 25096.41,
-    "upper_1sigma": 25523.39,
-    "lower_2sigma": 24882.93,
-    "upper_2sigma": 25736.87,
-    "session_date": "2026-12-31",
+    "range_1sigma": 212.72,
+    "range_2sigma": 425.44,
+    "lower_1sigma": 25062.78,
+    "upper_1sigma": 25488.22,
+    "lower_2sigma": 24850.06,
+    "upper_2sigma": 25700.94,
+    "session_date": "2027-01-01",
     "formula": "spot × annualized VIX ÷ 100 ÷ sqrt(252)"
   },
   "trend_lean": {
     "lean": "neutral",
     "score": 0,
     "reasons": [
-      "20-day EMA 25460 is above 50-day EMA 25062",
-      "Five-session return is -0.85%",
-      "RSI(14) is neutral at 48.0"
+      "20-day EMA 25442 is above 50-day EMA 25064",
+      "Five-session return is -0.02%",
+      "RSI(14) is neutral at 47.2"
     ],
-    "ema20": 25459.71,
-    "ema50": 25062.09,
-    "return_5d_pct": -0.85,
-    "rsi14": 47.97,
+    "ema20": 25442.17,
+    "ema50": 25064.26,
+    "return_5d_pct": -0.02,
+    "rsi14": 47.18,
     "algorithm_version": "trend-v2",
     "wording": "price-trend lean, not a prediction"
   },
@@ -1941,65 +1941,83 @@
         "RSI(14) is neutral at 48.0"
       ],
       "algorithm_version": "trend-v2",
+      "resolved": true,
+      "outcome_session_date": "2027-01-01",
+      "outcome_close": 25275.5,
+      "realized_move_pct": -0.136,
+      "actual_direction": "down",
+      "correct": null
+    },
+    {
+      "input_session_date": "2027-01-01",
+      "input_close": 25275.5,
+      "generated_at_ist": "2027-01-01T17:22:54.843803+05:30",
+      "lean": "neutral",
+      "reasons": [
+        "20-day EMA 25442 is above 50-day EMA 25064",
+        "Five-session return is -0.02%",
+        "RSI(14) is neutral at 47.2"
+      ],
+      "algorithm_version": "trend-v2",
       "resolved": false
     }
   ],
   "news": [
     {
-      "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T23:13:14+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading"
+      "date": "2027-01-01T17:02:47+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video"
     },
     {
-      "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T22:52:01+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
+      "date": "2027-01-01T15:36:54+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight"
     },
     {
-      "title": "Health-Care Costs Are at an Unsustainable Rate, HealthEquity CEO Warns",
+      "title": "The Odd Lots 2026 AMA Episode",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T22:39:26+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video"
+      "date": "2027-01-01T14:30:17+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode"
     },
     {
-      "title": "Big Take: What’s driving US consumer resilience",
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T22:30:06+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience"
+      "date": "2027-01-01T11:45:00+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"
     },
     {
-      "title": "2026 Consumer Spending Holds Firm",
+      "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T22:22:16+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video"
+      "date": "2027-01-01T10:05:14+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
     },
     {
-      "title": "Trump Announces 15% Tariff on Refined Copper",
+      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T22:13:12+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
+      "date": "2027-01-01T04:30:05+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal"
     },
     {
-      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T04:31:59+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
+      "date": "2027-01-01T03:14:04+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year"
     },
     {
-      "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
+      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
       "category": "Global",
       "source": "Bloomberg",
-      "date": "2026-12-31T03:46:28+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
+      "date": "2026-12-31T16:12:28+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk"
     }
   ],
   "log": {
