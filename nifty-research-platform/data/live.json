@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at_ist": "2027-01-01T17:37:08.364417+05:30",
-  "generated_at_utc": "2027-01-01T12:07:08.364417+00:00",
+  "generated_at_ist": "2027-01-01T23:27:14.378922+05:30",
+  "generated_at_utc": "2027-01-01T17:57:14.378922+00:00",
   "market_hours_ist": "09:15-15:30",
   "market_state": "closed",
   "latest_session_date": "2027-01-01",
@@ -1964,6 +1964,34 @@
   ],
   "news": [
     {
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2027-01-01T20:46:47+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
+    },
+    {
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2027-01-01T19:30:17+05:30",
+      "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive"
+    },
+    {
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2027-01-01T19:14:10+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway"
+    },
+    {
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "category": "Global",
+      "source": "Bloomberg",
+      "date": "2027-01-01T17:34:56+05:30",
+      "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window"
+    },
+    {
       "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
       "category": "Global",
       "source": "Bloomberg",
@@ -1990,34 +2018,6 @@
       "source": "Bloomberg",
       "date": "2027-01-01T11:45:00+05:30",
       "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump"
-    },
-    {
-      "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2027-01-01T10:05:14+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
-    },
-    {
-      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2027-01-01T04:30:05+05:30",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal"
-    },
-    {
-      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2027-01-01T03:14:04+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year"
-    },
-    {
-      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
-      "category": "Global",
-      "source": "Bloomberg",
-      "date": "2026-12-31T16:12:28+05:30",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk"
     }
   ],
   "log": {
